@@ -21,5 +21,12 @@ RocketLogger Software Installation Guide
 * Uninstall default webserver: `apt remove apache2`
 * Uninstall beaglebone script server and tutorial hosting: `apt remove bonescript bone101`
 * Install new webserver: `apt install lighttpd`
-* Copy web interface files from `code/web` to `/var/www/`
-* TODO: lighttpd config
+* In `\etc\lighttpd.conf` change lighttpd document root to `/var/www`
+* Enable php in lighttpd
+```bash
+sudo lighty-enable-mod fastcgi 
+sudo lighty-enable-mod fastcgi-php
+sudo service lighttpd restart
+```
+* Copy web interface files from `code/web/` to `/var/www/rocketlogger/`
+* Download external web components and set file permissions by running `setup_web.sh` script in target directory (TBD)
