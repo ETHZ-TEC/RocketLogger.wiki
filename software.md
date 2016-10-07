@@ -14,12 +14,7 @@ RocketLogger Software Installation Guide
 ### Software
 * Copy src folder
 * Install software: `make`and `sudo make install`
-* Create file `/etc/init.d/rocketlogger`:
-```
-#!/bin/bash
-/bin/rl_deamon &
-```
-* Make it executable `sudo chmod +x /etc/init.d/rocketlogger`
-* `update-rc.d rocketlogger defaults`
 * Reboot to apply changes
 
+### Webserver
+* TODO
