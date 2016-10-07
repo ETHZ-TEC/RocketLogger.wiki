@@ -16,5 +16,10 @@ RocketLogger Software Installation Guide
 * Install software: `make`and `sudo make install`
 * Reboot to apply changes
 
+
 ### Webserver
-* TODO
+* Uninstall default webserver: `apt remove apache2`
+* Uninstall beaglebone script server and tutorial hosting: `apt remove bonescript bone101`
+* Install new webserver: `apt install lighttpd`
+* Copy web interface files from `code/web` to `/var/www/`
+* TODO: lighttpd config
