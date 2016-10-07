@@ -4,15 +4,14 @@ RocketLogger Wiki
 
 Installation
 ------------
-[RocketLogger Software Installation](software)
-
+1. [RocketLogger Software Installation](software)
 
 Setup
 -----
-[RocketLogger Calibration](calibration)
+1. [RocketLogger Calibration](calibration)
 
 
 Measurements
 ------------
-[Web Interface Guide](web-interface)
-[Measurement Use Cases](measurement)
+1. [Web Interface Guide](web-interface)
+1. [Measurement Use Cases](measurement)
