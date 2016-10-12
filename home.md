@@ -15,3 +15,7 @@ Measurements
 ------------
 1. [Web Interface Guide](web-interface)
 1. [Measurement Use Cases](measurement)
+
+Hardware
+------------
+1. [Initial Operation](hardware-intial-operation)
