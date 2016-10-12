@@ -1,5 +1,5 @@
-Initial Operation
-================
+Hardware Initial Operation
+======================
 
 Once the RocketLogger is assembled, the hardware should be tested quickly. The [extended](#extended) section serves for debugging purposes. You will need:
   * A multimeter
