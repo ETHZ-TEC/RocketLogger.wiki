@@ -14,10 +14,9 @@ Process
       * Voltage Range: 2 V (fixed)
   * Sweep settings:
     * Type:                Linear Dual
-Definition:     Step
+    * Definition:     Step
     * Source ranging:  Best Fixed (to avoid SMU peaks)
     * Source delay:        250 ms
-
   * Channels:
     * Voltages (all V channels at same time):
       * Select all V channels
