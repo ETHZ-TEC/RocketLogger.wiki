@@ -41,7 +41,7 @@ Process
 
 Hints
 -----
-* Before triggering the sweep, SMU output has to be on (to avoid noise on the measurement).                                                       
-* There should be a step between the initial measurement and the first calibration level -> set the SMU output to 0 before triggering             
-* Arguments of rl_calibrate have to be whole value matrices (outputs of rl_plot) and not only a vector.                                           
-* Pay attention that there is no peak/step on the sweep data besides the wanted steps. Else, matlab will recognize this as the first sweep step!  
+* Before triggering the sweep, SMU output has to be on (to avoid noise on the measurement). There should also be a step between the initial measurement and the first calibration level -> set the SMU output to 0 before triggering.
+	* Alternatively you can start a sweep and then push the ON/OFF button twice to stop at another level.
+* Arguments of rl_calibrate have to be whole value matrices (outputs of rl_plot) and not only a vector.
+* Pay attention that there is no peak/step on the sweep data besides the wanted steps. Else, matlab will recognize this as the first sweep step!
