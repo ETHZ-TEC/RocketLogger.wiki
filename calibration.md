@@ -22,20 +22,20 @@ Process
       * Select all V channels
       * Sweep: -5 V -> 5 V -> -5 V
       * Step: 100 mV
-  * Currents(both I channels separate):
-    * High:
-      * Sweep: -100‌ mA -> 100 mA -> -100mA    (higher than 100mA does not work because of SMU range switching)
-      * Step: 2mA
-      * Force High Range
-  * Medium:
-    * Sweep: -35 mA -> +35 mA -> -35 mA
-    * Step: 700 µA
-    * Force High Range
-  * Low:
-    * Sweep: -1 mA -> 1 mA -> -1 mA
-    * Step: 20 µA
+    * Currents (both I channels separate):
+      * High:
+        * Sweep: -100‌ mA -> 100 mA -> -100mA    (higher than 100mA does not work because of SMU range switching)
+        * Step: 2mA
+        * Force High Range
+      * Medium:
+        * Sweep: -35 mA -> +35 mA -> -35 mA
+        * Step: 700 µA
+        * Force High Range
+      * Low:
+        * Sweep: -1 mA -> 1 mA -> -1 mA
+        * Step: 20 µA
 3.  Calibration
-  * Matlab:
+  * Matlab (see rl_do_cal.m)
     * `[scales, offsets] = rl_calibrate( v, i1l, i1m, i1h, i2l, i2m, i2h);`
     * Copy calibration.dat to /etc/rocketlogger on the BeagleBone
 
