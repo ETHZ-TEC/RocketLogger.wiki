@@ -14,7 +14,7 @@ Quick
 4. The BeagleBone should boot normally and all the LEDs should flash after about 5 seconds
 5. Ground all the voltage inputs, open the RocketLogger Meter and check that all channels report values of  < 100 mV, < 1 mA (high, medium), < 1 µA (low) respectively
 6. Measure the offset voltage on TP306_1 and TP306_2, and adjust it to 0 using R317_1 and R317_2 respectively
-7. Measure the digital input threshold on TP400 and ajust it to 1V for testing (Note: The RC time-constant is quite high, expect some lag)
+7. Measure the digital input threshold on TP400 and ajust it to 1V for testing using R401 (Note: The RC time-constant is quite high, expect some lag)
 8. Done, perform a [calibration](calibration)
 
 Extended
