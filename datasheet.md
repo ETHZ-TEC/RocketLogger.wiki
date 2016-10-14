@@ -1,0 +1,35 @@
+RocketLogger Datasheet
+======================
+
+
+Specifications
+--------------
+
+|                                                | MIN                   | TYP                   | MAX                   | 
+| :--------------------------------------------- | --------------------: | --------------------: | --------------------: | 
+| Sampling Rate                                  | 1 kSPS                |                       | 64 kSPS               | 
+| Analog Bandwidth                               | 262 Hz                |                       | 10 kHz                | 
+| Number of Samples                              |                       |                       |                       | 
+| Power Consumption                              |                       |                       |                       | 
+| Output Data Rate                               |                       |                       |                       | 
+| **Voltage Channel**                            |                       |                       |                       |
+|   Input Voltage                                | -5.5 V                |                       | 5.5 V                 | 
+|   RMS Noise Floor (1 kSPS)                     |                       |                       |                       | 
+|   RMS Noise Floor (64 kSPS)                    |                       |                       |                       | 
+|   DC Accuracy                                  |                       |                       |                       | 
+|   Input Impedance                              |                       |                       |                       | 
+|   Temperature Drift [/°C]                      |                       | 1.23 µV + 61 ppm      |                       | 
+| **Current Channel**                            |                       |                       |                       |
+|   HI Input Current                             | -500 mA               |                       | 500 mA                | 
+|   HI RMS Noise Floor (1 kSPS)                  |                       |                       |                       | 
+|   HI RMS Noise Floor (64 kSPS)                 |                       |                       |                       | 
+|   HI DC Accuracy                               |                       |                       |                       | 
+|   HI Temperature Drift [/°C]                   |                       | 5.39 µA + 121 ppm     |                       | 
+|   LOW Input Current                            | -2 mA                 |                       | 2 mA                  | 
+|   LOW RMS Noise Floor (1 kSPS)                 |                       |                       |                       | 
+|   LOW RMS Noise Floor (64 kSPS)                |                       |                       |                       | 
+|   LOW DC Accuracy                              |                       |                       |                       | 
+|   LOW Temperature Drift [/°C]                  |                       | 206 pA + 61 ppm       |                       | 
+|   DC Input Resistance                          |                       |                       |                       | 
+|   Range Switching Time                         |                       |                       |                       | 
+|   Transient Burden Voltage (500 mA step)       |                       |                       |                       | 
