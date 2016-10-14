@@ -19,3 +19,4 @@ Measurements
 Hardware
 ------------
 1. [Initial Operation](hardware-intial-operation)
+2. [Datasheet](datasheet)
