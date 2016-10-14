@@ -1,28 +1,39 @@
 Rocketlogger Calibration Information
 ===============================
 
+Requirements
+------------------
+* One Keithley 2450 SMU
+* Two SMU probe cables
+* RocketLogger test leads
+
 Process
 -------
 
 1.  Reset Calibration (web)
 2.  Data acquisition
 	* General SMU settings:
+		* Two wire measurement
 		* Voltages:
 			* Source Voltage and Measure Voltage
+			* Voltage Range: Auto
 		* Currents:
 			* Source Current and Measure Voltage
 			* Voltage Range: 2 V (fixed)
-	* Sweep settings:
+			* Current Range: Auto
+	* Sweep settings (Menu -> Source -> Sweep)
 		* Type:                Linear Dual
 		* Definition:     Step
 		* Source ranging:  Best Fixed (to avoid SMU peaks)
 		* Source delay:        250 ms
+		* Once all the settings have been input (see also below), press generate, go to home and press trigger to start the sweep
 	* Channels:
 		* Voltages (all V channels at same time):
 			* Select all V channels
 			* Sweep: -5 V -> 5 V -> -5 V
 			* Step: 100 mV
 		* Currents (both I channels separate):
+			* Source Limit: 2V
 			* High:
 				* Sweep: -100‌ mA -> 100 mA -> -100mA    (higher than 100mA does not work because of SMU range switching)
 				* Step: 2mA
