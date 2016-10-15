@@ -6,14 +6,13 @@ RocketLogger Software Installation Guide
 
 ### Device Tree Overlay
 * Copy dto folder
-* Compile device tree overlay: `dtc -O dtb -o ROCKETLOGGER-00A0.dtbo -b 0 -@ ROCKETLOGGER-00A0.dts`
-* Copy compile overlay: `cp ROCKETLOGGER-00A0.dtbo /lib/firmware`
+* Compile and install device tree overlay: `make` and `sudo make install`
 * Load overlay at boot: `cp capemgr /etc/default/capemgr`
 
 
 ### Software
 * Copy src folder
-* Install software: `make`and `sudo make install`
+* Install software: `make` and `sudo make install`
 * Reboot to apply changes
 
 
@@ -23,7 +22,7 @@ RocketLogger Software Installation Guide
 * Install new webserver: `apt install lighttpd`
 * In `\etc\lighttpd.conf` change lighttpd document root to `/var/www`
 * Enable php in lighttpd
-```bash
+```
 sudo lighty-enable-mod fastcgi 
 sudo lighty-enable-mod fastcgi-php
 sudo service lighttpd restart
