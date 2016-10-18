@@ -12,14 +12,21 @@ Specifications
 | Number of Samples                                              |                       |                       |                       | 
 | Power Consumption                                              |                       |                       |                       | 
 | Output Data Rate                                               |                       |                       |                       | 
-| **Voltage Channel**                                            |                       |                       |                       |
+| **Voltage Channels**                                           |                       |                       |                       |
 |   Input Voltage                                                | -5.5 V                |                       | 5.5 V                 | 
 |   RMS Noise Floor (1 kSPS)                                     |                       |                       |                       | 
 |   RMS Noise Floor (64 kSPS)                                    |                       |                       |                       | 
 |   DC Accuracy                                                  |                       |                       |                       | 
-|   Input Impedance                                              |                       |                       |                       | 
+|   DC Input Leakage Current                                     |                       |                       |                       | 
 |   Temperature Drift (Design Data) [/°C]                        |                       | 1.23 µV + 61 ppm      |                       | 
-| **Current Channel**                                            |                       |                       |                       |
+| **Digital Voltage Channels**                                   |                       |                       |                       |
+|   Input Voltage                                                | -6 V                  |                       | 6 V                   | 
+|   Threshold Voltage (Shared, Adjustable)                       | -6 V                  |                       | 6 V                   | 
+|   Input Offset Voltage (Design Data)                           |                       | 3 mV                  |                       | 
+|   Propagation Delay (H -> L, 1 Vpp)                            |                       | 6 µs                  |                       | 
+|   Propagation Delay (L -> H, 1 Vpp)                            |                       | 4 µs                  |                       | 
+|   DC Input Leakage Current (Design Data)                       |                       | < 1 pA                |                       | 
+| **Current Channels**                                           |                       |                       |                       |
 |   HI Input Current                                             | -500 mA               |                       | 500 mA                | 
 |   HI RMS Noise Floor (1 kSPS)                                  |                       |                       |                       | 
 |   HI RMS Noise Floor (64 kSPS)                                 |                       |                       |                       | 
@@ -30,6 +37,6 @@ Specifications
 |   LOW RMS Noise Floor (64 kSPS)                                |                       |                       |                       | 
 |   LOW DC Accuracy                                              |                       |                       |                       | 
 |   LOW Temperature Drift (Design Data) [/°C]                    |                       | 206 pA + 61 ppm       |                       | 
-|   DC Input Resistance                                          |                       |                       |                       | 
+|   DC Input Resistance                                          |                       | > 1 TΩ                |                       | 
 |   Range Switching Time                                         |                       |                       |                       | 
-|   Transient Burden Voltage (500 mA step)                       |                       |                       |                       | 
+|   Transient Burden Voltage (500 mA Step)                       |                       |                       |                       | 
