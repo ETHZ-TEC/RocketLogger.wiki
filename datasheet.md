@@ -26,7 +26,7 @@ Specifications
 |   Propagation Delay (H -> L, 1 Vpp)                            |                       | 6 µs                  |                       | 
 |   Propagation Delay (L -> H, 1 Vpp)                            |                       | 4 µs                  |                       | 
 |   DC Input Leakage Current (Design Data, Comparator Only)      |                       | < 1 pA                |                       | 
-|   Input Capacitance                                            |                       | 2 pF                  |                       | 
+|   Input Capacitance                                            |                       | 4 pF                  |                       | 
 | **Current Channels**                                           |                       |                       |                       |
 |   HI Input Current                                             | -500 mA               |                       | 500 mA                | 
 |   HI RMS Noise Floor (1 kSPS)                                  |                       |                       |                       | 
@@ -39,6 +39,6 @@ Specifications
 |   LOW DC Accuracy                                              |                       |                       |                       | 
 |   LOW Temperature Drift (Design Data) [/°C]                    |                       | 206 pA + 61 ppm       |                       | 
 |   DC Input Resistance                                          |                       | > 1 TΩ                |                       | 
-|   Input Capacitance                                            |                       | 3 pF                  |                       | 
+|   Input Capacitance                                            |                       | 6 pF                  |                       | 
 |   Range Switching Time                                         |                       |                       |                       | 
 |   Transient Burden Voltage (500 mA Step)                       |                       |                       |                       | 
