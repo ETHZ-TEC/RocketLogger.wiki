@@ -4,7 +4,7 @@ Hardware Initial Operation
 Once the RocketLogger is assembled, the hardware should be tested quickly. The [extended](#extended) section serves for debugging purposes. You will need:
   * A multimeter
   * A tiny screwdriver or knife
-  * [Extended only] One/two power supplies with current measuring capability
+  * [Extended only] One or two power supplies with current limiting and measuring capability 
 
 Quick
 ------
@@ -19,12 +19,18 @@ Quick
 
 Extended
 ------------
-
-1. Connect 5V (pins 7, 8) and 3.3V (pins 3, 4) to the P9 header with a lab PSU (testing these sequentially is also possible)
-  1. Current limits: 5V -> 500 mA, 3.3V -> 100 mA
-  2. The idle currents should be: 5V -> 140mA, 3.3V -> 2 mA
-  3. Leave the 5V power supply connected
-2. Check all the voltage supply test points
+1. Connect GND (P9 pins 1, 2 / TP413), all voltages are referenced to this connection
+2. Connect 5 V (P9 pins 7, 8 / TP412) using a lab PSU
+    1. Current Limit: 500 mA
+    2. The current draw should be close to 0 mA
+3. Connect 5 V or 3.3 V to PowerEnable (P9 pin 13 / TP414)
+    1. The current draw should be 5mA or 3.3mA respectively (1kΩ resistor to GND)
+    2. The current draw on the 5V rail should now be: xxx mA  +/- 20 mA
+4. Connect 3.3 V (P9 pins 3, 4 / TP414)
+  1. Current limit: 20 mA
+  2. The idle current draw should be less than 10 mA
+  3. Leave the 5 V power supply and PowerEnable connected for the following tests
+5. Check all the voltage supply test points
   1. TP402: +6.8 V
   2. TP403: -6.8 V
   3. TP408: +6 V
@@ -33,8 +39,8 @@ Extended
   6. TP410: -2.5 V
   7. TP407: +5 V
   8. TP406: -5 V
-3. Check the compensation test points
+6. Check the compensation test points
   1. TP404: +400 mV
   2. TP405: -400 mV
-4. Disconnect the power supplies
+4. Disable and disconnect the power supplies
 5. Continue with the [quick](#quick) section
