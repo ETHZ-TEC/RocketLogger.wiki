@@ -26,7 +26,7 @@ Extended
 3. Connect 5 V or 3.3 V to PowerEnable (P9 pin 13 / TP414)
     1. The current draw should be 5mA or 3.3mA respectively (1kΩ resistor to GND)
     2. The current draw on the 5V rail should now be: xxx mA  +/- 20 mA
-4. Connect 3.3 V (P9 pins 3, 4 / TP414)
+4. Connect 3.3 V (P9 pins 3, 4 / TP415)
   1. Current limit: 20 mA
   2. The idle current draw should be less than 10 mA
   3. Leave the 5 V power supply and PowerEnable connected for the following tests
