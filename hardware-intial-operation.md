@@ -25,22 +25,22 @@ Extended
     2. The current draw should be close to 0 mA
 3. Connect 5 V or 3.3 V to PowerEnable (P9 pin 13 / TP414)
     1. The current draw should be 5mA or 3.3mA respectively (1kΩ resistor to GND)
-    2. The current draw on the 5V rail should now be: xxx mA  +/- 20 mA
+    2. The current draw on the 5V rail should now be: 135 mA  ± 20 mA
 4. Connect 3.3 V (P9 pins 3, 4 / TP415)
   1. Current limit: 20 mA
-  2. The idle current draw should be less than 10 mA
+  2. The idle current draw should be less than 10 mA (measured: 0.27 mA)
   3. Leave the 5 V power supply and PowerEnable connected for the following tests
 5. Check all the voltage supply test points
-  1. TP402: +6.8 V
-  2. TP403: -6.8 V
-  3. TP408: +6 V
-  4. TP409: -6 V
-  5. TP411: +2.5 V
-  6. TP410: -2.5 V
-  7. TP407: +5 V
-  8. TP406: -5 V
+  1. TP402: +6.8 V ± 0.3 V
+  2. TP403: -6.8 V ± 0.3 V
+  3. TP408: +6 V ± 0.25 V
+  4. TP409: -6 V ± 0.25 V
+  5. TP411: +2.5 V  ± 0.1 V
+  6. TP410: -2.5 V  ± 0.1 V
+  7. TP407: +5 V ± 0.15 V
+  8. TP406: -5 V ± 0.15 V
 6. Check the compensation test points
-  1. TP404: +400 mV
-  2. TP405: -400 mV
+  1. TP404: +400 mV  ± 50 mV
+  2. TP405: -400 mV  ± 50 mV
 4. Disable and disconnect the power supplies
 5. Continue with the [quick](#quick) section
