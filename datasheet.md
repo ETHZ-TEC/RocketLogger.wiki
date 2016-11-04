@@ -2,7 +2,7 @@ RocketLogger Datasheet
 ======================
 
 Absolute Maximum Ratings
---------------
+------------------------
 |                                                                                            | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Supply Voltage                                                                             | -0.3 V                |                       | 5.5 V                 | 
@@ -12,7 +12,7 @@ Absolute Maximum Ratings
 
 
 Recommended Operating Conditions	
---------------
+--------------------------------
 |                                                                                            | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Supply Voltage                                                                             | 4.75 V                |                       | 5.25 V                | 
@@ -62,3 +62,9 @@ Specifications
 |   Range Switching Time (0 to 5-500 mA step)                                                |                       | 1.4 µs                |                       | 
 |   Transient Burden Voltage (500 mA Step, during range switching)                           |                       | 430 mV                |                       | 
 |   Transient Burden Voltage (100 mA Step, during range switching)                           |                       | 185 mV                |                       | 
+
+Typical Characteristics
+-----------------------
+
+### Transient Burden Voltage
+![Transiet Burden Voltage](figures/range_switching_burden_voltage.png)
