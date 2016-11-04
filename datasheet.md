@@ -17,7 +17,8 @@ Specifications
 |   RMS Noise Floor (1 kSPS)                                     |                       |                       |                       | 
 |   RMS Noise Floor (64 kSPS)                                    |                       |                       |                       | 
 |   DC Accuracy                                                  |                       |                       |                       | 
-|   DC Input Leakage Current                                     |                       |                       |                       | 
+|   Input Capacitance                                            |                       | 6 pF                  |                       | 
+|   DC Input Leakage Current (Within Input Voltage Range)        |                       |                       |                       | 
 |   Temperature Drift (Design Data) [/°C]                        |                       | 1.23 µV + 61 ppm      |                       | 
 | **Digital Voltage Channels**                                   |                       |                       |                       |
 |   Input Voltage                                                | -6 V                  |                       | 6 V                   | 
@@ -38,7 +39,6 @@ Specifications
 |   LOW RMS Noise Floor (64 kSPS)                                |                       |                       |                       | 
 |   LOW DC Accuracy                                              |                       |                       |                       | 
 |   LOW Temperature Drift (Design Data) [/°C]                    |                       | 206 pA + 61 ppm       |                       | 
-|   DC Input Resistance                                          |                       | > 1 TΩ                |                       | 
-|   Input Capacitance                                            |                       | 6 pF                  |                       | 
+|   DC Input Resistance (Within Input Voltage Range)             |                       | > 1 TΩ                |                       | 
 |   Range Switching Time                                         |                       |                       |                       | 
 |   Transient Burden Voltage (500 mA Step)                       |                       |                       |                       | 
