@@ -13,8 +13,9 @@ Setup
 
 Measurements
 ------------
+1. [Measurement Manual](measurement-manual)
 1. [Web Interface Guide](web-interface)
-1. [Measurement Use Cases](measurement)
+1. [Measurement Use Cases](measurement-usecases)
 
 Hardware
 ------------
