@@ -19,10 +19,10 @@ RocketLogger Software Installation Guide
 
 
 ### Webserver
-* Uninstall default webserver: `apt remove apache2`
-* Uninstall beaglebone script server and tutorial hosting: `apt remove bonescript bone101`
-* Install new webserver: `apt install lighttpd`
-* In `\etc\lighttpd.conf` change lighttpd document root to `/var/www`
+* Uninstall default webserver: `apt-get remove apache2`
+* Uninstall beaglebone script server and tutorial hosting: `apt-get remove bonescript bone101`
+* Install new webserver: `apt-get install lighttpd`
+* In `/etc/lighttpd/lighttpd.conf` change lighttpd document root to `/var/www`
 * Enable php in lighttpd
 ```
 sudo lighty-enable-mod fastcgi 
