@@ -1,10 +1,27 @@
 RocketLogger Datasheet
 ======================
 
+Absolute Maximum Ratings
+--------------
+|                                                                                            | MIN                   | TYP                   | MAX                   | 
+| :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
+| Supply Voltage                                                                             | -0.3 V                |                       | 5.5 V                 | 
+| Current Channel Input Current                                                              |                       |                       | ± 1 A                 | 
+| Voltage Channel Input Voltage                                                              |                       |                       | ± 25 V                | 
+| Voltage Channel Input Voltage                                                              |                       |                       | ± 10 mA               | 
+
+
+Recommended Operating Conditions	
+--------------
+|                                                                                            | MIN                   | TYP                   | MAX                   | 
+| :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
+| Supply Voltage                                                                             | 4.75 V                |                       | 5.25 V                | 
+| Current Channel Input Current                                                              |                       |                       | ± 500 mA              | 
+| Voltage Channel Input Voltage                                                              |                       |                       | ± 6 V                 | 
+
 
 Specifications
 --------------
-
 |                                                                                            | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Sampling Rate                                                                              | 1 kSPS                |                       | 64 kSPS               | 
@@ -42,5 +59,6 @@ Specifications
 |   LOW RMS Noise Floor (64 kSPS)                                                            |                       |                       |                       | 
 |   LOW DC Accuracy                                                                          |                       |                       |                       | 
 |   LOW Temperature Drift (Design Data) [/°C]                                                |                       | 206 pA + 61 ppm       |                       | 
-|   Range Switching Time                                                                     |                       |                       |                       | 
-|   Transient Burden Voltage (500 mA Step)                                                   |                       |                       |                       | 
+|   Range Switching Time (0 to 5-500 mA step)                                                |                       | 1.4 µs                |                       | 
+|   Transient Burden Voltage (500 mA Step, during range switching)                           |                       | 430 mV                |                       | 
+|   Transient Burden Voltage (100 mA Step, during range switching)                           |                       | 185 mV                |                       | 
