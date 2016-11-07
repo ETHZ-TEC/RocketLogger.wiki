@@ -30,8 +30,8 @@ Specifications
 | Output Data Rate                                                                           |                       |                       |                       | 
 | **Voltage Channels**                                                                       |                       |                       |                       |
 |   Input Voltage                                                                            | -5.5 V                |                       | 5.5 V                 | 
-|   Analog Bandwidth (4 Vpp)                                                                 | 262 Hz                |                       | 10 kHz                | 
-|   Analog Bandwidth (10 Vpp)                                                                | 262 Hz                |                       | ?? kHz                | 
+|   Analog Bandwidth (100 mVpp)                                                              |                       | 10 kHz                |                       | 
+|   Analog Bandwidth (10 Vpp)                                                                |                       | 9.5 kHz               |                       | 
 |   RMS Noise Floor (1 kSPS)                                                                 |                       |                       |                       | 
 |   RMS Noise Floor (64 kSPS)                                                                |                       |                       |                       | 
 |   DC Accuracy                                                                              |                       |                       |                       | 
@@ -48,8 +48,8 @@ Specifications
 |   Input Capacitance                                                                        |                       | 4 pF                  |                       | 
 | **Current Channels**                                                                       |                       |                       |                       |
 |   HI Input Current                                                                         | -500 mA               |                       | 500 mA                | 
-|   Analog Bandwidth (40 mApp)                                                               | 262 Hz                |                       | 10 kHz                | 
-|   Analog Bandwidth (1 App)                                                                 | 262 Hz                |                       | ?? kHz                | 
+|   Analog Bandwidth (4 mApp)                                                                |                       | 9.5 kHz               |                       | 
+|   Analog Bandwidth (400 mApp)                                                              |                       | 9.5 kHz               |                       | 
 |   HI RMS Noise Floor (1 kSPS)                                                              |                       |                       |                       | 
 |   HI RMS Noise Floor (64 kSPS)                                                             |                       |                       |                       | 
 |   HI DC Accuracy                                                                           |                       |                       |                       | 
