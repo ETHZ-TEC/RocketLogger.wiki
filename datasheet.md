@@ -68,3 +68,9 @@ Typical Characteristics
 
 ### Transient Burden Voltage
 ![Transiet Burden Voltage](figures/range_switching_burden_voltage.png)
+
+### Voltage Channel Frequency Response
+![Voltage Channel Frequency Response](figures/frequency_rersponse_v.png)
+
+### Current Channel Frequency Response
+![Current Channel Frequency Response](figures/frequency_rersponse_i.png)
