@@ -32,8 +32,8 @@ Specifications
 |   Input Voltage                                                                            | -5.5 V                |                       | 5.5 V                 | 
 |   Analog Bandwidth (100 mVpp)                                                              |                       | 10 kHz                |                       | 
 |   Analog Bandwidth (10 Vpp)                                                                |                       | 9.5 kHz               |                       | 
-|   RMS Noise Floor (1 kSPS)                                                                 |                       |                       |                       | 
-|   RMS Noise Floor (64 kSPS)                                                                |                       |                       |                       | 
+|   Noise Floor (1 kSPS, 0.1 - 500 Hz)                                                       |                       | 5.9 µVrms             |                       | 
+|   Noise Floor (64 kSPS, 0.1 - 32 kHz)                                                      |                       | 1.38 mVrms            |                       | 
 |   DC Accuracy                                                                              |                       |                       |                       | 
 |   Input Capacitance                                                                        |                       | 6 pF                  |                       | 
 |   DC Input Leakage Current (Within Input Voltage Range)                                    |                       | ~ 5 pA                |                       | 
