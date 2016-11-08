@@ -35,7 +35,7 @@ Specifications
 |   Analog Bandwidth (10 Vpp)                                                                |                       | 9.5 kHz               |                       | 
 |   Noise Floor (1 kSPS, 0.1 - 500 Hz)                                                       |                       | 5.9 µVrms             |                       | 
 |   Noise Floor (64 kSPS, 0.1 - 32 kHz)                                                      |                       | 1.38 mVrms            |                       | 
-|   DC Accuracy                                                                              |                       | [tbd]                 |                       | 
+|   DC Accuracy (24h)                                                                        |                       | 0.02 % + 13 µV        |                       | 
 |   Input Capacitance                                                                        |                       | 6 pF                  |                       | 
 |   DC Input Leakage Current (Within Input Voltage Range)                                    |                       | ~ 5 pA                |                       | 
 |   Temperature Drift (Design Data) [/°C]                                                    |                       | 1.23 µV + 61 ppm      |                       | 
@@ -53,12 +53,13 @@ Specifications
 |   Analog Bandwidth (400 mApp)                                                              |                       | 9.5 kHz               |                       | 
 |   HI RMS Noise Floor (1 kSPS)                                                              |                       | [tbd] < 1.33 µVrms    |                       | 
 |   HI RMS Noise Floor (64 kSPS)                                                             |                       | [tbd] < 72 µVrms      |                       | 
-|   HI DC Accuracy                                                                           |                       | [tbd]                 |                       | 
+|   HI DC Accuracy (24h, possibly limited by SMU)                                            |                       | 0.09% + 3 µA          |                       | 
+|   HI DC Accuracy (24h, 0 to ± 100 mA)                                                      |                       | 0.02% + 3 µA          |                       | 
 |   HI Temperature Drift (Design Data) [/°C]                                                 |                       | 5.39 µA + 121 ppm     |                       | 
 |   LOW Input Current                                                                        | -2 mA                 |                       | 2 mA                  | 
 |   LOW RMS Noise Floor (1 kSPS)                                                             |                       | [tbd] < 1.75 nVrms    |                       | 
 |   LOW RMS Noise Floor (64 kSPS)                                                            |                       | [tbd] < 390 nVrms     |                       | 
-|   LOW DC Accuracy                                                                          |                       | [tbd]                 |                       | 
+|   LOW DC Accuracy                                                                          |                       | 0.03 % + 4 nA         |                       | 
 |   LOW Temperature Drift (Design Data) [/°C]                                                |                       | 206 pA + 61 ppm       |                       | 
 |   Range Switching Time (0 to 5-500 mA step)                                                |                       | 1.4 µs                |                       | 
 |   Transient Burden Voltage (500 mA Step, during range switching)                           |                       | 430 mV                |                       | 
