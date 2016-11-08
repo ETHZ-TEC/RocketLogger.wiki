@@ -1,10 +1,6 @@
 RocketLogger Datasheet
 ======================
 
-Physical Dimensions
-------------------------
-[TBD] With/Without BeagleBone Green
-
 
 Absolute Maximum Ratings
 ------------------------
@@ -68,6 +64,7 @@ Specifications
 |   Transient Burden Voltage (500 mA Step, during range switching)                           |                       | 430 mV                |                       | 
 |   Transient Burden Voltage (100 mA Step, during range switching)                           |                       | 185 mV                |                       | 
 
+
 Typical Characteristics
 -----------------------
 
@@ -79,3 +76,12 @@ Typical Characteristics
 
 ### Current Channel Frequency Response
 ![Current Channel Frequency Response](figures/frequency_rersponse_i.png)
+
+Physical Dimensions
+-------------------
+| Dimension                            | Value                      |
+| :----------------------------------- | :------------------------- |
+| Size (RocketLogger Cape)             | 100 mm x 68 mm             |
+| Size (With BeagleBone Green)         | 103 mm x 68 mm x 24 mm     |
+
+![Physical Dimensions](figures/physical_dimensions.png)
