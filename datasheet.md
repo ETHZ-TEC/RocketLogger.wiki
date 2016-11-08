@@ -1,6 +1,11 @@
 RocketLogger Datasheet
 ======================
 
+Physical Dimensions
+------------------------
+[TBD] With/Without BeagleBone Green
+
+
 Absolute Maximum Ratings
 ------------------------
 |                                                                                            | MIN                   | TYP                   | MAX                   | 
