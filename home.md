@@ -22,3 +22,4 @@ Hardware
 1. [Initial Operation](hardware-intial-operation)
 2. [Design Data](design-data) 
 3. [Datasheet](datasheet)
+4. [Parameter Measurement](parameter-measurement)
