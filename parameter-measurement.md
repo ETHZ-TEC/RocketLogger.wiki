@@ -11,7 +11,7 @@
     * -2mA:20µA:2mA (measure both channels separately)
 * Analyze the data in MATLAB:
 
-```Matlab
+```matlab
 v_ideal = rl_gen_dual_sweep_values(-5.5,5.5, 0.1);
 v_rld = rld('20161108_accuracy24h_v.rld');
 v_data = v_rld.get_data({'V1', 'V2', 'V3', 'V4'});
@@ -22,7 +22,7 @@ end
 rl_pareto_error(v_ideal, v_residual');
 ```
 
-```Matlab
+```matlab
 ih_ideal = rl_gen_dual_sweep_values(-0.5,0.5, 0.002);
 ih_rld = rld('20161108_accuracy24h_ih.rld');
 ih_data = ih_rld.get_data({'I1H', 'I2H'});
@@ -35,7 +35,7 @@ rl_pareto_error(ih_ideal, ih_residual');
 ```
 
 
-```Matlab
+```matlab
 ih_100ma_ideal = rl_gen_dual_sweep_values(-0.1,0.1, 0.002);
 ih_100ma_rld = rld('20161108_accuracy24h_ih_100m.rld');
 ih_100ma_data = ih_100ma_rld.get_data({'I1H', 'I2H'});
@@ -47,7 +47,7 @@ end
 >> rl_pareto_error(ih_100ma_ideal, ih_100ma_residual');
 ```
 
-```Matlab
+```matlab
 il_ideal = rl_gen_dual_sweep_values(-2e-3,2e-3, 20e-6);
 i1l_rld = rld('20161108_accuracy24h_i1l.rld');
 i2l_rld = rld('20161108_accuracy24h_i2l.rld');
