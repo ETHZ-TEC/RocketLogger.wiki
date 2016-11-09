@@ -57,10 +57,11 @@ Specifications
 |   HI DC Accuracy (24h, 0 to ± 100 mA)                                                      |                       | 0.02% + 3 µA          |                       | 
 |   HI Temperature Drift (Design Data) [/°C]                                                 |                       | 5.39 µA + 121 ppm     |                       | 
 |   LOW Input Current                                                                        | -2 mA                 |                       | 2 mA                  | 
-|   LOW RMS Noise Floor (1 kSPS)                                                             |                       | [tbd] < 1.75 nVrms    |                       | 
-|   LOW RMS Noise Floor (64 kSPS)                                                            |                       | [tbd] < 390 nVrms     |                       | 
+|   LOW RMS Noise Floor (1 kSPS)                                                             |                       | [tbd] < 1.75 nArms    |                       | 
+|   LOW RMS Noise Floor (64 kSPS)                                                            |                       | [tbd] < 390 nArms     |                       | 
 |   LOW DC Accuracy                                                                          |                       | 0.03 % + 4 nA         |                       | 
 |   LOW Temperature Drift (Design Data) [/°C]                                                |                       | 206 pA + 61 ppm       |                       | 
+|   DC Burden Voltage (500 mA)                                                               |                       | [tbd]                 |                       | 
 |   Range Switching Time (0 to 5-500 mA step)                                                |                       | 1.4 µs                |                       | 
 |   Transient Burden Voltage (500 mA Step, during range switching)                           |                       | 430 mV                |                       | 
 |   Transient Burden Voltage (100 mA Step, during range switching)                           |                       | 185 mV                |                       | 
