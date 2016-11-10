@@ -24,6 +24,19 @@ To generate the current transients you may use a lab PSU and a resistor. Choose 
 
 Use the SMU to source 5.5 V (analog) or 6 V (digital) to the voltage channel and perform the current measurement (10 nA range). Directly connect the RocketLogger probes to the SMU, don't use the SMU cables. Don't touch the SMU, the RocketLogger, or the cables. If the SMU hits the source limit, it may be caused by interference due to the connection (especially if you are using long cables).
 
+## Input Capacitance Measurement
+
+Use an oscilloscope with a high-speed (and low-capacitance) probe (e.g. TAP1500) and a resistor to measure the rise time. The probe will also act as a 1 MΩ pull-down resistor to GND, so you only need to suddenly connect the voltage channel to a voltage source (PSU). Measure the 0 % to 63.2 % rise time with the oscilloscope, the high value will be `V_in = V_src * R_src/(R + R_osc)`. The input capacitance can then be calculated as: `C_in = t_rise * (R + R_osc) / (R_osc * R)  - C_osc`.
+
+Symbols:
+```
+V_src:   PSU Voltage
+R:       Resistor between PSU and voltage channel
+R_osc:   Oscilloscope probe resistance _(to GND)
+O_osc:   Oscilloscope probe capacitance (to GND)
+C_in:    RocketLogger input capacitance
+```
+
 ## DC Accuracy Measurements
 
 * Calibrate the RocketLogger, zero its offset
