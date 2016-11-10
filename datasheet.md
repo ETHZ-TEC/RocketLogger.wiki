@@ -72,6 +72,7 @@ Typical Characteristics
 
 ### Transient Burden Voltage
 ![Transiet Burden Voltage](figures/range_switching_burden_voltage.png)
+Oscilloscope settings: 20 MHz BW, High-Resolution Mode
 
 ### Voltage Channel Frequency Response
 ![Voltage Channel Frequency Response](figures/frequency_rersponse_v.png)

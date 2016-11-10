@@ -10,7 +10,15 @@ Use a waveform generator to generate a sine frequency-sweep with a fixed amplitu
 
 ## Noise Floor
 
-Connect the voltage channels to the RocketLogger GND and disconnect the current probes. Capture 10s of data at 1 kSPS and import it into Matlab. Calculate the RMS noise floor using `std(data_rld.get_data({'I1L'}))`. Note that you may get additional 50 Hz interference, if you connect the probes. Use `figure; rl_aux_plot_psd(data_rld.get_data({'I2L'}), 1e3);` to check measurement spectrum.
+Connect the voltage channels to the RocketLogger GND and disconnect the current probes. Capture 10s of data at 1 kSPS and import it into Matlab. Calculate the RMS noise floor using `std(data_rld.get_data({'I1L'}))`. Note that you may get additional 50 Hz interference, if you connect the probes. Use `figure; rl_aux_plot_psd(data_rld.get_data({'I2L'}), 1e3);` to check the spectrum of the measurement.
+
+## Burden Voltage Measurement
+
+Perform a 4 terminal resistance measurement: Use a SMU to source a current of 500 mA into the current range of the RocketLogger. Measure the voltage across the SMA connector terminals with the SMU or a multimeter.
+
+## Range Switching Time and Burden Voltage
+
+To generate the current transients you may use a lab PSU and a resistor. Choose the voltage and resistor to get the desired target current. Try to keep the voltage between 0.5 V and 5 V to avoid problems with the lab PSU and respect the power limit for the resistor (typ. 250 mW, P=V^2/R). A relatively reliable way to get the actual transient is to connect/disconnect the lab plugs manually. Still, some of the generated transients will not be perfect steps and the burden voltage will reflect this (repeat the measurement until you get a clean transient). Use an oscilloscope to measure the burden voltage at the SMA connector. Limit the bandwidth to 20 Mhz and use the high resolution mode of the oscilloscope to get a clean measurement.
 
 ## DC Accuracy Measurements
 
