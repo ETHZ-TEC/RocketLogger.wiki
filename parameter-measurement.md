@@ -6,7 +6,11 @@ Power the RocketLogger and the BeagleBone from a lab PSU (5V, 1A max). Supply an
 
 ## Frequency Response
 
-Use a waveform generator to generate a sine frequency-sweep with a fixed amplitude. Signal generators usually have an output impedance of 50 Ω and calculate their amplitudes for a matched output, this allows us to use them for both current (/50 Ω) and voltage sourcing (x2). The frequency change should be logarithmic from 10 Hz to 100 kHz and last for about 20 s. Sample the signal(s) with the RocketLogger at the maximum amplitude and isolate a single sweep in the Matlab data. Use `rl_aux_freq_resp( data, dcValue)` to plot the frequency response.
+Use a waveform generator to generate a sine frequency-sweep with a fixed amplitude. Signal generators usually have an output impedance of 50 Ω and calculate their amplitudes for a matched output, this allows us to use them for both current (/50 Ω) and voltage sourcing (x2). The frequency change should be logarithmic from 10 Hz to 100 kHz and last for about 20 s. Sample the signal(s) with the RocketLogger at 64 kSPS and isolate a single sweep in the Matlab data. Use `rl_aux_freq_resp(data, dcValue)` to plot the frequency response.
+
+## Noise Floor
+
+Connect the voltage channels to the RocketLogger GND and disconnect the current probes. Capture 10s of data at 1 kSPS and import it into Matlab. Calculate the RMS noise floor using `std(data_rld.get_data({'I1L'}))`. Note that you may get additional 50 Hz interference, if you connect the probes. Use `figure; rl_aux_plot_psd(data_rld.get_data({'I2L'}), 1e3);` to check measurement spectrum.
 
 ## DC Accuracy Measurements
 
