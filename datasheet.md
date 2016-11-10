@@ -9,7 +9,7 @@ Absolute Maximum Ratings
 | Supply Voltage                                                                             | -0.3 V                |                       | 5.5 V                 | 
 | Current Channel Input Current                                                              |                       |                       | ± 1 A                 | 
 | Voltage Channel Input Voltage                                                              |                       |                       | ± 25 V                | 
-| Voltage Channel Input Voltage                                                              |                       |                       | ± 10 mA               | 
+| Voltage Channel Input Current                                                              |                       |                       | ± 10 mA               | 
 
 
 Recommended Operating Conditions	
@@ -18,7 +18,7 @@ Recommended Operating Conditions
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Supply Voltage                                                                             | 4.75 V                |                       | 5.25 V                | 
 | Current Channel Input Current                                                              |                       |                       | ± 500 mA              | 
-| Voltage Channel Input Voltage                                                              |                       |                       | ± 6 V                 | 
+| Voltage Channel Input Voltage                                                              |                       |                       | ± 5.5 V               | 
 
 
 Specifications
