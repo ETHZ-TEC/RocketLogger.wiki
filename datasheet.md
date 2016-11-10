@@ -61,7 +61,7 @@ Specifications
 |   LOW RMS Noise Floor (64 kSPS)                                                            |                       | [tbd] < 390 nArms     |                       | 
 |   LOW DC Accuracy                                                                          |                       | 0.03 % + 4 nA         |                       | 
 |   LOW Temperature Drift (Design Data) [/°C]                                                |                       | 206 pA + 61 ppm       |                       | 
-|   DC Burden Voltage (500 mA)                                                               |                       | [tbd]                 |                       | 
+|   DC Burden Voltage (500 mA, excluding probes)                                             |                       | 53 mV                 |                       | 
 |   Range Switching Time (0 to 5-500 mA step)                                                |                       | 1.4 µs                |                       | 
 |   Transient Burden Voltage (500 mA Step, during range switching)                           |                       | 430 mV                |                       | 
 |   Transient Burden Voltage (100 mA Step, during range switching)                           |                       | 185 mV                |                       | 
