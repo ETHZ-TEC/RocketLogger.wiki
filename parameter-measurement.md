@@ -1,5 +1,13 @@
 # Parameter Measurement
 
+## Power Consumption
+
+Power the RocketLogger and the BeagleBone from a lab PSU (5V, 1A max). Supply an input current of ??? mA to both current channels and an input voltage of ??? V to all voltage channels. Measure the current draw from the PSU.
+
+## Frequency Response
+
+Use a waveform generator to generate a sine frequency-sweep with a fixed amplitude. Signal generators usually have an output impedance of 50 Ω and calculate their amplitudes for a matched output, this allows us to use them for both current (/50 Ω) and voltage sourcing (x2). The frequency change should be logarithmic from 10 Hz to 100 kHz and last for about 20 s. Sample the signal(s) with the RocketLogger at the maximum amplitude and isolate a single sweep in the Matlab data. Use `rl_aux_freq_resp( data, dcValue)` to plot the frequency response.
+
 ## DC Accuracy Measurements
 
 * Calibrate the RocketLogger, zero its offset
@@ -44,7 +52,7 @@ for i=1:2
     ih_100ma_measured(:,i) = average_points(ih_100ma_data(:,i), 201, 2e-3, 250);
     ih_100ma_residual(:,i) = ih_100ma_ideal-ih_100ma_measured(:,i)';
 end
->> rl_pareto_error(ih_100ma_ideal, ih_100ma_residual');
+rl_pareto_error(ih_100ma_ideal, ih_100ma_residual');
 ```
 
 ```matlab
