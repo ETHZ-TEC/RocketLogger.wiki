@@ -2,7 +2,7 @@
 
 ## Power Consumption
 
-Power the RocketLogger and the BeagleBone from a lab PSU (5V, 1A max). Supply an input current of ??? mA to both current channels and an input voltage of ??? V to all voltage channels. Measure the current draw from the PSU.
+Power the RocketLogger and the BeagleBone from the SMU (5V, 4W measurement at the RocketLogger) over the 5V_VDD pins. Supply an input current of 500 mA to both current channels and an input voltage of 5 V to all voltage channels. Start a measurement at 64 kSPS and measure the current draw from the SMU at a high samplerate (900 SPS). Average the measurement on a PC.
 
 ## Frequency Response
 
@@ -101,3 +101,11 @@ rl_pareto_error(il_ideal, il_residual');
 ```
 
 * Look at the plot of the offset error vs scale error
+
+## Digital Input Propagation Delay
+
+Enable the digital input buffer by setting the GPIO_23 (disable) to low. Connect the digital inputs to a signal generator and generate square waves with an amplitude of 1 Vpp around the threshold voltage (set using R401). Capture the trigger signal and the output of the digital buffer with an oscilloscope to measure the propagation delays.
+
+## Range Switching Thresholds
+
+Calibrate the RocketLogger and conect the current inputs to an SMU. Set up a dual linear sweep from -3 mA to +3 mA and capture it with the RocketLogger. Look at the Matlab plots to see the switching points.
