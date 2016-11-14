@@ -19,6 +19,9 @@ Measurement Recommendations
 * Use a sampling rate of at most 16kSPS for the best ADC performance.
 * Digital interfaces and other measurement equipment can draw significant currents. Disconnect them if necessary.
 * For input voltages outside the allowed voltage range, the voltage channels have a (differential) input resistance of 10kΩ.
+* Try to keep the area of any loops formed by the probes as small as possible. Even small, unshielded segments can result in noticable interference, usually from the 50 Hz grid frequency.
+* Keep RF transmitters away from the RocketLogger and its probes, whenever possible. WiFi dongles should be connected over an USB cable and kept at least ~40 cm away from the logger.
+* If you suspect a problem with the transient burden voltage, you cand force the RocketLogger into the High Range to disable the range switching.
 
 Input Structure
 ===============
@@ -29,7 +32,3 @@ Input Structure
 
 ## Voltage Channel Diagram
 ![Voltage Channel Diagram](figures/voltage_channel_diagram_min.png)
-
-
-Troubleshooting
-===============
