@@ -39,7 +39,7 @@ C_in:    RocketLogger input capacitance
 
 ## DC Accuracy Measurements
 
-* Calibrate the RocketLogger, zero its offset
+* Calibrate the RocketLogger, zero its offset (use rl_zero_cal)
 * Wait 24h
 * Run the following dual sweeps on the SMU (set the source range to auto, 500ms delay)
     * -5.5V:0.1V>5.5V
