@@ -21,7 +21,18 @@ Measurement Recommendations
 * For input voltages outside the allowed voltage range, the voltage channels have a (differential) input resistance of 10kΩ.
 * Try to keep the area of any loops formed by the probes as small as possible. Even small, unshielded segments can result in noticable interference, usually from the 50 Hz grid frequency.
 * Keep RF transmitters away from the RocketLogger and its probes, whenever possible. WiFi dongles should be connected over an USB cable and kept at least ~40 cm away from the logger.
-* If you suspect a problem with the transient burden voltage, you cand force the RocketLogger into the High Range to disable the range switching.
+
+Troubleshooting
+===============
+
+## The circuit under test behaves differently when the RocketLogger is attached
+Even though the range switching on the RocketLogger is very fast, it's still possible that it affects the CUT. You can force the RocketLogger into the high current range to see if the range switching is the cause of the problem. The DC burden voltage may also cause some problems, especially if high resistance probes are used.
+
+## There is a large ammount of 50 Hz / 100 Hz / 150 Hz interference on the signal
+Due to the low noise floor of the RocketLogger, even a small pickup of interference is noticeable. The best way to avoid this inteference, is to shield the entire circuit. For this purpose, the current probes of the RocketLogger are shielded and the voltage probes are guarded, but the CUT also has to be shielded. If complete shielding of the circuit is not possible, you can use twisted cables and try to keep the loop areas as small as possible.
+
+## Other Issues
+Refer to "Keithley: Low Level Measurements Handbook" for additional information on precision measurements.
 
 Input Structure
 ===============
