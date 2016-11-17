@@ -23,3 +23,4 @@ Hardware
 2. [Design Data](design-data) 
 3. [Datasheet](datasheet)
 4. [Parameter Measurement](parameter-measurement)
+5. [Hardware Improvements/Extensions](hardware-improvements)
