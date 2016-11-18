@@ -1,6 +1,7 @@
 RocketLogger Software Installation Guide
 ==================================
 * Download Debian 7.9 (Wheezy) image for the Beaglebone [here](https://beagleboard.org/latest-images) and flash it on the SD card
+* Install and update system components as explained on main page [todo]
 * Init folder structure: `mkdir /var/www/data /var/www/log /etc/rocketlogger`
 * Copy `calibration.dat` to `/etc/rocketlogger`
 
