@@ -6,6 +6,7 @@ RocketLogger Software Installation Guide
 * `cd ~/code/debian`
 * Run `./setup_beaglebone.sh`
 * Copy `calibration.dat` to `/etc/rocketlogger` [TBD]
+* Reboot
 
 ### Device Tree Overlay
 * `cd ~/code/dto`
