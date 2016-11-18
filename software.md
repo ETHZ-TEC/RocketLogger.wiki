@@ -4,6 +4,7 @@ RocketLogger Software Installation Guide
 * Install and update system components as explained on main page [todo]
 * Init folder structure: `mkdir /var/www/data /var/www/log /etc/rocketlogger`
 * Copy `calibration.dat` to `/etc/rocketlogger`
+* Copy debian folder an run `setup_beaglebone.sh`
 
 ### Device Tree Overlay
 * Copy dto folder
