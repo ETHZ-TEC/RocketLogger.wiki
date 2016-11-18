@@ -7,10 +7,10 @@ RocketLogger Software Installation Guide
 
 ### Device Tree Overlay
 * Copy dto folder
-* `dtc -O dtb -o ROCKETLOGGER-00A0.dtbo -b 0 -@ ROCKETLOGGER.dts`
-* `cp ROCKETLOGGER-00A0.dtbo /lib/firmware`
-* For new debian version: Compile and install device tree overlay: `make` and `sudo make install`
-* Load overlay at boot: `cp capemgr /etc/default/capemgr`
+* `dtc -O dtb -o dto/ROCKETLOGGER-00A0.dtbo -b 0 -@ dto/ROCKETLOGGER.dts`
+* `cp dto/ROCKETLOGGER-00A0.dtbo /lib/firmware`
+* Load overlay at boot: `cp dto/capemgr /etc/default/capemgr`
+* For new debian version: Compile and install device tree overlay: `make` and `sudo make install` [todo]
 
 
 ### Software
