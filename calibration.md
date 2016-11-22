@@ -39,12 +39,11 @@ Process
 				* Force High Range
 			* Low (I channels separate):
 				* Sweep: -1 mA -> 1 mA -> -1 mA
-3.  Calibration
-	* Matlab (see rl_do_cal.m)
-		* `[scales, offsets] = rl_calibrate( v, i1l, i1m, i1h, i2l, i2m, i2h);`
-		* Copy calibration.dat to /etc/rocketlogger on the BeagleBone
+3.  Calibration (Matlab)
+	* Adapt and run rl_do_cal.m
+	* Copy calibration.dat to /etc/rocketlogger on the BeagleBone
 
-Hints
+Hints (TODO: remove)
 -----
 * Before triggering the sweep, SMU output has to be on (to avoid noise on the measurement). There should also be a step between the initial measurement and the first calibration level -> set the SMU output to 0 before triggering.
 	* Alternatively you can start a sweep and then push the ON/OFF button twice to stop at another level.
