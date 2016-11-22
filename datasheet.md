@@ -41,7 +41,8 @@ Specifications
 |   Input Capacitance                                                                        |                       | 6 pF                  |                       | 
 |   DC Input Leakage Current (Within Input Voltage Range)                                    |                       | ~ 5 pA                |                       | 
 |   Temperature Drift (Design Data) [/°C]                                                    |                       | 1.23 µV + 61 ppm      |                       | 
-|   Interference from Current (500 mA, referenced to GND on connector)                       |                       | 1.25 mV               |                       | 
+|   Crosstalk from Current Channel (500 mA, referenced to GND on SMA connector)              |                       | 1.25 mV               |                       | 
+|   Crosstalk between Voltage Channels                                                       |                       | < 2 µV                |                       |
 | **Digital Voltage Channels**                                                               |                       |                       |                       |
 |   Input Voltage                                                                            | -6 V                  |                       | 6 V                   | 
 |   Threshold Voltage (Shared, Adjustable)                                                   | -6 V                  |                       | 6 V                   | 
@@ -68,6 +69,8 @@ Specifications
 |   Range Switching Time (0 to 5-500 mA step)                                                |                       | 1.4 µs                |                       | 
 |   Transient Burden Voltage (500 mA Step, during range switching)                           |                       | 430 mV                |                       | 
 |   Transient Burden Voltage (100 mA Step, during range switching)                           |                       | 185 mV                |                       | 
+|   Crosstalk between Current Channels                                                       |                       | -140 dB               |                       |
+|   Crosstalk from Voltage Channels                                                          |                       | < 2 nA                |                       |
 
 
 Typical Characteristics
