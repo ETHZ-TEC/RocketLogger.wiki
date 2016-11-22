@@ -60,12 +60,12 @@ rl_aux_pareto_error(v_ideal, v_residual');
 ```
 
 ```matlab
-ih_ideal = rl_cal.gen_dual_sweep_values(-0.5,0.5, 0.002);
+ih_ideal = rl_cal.gen_dual_sweep_values(-0.5,0.5, 0.010);
 ih_rld = rld('20161108_accuracy24h_ih.rld');
 ih_data = ih_rld.get_data({'I1H', 'I2H'});
 ih_data(:,1) = -ih_data(:,1);
 for i=1:2
-    ih_measured(:,i) = rl_aux_average_points(ih_data(:,i), 1001, 1e-3, 250);
+    ih_measured(:,i) = rl_aux_average_points(ih_data(:,i), 201, 10e-3, 250);
     ih_residual(:,i) = ih_ideal-ih_measured(:,i)';
 end
 rl_aux_pareto_error(ih_ideal, ih_residual');
