@@ -22,6 +22,7 @@ Measurement Recommendations
 * Try to keep the area of any loops formed by the probes as small as possible. Even small, unshielded segments can result in noticable interference, usually from the 50 Hz grid frequency.
 * Keep RF transmitters away from the RocketLogger and its probes, whenever possible. WiFi dongles should be connected over an USB cable and kept at least ~ 40 cm away from the logger.
 * When large currents are flowing through the RocketLogger current probes, you should use one voltage probe to measure the voltage drop across the ground connection and subtract it from the voltage mesaurements to get more precise readings.
+* Note that the crosstalk between the current channels can sometimes be significant, when measuring very high and very low currents at the same time.
 
 Troubleshooting
 ===============
