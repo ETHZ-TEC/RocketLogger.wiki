@@ -42,7 +42,7 @@ C_in:    RocketLogger input capacitance
 * Calibrate the RocketLogger, zero its offset (use rl_zero_cal)
 * Wait 24h
 * Run the following dual sweeps on the SMU (set the source range to auto, 500ms delay)
-    * -5.5V:0.1V>5.5V
+    * -5.5V:0.1V:5.5V
     * -500mA:10mA:500mA
     * -100mA:2mA:100mA
     * -2mA:20µA:2mA (measure both channels separately)
