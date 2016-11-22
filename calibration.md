@@ -10,7 +10,7 @@ Requirements
 Process
 -------
 
-1.  Reset Calibration (web)
+1.  Ignore Calibration (web)
 2.  Data acquisition
 	* General SMU settings:
 		* Two wire measurement
@@ -24,7 +24,7 @@ Process
 	* Sweep settings (Menu -> Source -> Sweep)
 		* Type:                Linear Dual
 		* Definition:     Points
-		* Points:             100
+		* Points:             101
 		* Source ranging:  Auto
 		* Source delay:        250 ms
 		* Once all the settings have been input (see also below), press generate, go to home and press trigger to start the sweep
@@ -37,7 +37,7 @@ Process
 			* High (both I channels at same time):
 				* Sweep: -100‌ mA -> 100 mA -> -100mA    (higher than 100mA does not work because of SMU range switching ???)
 				* Force High Range
-			* Low (both I channels separate):
+			* Low (I channels separate):
 				* Sweep: -1 mA -> 1 mA -> -1 mA
 3.  Calibration
 	* Matlab (see rl_do_cal.m)
