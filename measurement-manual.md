@@ -32,7 +32,7 @@ Even though the range switching on the RocketLogger is very fast, it's still pos
 Due to the low noise floor of the RocketLogger, even a small pickup of interference is noticeable. The best way to avoid this inteference, is to shield the entire circuit. For this purpose, the current probes of the RocketLogger are shielded and the voltage probes are guarded, but the CUT also has to be shielded. If complete shielding of the circuit is not possible, you can use twisted cables and try to keep the loop areas as small as possible.
 
 ## Other Issues
-Refer to "Keithley: Low Level Measurements Handbook" for additional information on precision measurements.
+Refer to ["Keithley: Low Level Measurements Handbook"](http://www.tek.com/document/handbook/low-level-measurements-handbook) for additional information on precision measurements.
 
 Input Structure
 ===============
