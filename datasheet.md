@@ -26,11 +26,11 @@ Specifications
 |                                                                                            | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Sampling Rate                                                                              | 1 kSPS                |                       | 64 kSPS               | 
-| Number of Samples                                                                          |                       |                       | [tbd]                 | 
+| Maximumum Measurement Duration                                                             |                       |                       | 136 years             | 
 | Power Consumption (64 kSPS, ± 500 mA input current, 5 V input voltage)                     |                       | 2.4 W                 |                       | 
 | Power Consumption (1 kSPS, ± 500 mA input current, 5 V input voltage)                      |                       | 2.15 W                |                       | 
 | Power Consumption (1 kSPS, 0 mA input current, 0 V input voltage)                          |                       | 2 W                   |                       | 
-| Output Data Rate                                                                           |                       |                       | [tbd]                 | 
+| Output Data Rate (Binary Format)                                                           |                       |                       | 8.29 GB/hour          | 
 | **Voltage Channels**                                                                       |                       |                       |                       |
 |   Input Voltage                                                                            | -5.5 V                |                       | 5.5 V                 | 
 |   Analog Bandwidth (100 mVpp)                                                              |                       | 10 kHz                |                       | 
