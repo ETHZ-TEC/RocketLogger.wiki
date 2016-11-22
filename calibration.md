@@ -23,28 +23,22 @@ Process
 			* Current Range: Auto
 	* Sweep settings (Menu -> Source -> Sweep)
 		* Type:                Linear Dual
-		* Definition:     Step
-		* Source ranging:  Best Fixed (to avoid SMU peaks)
+		* Definition:     Points
+		* Points:             100
+		* Source ranging:  Auto
 		* Source delay:        250 ms
 		* Once all the settings have been input (see also below), press generate, go to home and press trigger to start the sweep
 	* Channels:
 		* Voltages (all V channels at same time):
 			* Select all V channels
 			* Sweep: -5 V -> 5 V -> -5 V
-			* Step: 100 mV
-		* Currents (both I channels separate):
+		* Currents:
 			* Source Limit: 2V
-			* High:
-				* Sweep: -100‌ mA -> 100 mA -> -100mA    (higher than 100mA does not work because of SMU range switching)
-				* Step: 2mA
+			* High (both I channels at same time):
+				* Sweep: -100‌ mA -> 100 mA -> -100mA    (higher than 100mA does not work because of SMU range switching ???)
 				* Force High Range
-			* Medium:
-				* Sweep: -35 mA -> +35 mA -> -35 mA
-				* Step: 700 µA
-				* Force High Range
-			* Low:
+			* Low (both I channels separate):
 				* Sweep: -1 mA -> 1 mA -> -1 mA
-				* Step: 20 µA
 3.  Calibration
 	* Matlab (see rl_do_cal.m)
 		* `[scales, offsets] = rl_calibrate( v, i1l, i1m, i1h, i2l, i2m, i2h);`
