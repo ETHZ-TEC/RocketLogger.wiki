@@ -41,6 +41,7 @@ Specifications
 |   Input Capacitance                                                                        |                       | 6 pF                  |                       | 
 |   DC Input Leakage Current (Within Input Voltage Range)                                    |                       | ~ 5 pA                |                       | 
 |   Temperature Drift (Design Data) [/°C]                                                    |                       | 1.23 µV + 61 ppm      |                       | 
+|   Interference from Current (500 mA, referenced to GND on connector)                       |                       | 1.25 mV               |                       | 
 | **Digital Voltage Channels**                                                               |                       |                       |                       |
 |   Input Voltage                                                                            | -6 V                  |                       | 6 V                   | 
 |   Threshold Voltage (Shared, Adjustable)                                                   | -6 V                  |                       | 6 V                   | 
