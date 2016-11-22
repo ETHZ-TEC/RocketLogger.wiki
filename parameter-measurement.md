@@ -49,43 +49,43 @@ C_in:    RocketLogger input capacitance
 * Analyze the data in MATLAB:
 
 ```matlab
-v_ideal = rl_gen_dual_sweep_values(-5.5,5.5, 0.1);
+v_ideal = rl_cal.gen_dual_sweep_values(-5.5,5.5, 0.1);
 v_rld = rld('20161108_accuracy24h_v.rld');
 v_data = v_rld.get_data({'V1', 'V2', 'V3', 'V4'});
 for i=1:4
-    v_measured(:,i) = average_points(v_data(:,i), 221, 100e-3, 250);
+    v_measured(:,i) = rl_aux_average_points(v_data(:,i), 221, 100e-3, 250);
     v_residual(:,i) = v_ideal'-v_measured(:,i);
 end
-rl_pareto_error(v_ideal, v_residual');
+rl_aux_pareto_error(v_ideal, v_residual');
 ```
 
 ```matlab
-ih_ideal = rl_gen_dual_sweep_values(-0.5,0.5, 0.002);
+ih_ideal = rl_cal.gen_dual_sweep_values(-0.5,0.5, 0.002);
 ih_rld = rld('20161108_accuracy24h_ih.rld');
 ih_data = ih_rld.get_data({'I1H', 'I2H'});
 ih_data(:,1) = -ih_data(:,1);
 for i=1:2
-    ih_measured(:,i) = average_points(ih_data(:,i), 1001, 1e-3, 250);
+    ih_measured(:,i) = rl_aux_average_points(ih_data(:,i), 1001, 1e-3, 250);
     ih_residual(:,i) = ih_ideal-ih_measured(:,i)';
 end
-rl_pareto_error(ih_ideal, ih_residual');
+rl_aux_pareto_error(ih_ideal, ih_residual');
 ```
 
 
 ```matlab
-ih_100ma_ideal = rl_gen_dual_sweep_values(-0.1,0.1, 0.002);
+ih_100ma_ideal = rl_cal.gen_dual_sweep_values(-0.1,0.1, 0.002);
 ih_100ma_rld = rld('20161108_accuracy24h_ih_100m.rld');
 ih_100ma_data = ih_100ma_rld.get_data({'I1H', 'I2H'});
 ih_100ma_data(:,1) = -ih_100ma_data(:,1);
 for i=1:2
-    ih_100ma_measured(:,i) = average_points(ih_100ma_data(:,i), 201, 2e-3, 250);
+    ih_100ma_measured(:,i) = rl_aux_average_points(ih_100ma_data(:,i), 201, 2e-3, 250);
     ih_100ma_residual(:,i) = ih_100ma_ideal-ih_100ma_measured(:,i)';
 end
-rl_pareto_error(ih_100ma_ideal, ih_100ma_residual');
+rl_aux_pareto_error(ih_100ma_ideal, ih_100ma_residual');
 ```
 
 ```matlab
-il_ideal = rl_gen_dual_sweep_values(-2e-3,2e-3, 20e-6);
+il_ideal = rl_cal.gen_dual_sweep_values(-2e-3,2e-3, 20e-6);
 i1l_rld = rld('20161108_accuracy24h_i1l.rld');
 i2l_rld = rld('20161108_accuracy24h_i2l.rld');
 il_data(:,1) = i1l_rld.get_data({'I1L'});
@@ -93,11 +93,11 @@ t = i2l_rld.get_data({'I2L'});
 il_data(1:length(t),2) = t;
 
 for i=1:2
-    il_measured(:,i) = average_points(il_data(:,i), 401, 20e-6, 250);
+    il_measured(:,i) = rl_aux_average_points(il_data(:,i), 401, 20e-6, 250);
     il_residual(:,i) = il_ideal-il_measured(:,i)';
 end
 
-rl_pareto_error(il_ideal, il_residual');
+rl_aux_pareto_error(il_ideal, il_residual');
 ```
 
 * Look at the plot of the offset error vs scale error
