@@ -53,14 +53,14 @@ Specifications
 |   HI Input Current                                                                         | -500 mA               |                       | 500 mA                | 
 |   Analog Bandwidth (4 mApp)                                                                |                       | 9.5 kHz               |                       | 
 |   Analog Bandwidth (400 mApp)                                                              |                       | 9.5 kHz               |                       | 
-|   HI RMS Noise Floor (1 kSPS)                                                              |                       | [tbd] < 1.33 µVrms    |                       | 
-|   HI RMS Noise Floor (64 kSPS)                                                             |                       | [tbd] < 72 µVrms      |                       | 
+|   HI RMS Noise Floor (1 kSPS, 0.1 - 500 Hz)                                                |                       | 1.34 µVrms            |                       | 
+|   HI RMS Noise Floor (64 kSPS, 0.1 - 32 kHz)                                               |                       | 50.6 µVrms            |                       | 
 |   HI DC Accuracy (24h, possibly limited by SMU)                                            |                       | 0.09% + 3 µA          |                       | 
 |   HI DC Accuracy (24h, 0 to ± 100 mA)                                                      |                       | 0.02% + 3 µA          |                       | 
 |   HI Temperature Drift (Design Data) [/°C]                                                 |                       | 5.39 µA + 121 ppm     |                       | 
 |   LOW Input Current                                                                        | -2 mA                 |                       | 2 mA                  | 
-|   LOW RMS Noise Floor (1 kSPS)                                                             |                       | [tbd] < 1.75 nArms    |                       | 
-|   LOW RMS Noise Floor (64 kSPS)                                                            |                       | [tbd] < 390 nArms     |                       | 
+|   LOW RMS Noise Floor (1 kSPS, 0.1 - 500 Hz)                                               |                       | 1.33 nArms            |                       | 
+|   LOW RMS Noise Floor (64 kSPS, 0.1 - 32 kHz)                                              |                       | 276 nArms             |                       | 
 |   LOW DC Accuracy                                                                          |                       | 0.03 % + 4 nA         |                       | 
 |   LOW Temperature Drift (Design Data) [/°C]                                                |                       | 206 pA + 61 ppm       |                       | 
 |   DC Burden Voltage (500 mA, excluding probes)                                             |                       | 53 mV                 |                       | 
