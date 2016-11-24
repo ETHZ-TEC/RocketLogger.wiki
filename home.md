@@ -14,8 +14,12 @@ Setup
 Measurements
 ------------
 1. [Measurement Manual](measurement-manual)
-1. [Web Interface Guide](web-interface)
 1. [Measurement Use Cases](measurement-usecases)
+1. [CLI Guide](cli)
+1. [Web Interface Guide](web-interface)
+1. [Data Format](data-format)
+
+
 
 Hardware
 ------------
