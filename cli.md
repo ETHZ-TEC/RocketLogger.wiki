@@ -1,6 +1,10 @@
+RocketLogger Command Line Interface User Guide
+==========================================
+
+# Basic Usage
 rocketlogger [mode] -[option] [value]
 
-  Modes:
+# Modes
     sample [number]    Acquires [number] of samples.
     cont               Continuously acquires samples.
     meter              Starts RocketLogger Meter.
@@ -11,7 +15,7 @@ rocketlogger [mode] -[option] [value]
                          Use 'set 0' to reset the default configuration.
     conf               Print default configuration of RocketLogger.
 
-  Options:
+# Options
     -r [number]        Acquisition rate selection.
                          Possible rates: 1, 10, 100, 1k, 2k, 4k, 8k, 16k, 32k, 64k
     -u [number]        Data update rate selection.
