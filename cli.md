@@ -1,0 +1,37 @@
+rocketlogger [mode] -[option] [value]
+
+  Modes:
+    sample [number]    Acquires [number] of samples.
+    cont               Continuously acquires samples.
+    meter              Starts RocketLogger Meter.
+    status             Get status of RocketLogger.
+    calibrate          Reset RocketLogger calibration.
+    stop               Stops RocketLogger.
+    set                Set default configuration of RocketLogger (use normal options).
+                         Use 'set 0' to reset the default configuration.
+    conf               Print default configuration of RocketLogger.
+
+  Options:
+    -r [number]        Acquisition rate selection.
+                         Possible rates: 1, 10, 100, 1k, 2k, 4k, 8k, 16k, 32k, 64k
+    -u [number]        Data update rate selection.
+                         Possible update rates: 1, 2, 5, 10 (in Hz)
+    -ch [number1,...]  Channel selection.
+                       Possible channels ('-ch all' to enable all):
+                         0: I1H         4: I2H
+                         1: I1L         5: I2L
+                         2: V1          6: V3
+                         3: V2          7: V4
+    -fhr [0,1,2]       Force high-range.
+                         0: no channel, 1: I1, 2: I2
+    -c                 Use calibration, if existing.
+                         '-c 0' to ignore calibration.
+    -f [file]          Stores data to specified file.
+                         '-f 0' will disable file storing.
+    -d                 Log digital inputs.
+                         Use '-d 0' to disable digital input logging.
+    -format [format]   Select file format: csv, bin.
+    -size   [number]   Select max file size (k, m, g can be used).
+    -w                 Enable webserver plotting.
+                         Use '-w 0' to disable webserver plotting.
+    -s                 Set configuration as default.
