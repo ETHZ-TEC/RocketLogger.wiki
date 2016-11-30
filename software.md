@@ -15,7 +15,7 @@ apt-get install ntp gcc libncurses5-dev libi2c-dev clang linux-headers-$(uname -
 After this initial system setup you will only be able to login as user rocketlogger and only using the standard ssh key provided in the repo. _We highly recommend that you generate you own ssh key and replace the standard key!_ See for example at [SSH Help at Gitlab](https://gitlab.com/help/ssh/README).
 
 ### Device Tree Overlay
-*Change to the subfolder `code/dto`
+* Change to the subfolder `code/dto`
 * Run `./setup_dto.sh`
 
 * **[TBD]** For new debian version: Compile and install device tree overlay: `make` and `sudo make install`
