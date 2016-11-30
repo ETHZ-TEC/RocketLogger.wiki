@@ -26,7 +26,7 @@ Specifications
 |                                                                                            | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Sampling Rate                                                                              | 1 kSPS                |                       | 64 kSPS               | 
-| Maximumum Measurement Duration (File Format Limit)                                         | 136 years             |                       |                       | 
+| Maximumum Measurement Duration (File Format Limit)                                         |                     |                       | 136 years             | 
 | Power Consumption (64 kSPS, ± 500 mA input current, 5 V input voltage)                     |                       | 2.4 W                 |                       | 
 | Power Consumption (1 kSPS, ± 500 mA input current, 5 V input voltage)                      |                       | 2.15 W                |                       | 
 | Power Consumption (1 kSPS, 0 mA input current, 0 V input voltage)                          |                       | 2 W                   |                       | 
