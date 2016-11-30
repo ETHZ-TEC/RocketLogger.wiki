@@ -32,13 +32,3 @@ This component is optional, but highly recommended for convenient device control
 * `cd ~/code/webserver`
 * Run `./setup_web.sh`
 * Create password file `htpasswd -c /home/rocketlogger/.htpasswd 'username'`
-
-# [TBD] Notes, TO BE REMOVED?
-* Change web folder to /var/www/rocketlogger
-* In `/etc/lighttpd/lighttpd.conf` change lighttpd document root to `/var/www`
-* Enable php in lighttpd
-```
-sudo lighty-enable-mod fastcgi 
-sudo lighty-enable-mod fastcgi-php
-sudo service lighttpd restart
-```
