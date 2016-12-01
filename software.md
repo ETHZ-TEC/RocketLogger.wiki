@@ -9,7 +9,6 @@ apt-get install ntp gcc libncurses5-dev libi2c-dev clang linux-headers-$(uname -
 * Copy the code folder to the RocketLogger
 * Change to the subfolder `code/debian/`
 * Run the setup script `./setup_beaglebone.sh`
-*  **[TBD]** Copy `calibration.dat` to `/etc/rocketlogger`
 * Reboot the system with `reboot`
 
 After this initial system setup you will only be able to login as user rocketlogger and only using the standard ssh key provided in the repo. _We highly recommend that you generate you own ssh key and replace the standard key!_ See for example at [SSH Help at Gitlab](https://gitlab.com/help/ssh/README).
@@ -25,6 +24,7 @@ After this initial system setup you will only be able to login as user rocketlog
 * Change to the subfolder `code/src`
 * Build and install software: `make` and `sudo make install`
 * Reboot to apply changes
+* Do a calibration run (see [Calibration Guide](https://git.ee.ethz.ch/sigristl/rocketlogger/wikis/calibration)).
 
 
 ### Webserver
