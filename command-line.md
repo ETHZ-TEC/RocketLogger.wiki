@@ -9,7 +9,6 @@ rocketlogger [mode] -[option] [value]
     cont               Continuously acquires samples.
     meter              Starts RocketLogger Meter.
     status             Get status of RocketLogger.
-    calibrate          Reset RocketLogger calibration.
     stop               Stops RocketLogger.
     set                Set default configuration of RocketLogger (use normal options).
                          Use 'set 0' to reset the default configuration.
