@@ -56,3 +56,6 @@ The RocketLogger calibration file contains the following information:
 * File creation time stamp in UNIX time (UTC), when file
 * Channel calibration offsets (in bit)
 * Channel calibration scalings
+    * Voltages in 10nV/bit
+    * High currents in nA/bit
+    * Low currents in 10pA/bit
