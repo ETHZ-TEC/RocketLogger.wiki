@@ -10,7 +10,7 @@ Requirements
 Process
 -------
 
-1.  Select the 'Ignore Calibration' option in the web interface
+1.  Select the 'Calibration Measurement' option in the web interface
 2.  Capture the following sweeps with the RocketLogger: Voltages, Current Low 1, Current Low 2, Current High (both)
     * General SMU settings:
         * Two wire measurement
@@ -66,3 +66,5 @@ The RocketLogger calibration file contains the following information:
     * Voltages in 10nV/bit
     * High currents in nA/bit
     * Low currents in 10pA/bit
+
+When the calibration is ignored (for a recalibration run), offsets are set to 0, scales to 1.
