@@ -79,7 +79,7 @@ Every data block contains a time stamp in UNIX format (UTC) and multiple samples
 | Block n | Time Stamp | Seconds | 8B | Integer |
 | | | Nanoseconds| 8B | Integer |
 | | Sample 1 | Binary Channels | 4B | Binary |
-| | | Channel A<sup>1</sup> | 4B | Integer |
+| | | Channel A<sub>1</sub> | 4B | Integer |
 | | | ... | | |
 | | | Channel A_n | 4B | Integer |
 | | ... | | | |
