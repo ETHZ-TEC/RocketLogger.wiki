@@ -49,13 +49,13 @@ An additional comment can be put here in ASCII format. Its size is defined in th
 
 This part contains detailed information about all sampled channels. The channel order determines the channel position in the data block.
 
-| Field | Size | Type |
-| ----- | ----- | ----- | 
-| Channel Unit | 4B | Integer |
-| Channel Scale | 4B | Integer |
-| Data Size | 2B |Unsigned Integer |
-| Valid Data Link | 2B | Unsigned Integer |
-|  Channel Name | 16x1B |Char Array |
+| Field | Size | Type | Comment |
+| ----- | ----- | ----- | ----- |
+| Channel Unit | 4B | Integer | **[TBD]** |
+| Channel Scale | 4B | Integer | Channel scaling in power of ten |
+| Data Size | 2B |Unsigned Integer | Data size in block |
+| Valid Data Link | 2B | Unsigned Integer | Link to additional range valid information (binary channel) |
+|  Channel Name | 16x1B |Char Array | |
 
 Data
 -------
