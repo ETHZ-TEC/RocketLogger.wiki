@@ -7,7 +7,7 @@ File Header
 ### Overview
 | Section | Type |
 | ----- | ----- |
-| Lead-In | General measurementinformation, fixed size |
+| Lead-In | General measurement information, fixed size |
 | Comment | Additional comment, variable size|
 | Channels | Information about sampled channels, variable number of channels |
 
