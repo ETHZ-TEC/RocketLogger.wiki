@@ -1,17 +1,17 @@
 RocketLogger Data Format Specification
 ======================
 
-File Header
----------------
-
-### Overview
-| Section | Type |
+Overview
+------------
+| Section | Comment|
 | ----- | ----- |
 | Lead-In | General measurement information, fixed size |
 | Comment | Additional comment, variable size|
 | Channels | Information about sampled channels, variable number of channels |
+| Data | Time stamps and channel values |
 
-### Lead-In
+Lead-In
+------------
 | Field |  | Size | Type |
 | ----- | ----- | ----- | ----- |
 | Magic Number || 4B | Unsigned Integer |
@@ -28,7 +28,8 @@ File Header
 | Binary Channel Count || 2B | Unsigned Integer |
 | Analog Channel Count || 2B | Unsigned Integer |
 
-### Channels
+Channels
+------------
 | Field | Size | Type |
 | ----- | ----- | ----- | 
 | Channel Unit | 4B | Integer |
