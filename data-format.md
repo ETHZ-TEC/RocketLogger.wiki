@@ -60,6 +60,7 @@ This part contains detailed information about all sampled channels. The channel 
 Data
 -------
 
+| Data Block | Sample | Channel |
 | ----- | ----- | ----- |
 | Block 1 | Time Stamp | |
 | | Sample 1 | Binary Channels |
