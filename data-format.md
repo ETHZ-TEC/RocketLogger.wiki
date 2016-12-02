@@ -60,17 +60,28 @@ This part contains detailed information about all sampled channels. The channel 
 Data
 -------
 
-| Data Block | Sample | Channel |
+| Data Block | | |
 | ----- | ----- | ----- |
 | Block 1 | Time Stamp | |
 | | Sample 1 | Binary Channels |
 | | | Channel 1 |
 | | | ... |
 | | | Channel n |
+| | ... | |
+| | Sample n | Binary Channels |
+| | | Channel 1 |
+| | | ... |
+| | | Channel n |
 | ... | | |
 | Block n | Time Stamp |
-
-Time stamps and channel values
+| | | Channel 1 |
+| | | ... |
+| | | Channel n |
+| | ... | |
+| | Sample n | Binary Channels |
+| | | Channel 1 |
+| | | ... |
+| | | Channel n |
 
 **[TBD]**
 
