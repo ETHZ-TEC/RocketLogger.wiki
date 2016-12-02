@@ -60,28 +60,31 @@ This part contains detailed information about all sampled channels. The channel 
 Data
 -------
 
-| Data Block | | |
-| ----- | ----- | ----- |
-| Block 1 | Time Stamp | |
-| | Sample 1 | Binary Channels |
-| | | Channel 1 |
-| | | ... |
-| | | Channel n |
-| | ... | |
-| | Sample n | Binary Channels |
-| | | Channel 1 |
-| | | ... |
-| | | Channel n |
-| ... | | |
-| Block n | Time Stamp |
-| | | Channel 1 |
-| | | ... |
-| | | Channel n |
-| | ... | |
-| | Sample n | Binary Channels |
-| | | Channel 1 |
-| | | ... |
-| | | Channel n |
+| Data Block | | | Size |
+| ----- | ----- | ----- | ----- |
+| Block 1 | Time Stamp | Seconds | 8B |
+| | | Nanoseconds| 8B |
+| | Sample 1 | Binary Channels | 4B |
+| | | Channel 1 | 4B |
+| | | ... | |
+| | | Channel n | 4B |
+| | ... | | |
+| | Sample n | Binary Channels |  4B |
+| | | Channel 1 | 4B |
+| | | ... | |
+| | | Channel n | 4B |
+| ... | | | |
+| Block n | Time Stamp | Seconds | 8B |
+| | | Nanoseconds| 8B |
+| | Sample 1 | Binary Channels | 4B |
+| | | Channel 1 | 4B |
+| | | ... | |
+| | | Channel n | 4B |
+| | ... | | |
+| | Sample n | Binary Channels | 4B |
+| | | Channel 1 | 4B |
+| | | ... | |
+| | | Channel n | 4B |
 
 **[TBD]**
 
