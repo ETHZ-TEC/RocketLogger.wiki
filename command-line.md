@@ -4,7 +4,7 @@ RocketLogger Command Line Interface User Guide
 # Basic Usage
 rocketlogger mode -[option value]
 
-Use `rocketlogger --help`to show this help on command line
+Use `rocketlogger --help`to show this help on command line.
 
 # Modes
     sample number    Acquires number of samples.
