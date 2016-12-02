@@ -62,28 +62,28 @@ Data
 
 Every data block contains a time stamp in UNIX format (UTC) and multiple samples. The binary channels are merged to one value, right aligned with the first channel at LSB.
 
-| Data Block | | | Size |
-| ----- | ----- | ----- | ----- |
-| Block 1 | Time Stamp | Seconds | 8B |
-| | | Nanoseconds| 8B |
-| | Sample 1 | Binary Channels | 4B |
-| | | Channel 1 | 4B |
-| | | ... | |
-| | | Channel n | 4B |
-| | ... | | |
-| | Sample n | Binary Channels |  4B |
-| | | Channel 1 | 4B |
-| | | ... | |
-| | | Channel n | 4B |
-| ... | | | |
-| Block n | Time Stamp | Seconds | 8B |
-| | | Nanoseconds| 8B |
-| | Sample 1 | Binary Channels | 4B |
-| | | Channel 1 | 4B |
-| | | ... | |
-| | | Channel n | 4B |
-| | ... | | |
-| | Sample n | Binary Channels | 4B |
-| | | Channel 1 | 4B |
-| | | ... | |
-| | | Channel n | 4B |
+| Data Block | | | Size | Type |
+| ----- | ----- | ----- | ----- | ----- |
+| Block 1 | Time Stamp | Seconds | 8B | Integer |
+| | | Nanoseconds| 8B | Integer |
+| | Sample 1 | Binary Channels | 4B | Binary |
+| | | Channel 1 | 4B | Integer |
+| | | ... | | |
+| | | Channel n | 4B | Integer |
+| | ... | | | |
+| | Sample n | Binary Channels |  4B | Binary |
+| | | Channel 1 | 4B | Integer |
+| | | ... | | |
+| | | Channel n | 4B | Integer |
+| ... | | | | |
+| Block n | Time Stamp | Seconds | 8B | Integer |
+| | | Nanoseconds| 8B | Integer |
+| | Sample 1 | Binary Channels | 4B | Binary |
+| | | Channel 1 | 4B | Integer |
+| | | ... | | |
+| | | Channel n | 4B | Integer |
+| | ... | | | |
+| | Sample n | Binary Channels | 4B | Binary |
+| | | Channel 1 | 4B | Integer |
+| | | ... | | |
+| | | Channel n | 4B | Integer |
