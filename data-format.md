@@ -23,7 +23,7 @@ File Header
 ------------
 ### Lead-In
 
-General measurement information, fixed size 
+The file header lead in contains general measurement information and has a fixed size.
 
 | Field |  | Size | Type |
 | ----- | ----- | ----- | ----- |
@@ -43,11 +43,11 @@ General measurement information, fixed size
 
 ### Comment
 
-Additional comment, variable size (defined in Lead-In)
+An additional comment can be put here in ASCII format. Its size is defined in the header Lead-In.
 
 ### Channels
 
-Information about sampled channels, variable number of channels
+This part contains detailed information about all sampled channels. The channel order determines the channel position in the data block.
 
 | Field | Size | Type |
 | ----- | ----- | ----- | 
@@ -64,4 +64,4 @@ Time stamps and channel values
 **[TBD]**
 
 * Binary data right aligned
-* Little-Endian
+* First binary channel at LSB
