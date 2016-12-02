@@ -5,16 +5,16 @@ The sampled data can be stored either in CSV or in binary RLD format, which is e
 
 Overview
 ------------
-| Section | Field | Comment|
-| ----- | ----- | ----- |
-| Lead-In | Property 1 | General measurement information, fixed size |
-|  | ... | |
-|  | Property n | |
-| Comment | | Additional comment, variable size|
-| Channels | Channel 1 | Information about sampled channels, variable number of channels |
-| | ... | |
-| | Channel n | |
-| Data || Time stamps and channel values |
+| Section | Field | | Comment|
+| ----- | ----- | ----- | ----- |
+| Header | Lead-In | Property 1 | General measurement information, fixed size |
+| |  | ... | |
+| |  | Property n | |
+| | Comment | | Additional comment, variable size|
+| | Channels | Channel 1 | Information about sampled channels, variable number of channels |
+| | | ... | |
+| | | Channel n | |
+| Data ||| Time stamps and channel values |
 
 File Header
 ------------
