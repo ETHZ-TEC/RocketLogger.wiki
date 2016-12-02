@@ -5,14 +5,16 @@ The sampled data can be stored either in CSV or in binary RLD format, which is e
 
 Overview
 ------------
-| Section | Comment|
-| ----- | ----- |
-| Lead-In | General measurement information, fixed size |
+| Section | Field | Comment|
+| ----- | ----- | ----- |
+| Lead-In | Property 1 | General measurement information, fixed size |
+|  | ... | |
+|  | Property n | |
 | Comment | Additional comment, variable size|
 | Channels | Information about sampled channels, variable number of channels |
 | Data | Time stamps and channel values |
 
-Header
+File Header
 ------------
 ### Lead-In
 
@@ -45,7 +47,7 @@ Data
 -------
 
 
-[*TBD*]
+**[TBD]**
 
 * Binary data right aligned
 * Little-Endian
