@@ -14,7 +14,7 @@ File Header
 ### Lead-In
 | Field |  | Size | Type |
 | ----- | ----- | ----- | ----- |
- | Magic Number || 4B | Unsigned Integer |
+| Magic Number || 4B | Unsigned Integer |
 | File Version || 2B | Unsigned Integer |
 | Header Length || 2B | Unsigned Integer |
 | Data Block Size || 4B | Unsigned Integer |
