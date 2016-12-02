@@ -1,6 +1,8 @@
 RocketLogger Data Format Specification
 ======================
 
+The sampled data can be stored either in CSV or in binary RLD format, which is explained below.
+
 Overview
 ------------
 | Section | Comment|
