@@ -4,7 +4,7 @@ RocketLogger Data Format Specification
 File Header
 ---------------
 
-| Section | Field | Size | Type |
+| Section | Field || Size | Type |
 | ----- | ----- | ----- | ----- |
 | Lead-In | Magic Number || 4B | Unsigned Integer |
 |  | File Version || 2B | Unsigned Integer |
