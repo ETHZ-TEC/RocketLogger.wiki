@@ -7,9 +7,7 @@ Overview
 ------------
 | Section | Field | | Comment|
 | ----- | ----- | ----- | ----- |
-| Header | Lead-In | Property 1 | General measurement information, fixed size |
-| |  | ... | |
-| |  | Property n | |
+| Header | Lead-In | | General measurement information, fixed size |
 | | Comment | | Additional comment, variable size|
 | | Channels | Channel 1 | Information about sampled channels, variable number of channels |
 | | | ... | |
