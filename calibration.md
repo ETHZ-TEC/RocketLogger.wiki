@@ -57,8 +57,8 @@ The RocketLogger calibration file contains the following information:
 | Field | Size | Type |
 | ------- | ------- | ------- |
 | Time stamp  | 8B | Unsigned Integer|
-| Channel Offsets   |  8x4B | Integer |
-| Channel Scalings   | 8x8B | Double |
+| Channel Offsets [I1H, I1L, V1, V2, I2H, I2L, V3, V4]  |  8x4B | Integer |
+| Channel Scalings  [I1H, I1L, V1, V2, I2H, I2L, V3, V4]  | 8x8B | Double |
 
 * Time stamp of oldest calibration data in UNIX time (UTC)
 * Channel calibration offsets in bit
