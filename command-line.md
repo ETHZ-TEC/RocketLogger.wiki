@@ -15,7 +15,7 @@ rocketlogger mode -[option value]
     conf             Print default configuration of RocketLogger.
 
 # Options
-    -r rate           Acquisition rate selection.
+    -r rate             Acquisition rate selection.
                          Possible rates: 1, 10, 100, 1k, 2k, 4k, 8k, 16k, 32k, 64k
     -u update_rate     Data update rate selection.
                          Possible update rates: 1, 2, 5, 10 (in Hz)
