@@ -12,8 +12,10 @@ Overview
 | Channels | Information about sampled channels, variable number of channels |
 | Data | Time stamps and channel values |
 
-Lead-In
+Header
 ------------
+### Lead-In
+
 | Field |  | Size | Type |
 | ----- | ----- | ----- | ----- |
 | Magic Number || 4B | Unsigned Integer |
@@ -30,8 +32,7 @@ Lead-In
 | Binary Channel Count || 2B | Unsigned Integer |
 | Analog Channel Count || 2B | Unsigned Integer |
 
-Channels
-------------
+### Channels
 | Field | Size | Type |
 | ----- | ----- | ----- | 
 | Channel Unit | 4B | Integer |
@@ -40,5 +41,11 @@ Channels
 | Valid Data Link | 2B | Unsigned Integer |
 |  Channel Name | 16x1B |Char Array |
 
+Data
+-------
+
+
+[*TBD*]
 
 * Binary data right aligned
+* Little-Endian
