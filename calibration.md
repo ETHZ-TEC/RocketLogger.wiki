@@ -52,7 +52,7 @@ Hints
 
 Calibration File
 -----
-The RocketLogger calibration file contains the following information:
+The RocketLogger calibration file is stored Little-Endian and contains the following information:
 
 | Field | Size | Type |
 | ------- | ------- | ------- |
