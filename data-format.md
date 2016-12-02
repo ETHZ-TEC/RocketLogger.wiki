@@ -5,20 +5,25 @@ The sampled data can be stored either in CSV or in binary RLD format, which is e
 
 Overview
 ------------
-| Section | Field | | Comment|
-| ----- | ----- | ----- | ----- |
-| Header | Lead-In | | General measurement information, fixed size |
-| | Comment | | Additional comment, variable size|
-| | Channels | Channel 1 | Information about sampled channels, variable number of channels |
-| | | ... | |
-| | | Channel n | |
-| Data | Data Block 1 | | Time stamps and channel values |
-| | ... | | |
-| | Data Block n | | |
+
+A RLD file consists of a file header and a data structure. The binary data ist saved in Little-Endian.
+
+| Section | Field | |
+| ----- | ----- | ----- |
+| Header | Lead-In | |
+| | Comment | |
+| | Channels | Channel 1 |
+| | | ... |
+| | | Channel n |
+| Data | Data Block 1 | |
+| | ... | |
+| | Data Block n | |
 
 File Header
 ------------
 ### Lead-In
+
+General measurement information, fixed size 
 
 | Field |  | Size | Type |
 | ----- | ----- | ----- | ----- |
@@ -36,7 +41,14 @@ File Header
 | Binary Channel Count || 2B | Unsigned Integer |
 | Analog Channel Count || 2B | Unsigned Integer |
 
+### Comment
+
+Additional comment, variable size (defined in Lead-In)
+
 ### Channels
+
+Information about sampled channels, variable number of channels
+
 | Field | Size | Type |
 | ----- | ----- | ----- | 
 | Channel Unit | 4B | Integer |
@@ -47,7 +59,7 @@ File Header
 
 Data
 -------
-
+Time stamps and channel values
 
 **[TBD]**
 
