@@ -10,9 +10,11 @@ Overview
 | Lead-In | Property 1 | General measurement information, fixed size |
 |  | ... | |
 |  | Property n | |
-| Comment | Additional comment, variable size|
-| Channels | Information about sampled channels, variable number of channels |
-| Data | Time stamps and channel values |
+| Comment | | Additional comment, variable size|
+| Channels | Channel 1 | Information about sampled channels, variable number of channels |
+| | ... | |
+| | Channel n | |
+| Data || Time stamps and channel values |
 
 File Header
 ------------
