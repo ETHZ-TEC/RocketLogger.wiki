@@ -14,7 +14,9 @@ Overview
 | | Channels | Channel 1 | Information about sampled channels, variable number of channels |
 | | | ... | |
 | | | Channel n | |
-| Data ||| Time stamps and channel values |
+| Data | Data Block 1 | | Time stamps and channel values |
+| | ... | | |
+| | Data Block n | | |
 
 File Header
 ------------
