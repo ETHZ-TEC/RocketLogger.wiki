@@ -67,23 +67,23 @@ Every data block contains a time stamp in UNIX format (UTC) and multiple samples
 | Block 1 | Time Stamp | Seconds | 8B | Integer |
 | | | Nanoseconds| 8B | Integer |
 | | Sample 1 | Binary Channels | 4B | Binary |
-| | | Channel 1 | 4B | Integer |
+| | | Channel A_1 | 4B | Integer |
 | | | ... | | |
-| | | Channel n | 4B | Integer |
+| | | Channel A_n | 4B | Integer |
 | | ... | | | |
 | | Sample n | Binary Channels |  4B | Binary |
-| | | Channel 1 | 4B | Integer |
+| | | Channel A_1 | 4B | Integer |
 | | | ... | | |
-| | | Channel n | 4B | Integer |
+| | | Channel A_n | 4B | Integer |
 | ... | | | | |
 | Block n | Time Stamp | Seconds | 8B | Integer |
 | | | Nanoseconds| 8B | Integer |
 | | Sample 1 | Binary Channels | 4B | Binary |
-| | | Channel 1 | 4B | Integer |
+| | | Channel A_1 | 4B | Integer |
 | | | ... | | |
-| | | Channel n | 4B | Integer |
+| | | Channel A_n | 4B | Integer |
 | | ... | | | |
 | | Sample n | Binary Channels | 4B | Binary |
-| | | Channel 1 | 4B | Integer |
+| | | Channel A_1 | 4B | Integer |
 | | | ... | | |
-| | | Channel n | 4B | Integer |
+| | | Channel A_n | 4B | Integer |
