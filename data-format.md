@@ -6,7 +6,7 @@ The sampled data can be stored either in CSV or in binary RLD format, which is e
 Overview
 ------------
 
-A RLD file consists of a file header and a data structure. The binary data ist saved in Little-Endian.
+A RLD file consists of a file header and a data structure. The data ist saved in Little-Endian.
 
 | Section | Field | |
 | ----- | ----- | ----- |
@@ -59,6 +59,16 @@ This part contains detailed information about all sampled channels. The channel 
 
 Data
 -------
+
+| ----- | ----- | ----- |
+| Block 1 | Time Stamp | |
+| | Sample 1 | Binary Channels |
+| | | Channel 1 |
+| | | ... |
+| | | Channel n |
+| ... | | |
+| Block n | Time Stamp |
+
 Time stamps and channel values
 
 **[TBD]**
