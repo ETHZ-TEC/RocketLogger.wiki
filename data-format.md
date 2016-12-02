@@ -52,7 +52,7 @@ This part contains detailed information about all sampled channels. The channel 
 | Field | Size | Type | Comment |
 | ----- | ----- | ----- | ----- |
 | Channel Unit | 4B | Integer | **[TBD]** |
-| Channel Scale | 4B | Integer | Channel scaling in power of ten |
+| Channel Scale | 4B | Integer | Channel scaling in power of tens (for analog channels) |
 | Data Size | 2B |Unsigned Integer | Data size in block |
 | Valid Data Link | 2B | Unsigned Integer | Link to additional range valid information (binary channel) |
 |  Channel Name | 16x1B |Char Array | |
