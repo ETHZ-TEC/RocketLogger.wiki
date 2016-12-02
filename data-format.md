@@ -60,6 +60,8 @@ This part contains detailed information about all sampled channels. The channel 
 Data
 -------
 
+Every data block contains a time stamp in UNIX format (UTC) and multiple samples. The binary channels are merged to one value, right aligned with the first channel at LSB.
+
 | Data Block | | | Size |
 | ----- | ----- | ----- | ----- |
 | Block 1 | Time Stamp | Seconds | 8B |
@@ -85,8 +87,3 @@ Data
 | | | Channel 1 | 4B |
 | | | ... | |
 | | | Channel n | 4B |
-
-**[TBD]**
-
-* Binary data right aligned
-* First binary channel at LSB
