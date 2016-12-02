@@ -55,7 +55,7 @@ Calibration File
 The RocketLogger calibration file contains the following information:
 
 | Field | Size | Type |
-| ------- | ------ | ------ |
+| ------- | ------- | ------- |
 | Time stamp  | 8B | Unsigned Integer|
 | Channel Offsets   |  8x4B | Integer |
 | Channel Scalings   | 8x8B | Double |
