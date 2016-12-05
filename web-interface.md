@@ -4,17 +4,15 @@ Web Interface User Guide
 The RocketLogger web interface enables convenient remote control of the sampling. It consists of the following three parts.
 
 ### Status and Control
-* Start/Stop
-* Measurement info
-* BB Info
+* Start/stop a measurement
+* Display information on current measurement and the device
 
 ### Configuration
-* Choose configuration
-* Show current configuration
-* Default conf
-* Log/data file
+* Select the configuration for a new measurement
+* Show configuration of a currently running measurement
+* Store/restore a default configuration
+* Acces log and data files
 
 ### Plots
-* Plots of recent values
-* Disablable
-* Time scales
+* Plot of recent values in several time scales
+* Can be paused
