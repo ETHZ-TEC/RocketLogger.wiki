@@ -13,6 +13,14 @@ The RocketLogger web interface enables convenient remote control of the sampling
 * Store/restore a default configuration
 * Acces log and data files
 
+**[TBD]** Stored Settings, connect them to the  hardware start/stop button
+
+
 ### Plots
 * Plot of recent values in several time scales
 * Can be paused
+
+### [TBD] Shortcut Keys
+e.g. small table...
+
+
