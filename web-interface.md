@@ -21,12 +21,13 @@ The RocketLogger web interface enables convenient remote control of the sampling
 * Can be paused
 
 ### Shortcut Keys
-| Key | Action |
-| ----- | ----- |
-| s | start/stop |
-| d | store configuration as default |
-| l | load default configuration |
-| p | un-/pause plot update |
-| 1-3 | change plot time scale |
+
+Key | Action
+----- | -----
+s      | start/stop
+d     | store configuration as default
+l      | load default configuration
+p      | un-/pause plot update
+1-3  | change plot time scale
 
 
