@@ -27,6 +27,9 @@ Usage Example
 % read in RLD-file
 data = rld('data.rld');
 
+% decimated reading (for large files)
+data = rld('data.rld', 100);
+
 % show all sampled channels
 channel_cell = data.get_channels();
 ```
