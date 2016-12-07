@@ -89,6 +89,7 @@ Every data block contains a time stamp in UNIX format (UTC) and multiple samples
 | | | Channel A<sub>n</sub> | Variable | Integer |
 
 
+
 Calibration File
 -----
 The RocketLogger calibration file is stored Little-Endian and contains the following information:
