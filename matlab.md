@@ -9,12 +9,12 @@ Data Class (rld)
 *  Get channel names: `names = get_channels(obj)`
 *  Get channel data: `values = get_data(obj, channel)`
 *  Get time of samples: `timestamps = get_time(obj, absolute_time)`
-*  Merge current channels: `merged = merge_channels(obj)`
+*  Merge current channels: `merged_obj = merge_channels(obj)`
 
 Calibration Class (rl_cal)
 --------------
 
-*  Write calibration file
-*  Read values from calibration file
-*  Fix calibration signs
-*  Calibrate
+*  Write calibration file: `write_file(obj, filename)`
+*  Read values from calibration file: `[ obj ] = from_file( filename )`
+*  Fix calibration signs: `fix_signs(obj)`
+*  Calibrate: `[obj] = calibrate( v_rld, i1l_rld, i1h_rld, i2l_rld, i2h_rld, plotPareto )`
