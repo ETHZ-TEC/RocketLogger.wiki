@@ -56,7 +56,7 @@ data.plot('voltages');
 merged_data = data.merge_channels();
 merged_data.plot('currents');
 
-% plot channels with absolut time (may take a while)
+% plot channels with absolute time (may take a while)
 data.plot('all', 1);
 ```
 ##### Data/time extraction
