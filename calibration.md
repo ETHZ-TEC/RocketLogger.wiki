@@ -49,22 +49,3 @@ Hints
 * Before triggering the sweep, SMU output has to be on (to avoid noise on the measurement). There should also be a step between the initial measurement and the first calibration level -> set the SMU output to 0 before triggering.
     * Alternatively you can start a sweep and then push the ON/OFF button twice to stop at another level.
 * The Matlab script tries to detect the weird peaks caused by the SMU ranging, they should not cause any problems.
-
-Calibration File
------
-The RocketLogger calibration file is stored Little-Endian and contains the following information:
-
-| Field | Size | Type |
-| ------- | ------- | ------- |
-| Time stamp  | 8B | Unsigned Integer|
-| Channel Offsets [I1H, I1L, V1, V2, I2H, I2L, V3, V4]  |  8x4B | Integer |
-| Channel Scalings  [I1H, I1L, V1, V2, I2H, I2L, V3, V4]  | 8x8B | Double |
-
-* Time stamp of oldest calibration data in UNIX time (UTC)
-* Channel calibration offsets in bit
-* Channel calibration scalings
-    * Voltages in 10nV/bit
-    * High currents in nA/bit
-    * Low currents in 10pA/bit
-
-When the calibration is ignored (for a recalibration run), offsets are set to 0, scales to 1.
