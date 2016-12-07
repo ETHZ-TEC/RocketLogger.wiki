@@ -41,7 +41,7 @@ data.plot();
 % plot all digital channels
 data.plot('digital');
 
-%% selective plots
+% selective plots
 data.plot({'DI3', 'V2', 'I1L', 'I1L_valid'});
 
 % plot all voltages
@@ -54,7 +54,7 @@ merged_data.plot('currents');
 ```
 ##### Data/time extraction
 ```matlab
-% extract channel data for further processing
+% extract channel data (as matrix) for further processing
 values = data.get_data({'V1', 'V2'});
 
 % extract absolute timestamp-array
