@@ -33,7 +33,7 @@ data = rld('data.rld', 100);
 % show all sampled channels
 channel_cell = data.get_channels();
 ```
-If the data file is split, use the name of the first file (without _p) and matlab will automatically read in all part-files available.
+If the data file is split, use the name of the first file (without _p) and matlab will automatically read in all part-files available. If the entered filename is a part-file, matlab will only read in the specified file.
 
 ##### Plotting
 ```matlab
