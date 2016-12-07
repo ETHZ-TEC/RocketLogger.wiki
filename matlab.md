@@ -26,13 +26,22 @@ Usage Example
 ```matlab
 % read in RLD-file
 data = rld('data.rld');
+
+% show all sampled channels
+channel_cell = data.get_channels();
 ```
 ##### Plotting
 ```matlab
 % plot all channels
 data.plot('all');
 
-% selective plot
+% plot all analog channels
+data.plot();
+
+% plot all digital channels
+data.plot('digital');
+
+%% selective plots
 data.plot({'DI3', 'V2', 'I1L', 'I1L_valid'});
 
 % plot all voltages
@@ -41,6 +50,7 @@ data.plot('voltages');
 % merge and plot current channels
 merged_data = data.merge_channels();
 merged_data.plot('currents');
+
 ```
 ##### Data/time extraction
 ```matlab
