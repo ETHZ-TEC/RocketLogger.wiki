@@ -18,7 +18,6 @@ Measurements
 1. [Measurement Use Cases](measurement-use-cases) **[TBD]**
 1. [Command Line Interface Guide](command-line)
 1. [Web Interface Guide](web-interface) **[TBC]**
-1. [Data Format Specification](data-format) **[TBC]**
 
 
 Hardware
@@ -34,3 +33,4 @@ Software
 
 1. Doxygen Documentation **[TBD]**
 1. [Matlab](matlab) **[TBC]**
+1. [Data Format Specification](data-format) **[TBC]**
