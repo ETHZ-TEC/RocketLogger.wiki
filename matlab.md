@@ -18,3 +18,15 @@ Calibration Class (rl_cal)
 *  Read values from calibration file: `[ obj ] = from_file( filename )`
 *  Fix calibration signs: `fix_signs(obj)`
 *  Calibrate: `[obj] = calibrate( v_rld, i1l_rld, i1h_rld, i2l_rld, i2h_rld, plotPareto )`
+
+Examples
+------------
+# Import and Plot Measurement Data
+```matlab
+data = rld('data.rld');
+% plot all analog channels
+data.plot();
+% merge current channels and plot
+merged_data = data.merge_channels();
+merged_data.plot('currents');
+```
