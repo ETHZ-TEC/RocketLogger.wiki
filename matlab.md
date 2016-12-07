@@ -8,7 +8,7 @@ Data Class (rld)
 *  Plot channels: `plot(obj, channel, absolute_time, pretty_plot)`
 *  Get channel names: `names = get_channels(obj)`
 *  Get channel data: `values = get_data(obj, channel)`
-*  Get time of samples: `timestamps = get_time(obj, absolute_time)`
+*  Get timestamp of samples: `timestamps = get_time(obj, absolute_time)`
 *  Merge current channels: `merged_obj = merge_channels(obj)`
 
 Calibration Class (rl_cal)
