@@ -25,9 +25,14 @@ Usage Example
 ```matlab
 % read in RLD-file
 data = rld('data.rld');
+
 % plot all channels
 data.plot('all');
+
 % merge and plot current channels
 merged_data = data.merge_channels();
 merged_data.plot('currents');
+
+% extract channel data for further processing
+values = data.get_data({'V1', 'V2'});
 ```
