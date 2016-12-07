@@ -22,10 +22,13 @@ Calibration Class (rl_cal)
 Usage Example
 ------------
 
+##### File Reading
 ```matlab
 % read in RLD-file
 data = rld('data.rld');
-
+```
+##### Plotting
+```matlab
 % plot all channels
 data.plot('all');
 
