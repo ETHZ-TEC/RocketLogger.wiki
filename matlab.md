@@ -32,10 +32,21 @@ data = rld('data.rld');
 % plot all channels
 data.plot('all');
 
+% selective plot
+data.plot({'DI3', 'V2', 'I1L', 'I1L_valid'});
+
+% plot all voltages
+data.plot('voltages');
+
 % merge and plot current channels
 merged_data = data.merge_channels();
 merged_data.plot('currents');
-
+```
+##### Data/time extraction
+```matlab
 % extract channel data for further processing
 values = data.get_data({'V1', 'V2'});
+
+% extract absolute timestamp-array
+timestamps = data.get_time(1);
 ```
