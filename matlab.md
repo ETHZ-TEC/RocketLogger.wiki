@@ -4,7 +4,7 @@ RocketLogger Matlab Code
 Data Class (rld)
 --------------
 
-*  Read RLD file `matlab obj = rld(file_name, decimation_factor)`
+*  Read RLD file ```matlab obj = rld(file_name, decimation_factor)```
 *  Plot channels
 *  Get channel names
 *  Get channel data
