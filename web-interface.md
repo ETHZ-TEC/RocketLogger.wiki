@@ -15,6 +15,8 @@ The RocketLogger web interface enables convenient remote control of the sampling
 
 **[TBD]** Stored Settings, connect them to the  hardware start/stop button
 
+**[TBD]** File split -> _px.rld files
+
 
 ### Plots
 * Plot of recent values in several time scales
