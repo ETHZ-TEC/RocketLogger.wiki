@@ -41,9 +41,9 @@ Process
                 * Sweep: -1 mA -> 1 mA -> -1 mA
 3.  Perform the calibration in Matlab (see rl_do_cal.m)
     * Set the correct files in rl_do_cal
-    * `rl_do_cal(0)` (set create_plots to `1` to plot the residuals and pareto optimal error figures)
-    * Copy calibration.dat to /etc/rocketlogger on the BeagleBone (via the /home/rocketlogger directory)
-    *  [Calibration file format](calibration-format) ***[TBD]***
+    * `rl_do_cal(0)` (set create_plots to `1` to plot the residuals and pareto optimal error figures) writes a calibration file
+    * Copy `calibration.dat` to `/etc/rocketlogger` on the BeagleBone (via the `/home/rocketlogger` directory)
+    *  [Calibration file format](calibration-format)
 
 Hints
 -----
