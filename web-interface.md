@@ -13,8 +13,7 @@ The RocketLogger web interface enables convenient remote control of the sampling
 *  Store/restore a default configuration
    *  The default configuration is stored on the board and can be used for offline measurements. The RocketLogger Deamon will apply this configuration, when triggered with the hardware start/stop button.
 *  Acces log and data files
-*  If file split is enabled and the maximum file size is reached, new files with `_p#.rdl` at the end are created (see log file).
-**[TBD]** First file not renamed, start with 1
+*  If file split is enabled and the maximum file size is reached, new files with `_p#.rdl` at the end are created (see log file), counting from 1 upwards. The first file is not renamed.
 
 
 ### Plots
