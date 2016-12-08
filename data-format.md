@@ -9,7 +9,7 @@ The sampled data can be stored either in CSV or in binary RLD format, which is e
 
 A RLD file consists of a file header and a data structure. The data ist saved in Little-Endian.
 
-***Image***
+![Data Format](figures/data_format.png)
 
 | Section | Field | |
 | ----- | ----- | ----- |
