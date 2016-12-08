@@ -9,7 +9,7 @@ Installation
 
 Setup
 -----
-1. [RocketLogger Calibration](calibration) **[TBC]**
+1. [RocketLogger Calibration](calibration)
 
 
 Measurements
