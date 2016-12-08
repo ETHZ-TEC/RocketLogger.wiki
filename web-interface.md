@@ -12,11 +12,9 @@ The RocketLogger web interface enables convenient remote control of the sampling
 *  Show configuration of a currently running measurement
 *  Store/restore a default configuration
 *  Acces log and data files
-*  If file split is enabled and the maximum file size is reached, a new file with a `_p1` at the end is created (see log file).
+*  If file split is enabled and the maximum file size is reached, a new file with a `_px` at the end is created (see log file), with x counting from 1 upwards.
 
 **[TBD]** Stored Settings, connect them to the  hardware start/stop button
-
-**[TBD]** File split -> _px.rld files
 
 
 ### Plots
