@@ -5,18 +5,18 @@ Data Class (rld)
 --------------
 
 *  Read RLD file:`[ obj ] = rld(file_name, decimation_factor)`
-*  Plot channels: `plot(obj, channel, absolute_time, pretty_plot)`
-*  Get channel names: `[ names ] = get_channels(obj)`
-*  Get channel data: `[ values ] = get_data(obj, channel)`
-*  Get timestamp of samples: `[ timestamps ] = get_time(obj, absolute_time)`
-*  Merge current channels: `[ merged_obj ] = merge_channels(obj)`
+*  Plot channels: `plot(channel, absolute_time, pretty_plot)`
+*  Get channel names: `[ names ] = get_channels()`
+*  Get channel data: `[ values ] = get_data(channel)`
+*  Get timestamp of samples: `[ timestamps ] = get_time(absolute_time)`
+*  Merge current channels: `[ obj ] = merge_channels()`
 
 Calibration Class (rl_cal)
 --------------
 
-*  Write calibration file: `write_file(obj, filename)`
+*  Write calibration file: `write_file(filename)`
 *  Read values from calibration file: `[ obj ] = from_file( filename )`
-*  Fix calibration signs: `fix_signs(obj)`
+*  Fix calibration signs: `fix_signs()`
 *  Calibrate: `[ obj ] = calibrate( v_rld, i1l_rld, i1h_rld, i2l_rld, i2h_rld, plotPareto )`
 
 Usage Example
