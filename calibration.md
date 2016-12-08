@@ -43,6 +43,7 @@ Process
     * Set the correct files in rl_do_cal
     * `rl_do_cal(0)` (set create_plots to `1` to plot the residuals and pareto optimal error figures)
     * Copy calibration.dat to /etc/rocketlogger on the BeagleBone (via the /home/rocketlogger directory)
+    *  [Calibration file format](calibration_format) ***[TBD]***
 
 Hints
 -----
