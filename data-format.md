@@ -9,6 +9,8 @@ The sampled data can be stored either in CSV or in binary RLD format, which is e
 
 A RLD file consists of a file header and a data structure. The data ist saved in Little-Endian.
 
+***Image***
+
 | Section | Field | |
 | ----- | ----- | ----- |
 | Header | Lead-In | |
@@ -26,7 +28,7 @@ A RLD file consists of a file header and a data structure. The data ist saved in
 
 The file header lead in contains general measurement information and has a fixed size.
 
-| Field |  | Size | Type |
+| Offset | Size (byte) | Field | Type ***Inhalt*** |
 | ----- | ----- | ----- | ----- |
 | Magic Number || 4B | Unsigned Integer |
 | File Version || 2B | Unsigned Integer |
@@ -37,7 +39,7 @@ The file header lead in contains general measurement information and has a fixed
 | Sampling Rate || 2B | Unsigned Integer |
 | MAC Address || 6x1B | Unsigned Integer |
 | Start Time | Seconds | 8B | Unsigned Integer |
-|  | Nanoseconds| 8B | Unsigned Integer |
+|  | Nanoseconds| 8B | Unsigned Integer -> move to Inhalt| 
 | Comment Length || 4B | Unsigned Integer |
 | Binary Channel Count || 2B | Unsigned Integer |
 | Analog Channel Count || 2B | Unsigned Integer |
@@ -89,7 +91,7 @@ Every data block contains a time stamp in UNIX format (UTC) and multiple samples
 | | | Channel A<sub>n</sub> | Variable | Integer |
 
 
-
+***move to separate page***
 Calibration File
 -----
 The RocketLogger calibration file is stored Little-Endian and contains the following information:
