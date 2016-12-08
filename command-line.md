@@ -2,7 +2,7 @@ RocketLogger Command Line Interface User Guide
 ==========================================
 
 # Basic Usage
-rocketlogger mode -[option value]
+`rocketlogger mode -[option value]`
 
 Use `rocketlogger --help`to show this help on command line.
 
