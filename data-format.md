@@ -49,7 +49,7 @@ This part contains detailed information about all sampled channels. There can be
 | 0x04   | 4          | Channel Scale   | Channel scaling in power of tens, for analog channels (integer) |
 | 0x08   | 2          | Data Size       | Channel sample size in bytes (unsigned integer) |
 | 0x0A   | 2          | Valid Data Link | Link to additional range valid binary channel (unsigned integer) |
-| 0x0C   | 16*1       | Channel Name    | Name of channel (char array) |
+| 0x0C   | 16x1       | Channel Name    | Name of channel (char array) |
 
 
 ### Data
