@@ -11,17 +11,6 @@ A RLD file consists of a file header and a data structure. The data ist saved in
 
 ![Data Format](figures/data_format.png)
 
-| Section | Field | |
-| ----- | ----- | ----- |
-| Header | Lead-In | |
-| | Comment | |
-| | Channels | Channel 1 |
-| | | ... |
-| | | Channel n |
-| Data | Data Block 1 | |
-| | ... | |
-| | Data Block n | |
-
 ### File Header
 
 #### Lead-In
