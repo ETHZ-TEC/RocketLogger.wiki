@@ -32,5 +32,5 @@ Software
 ------------
 
 1. Doxygen Documentation **[TBD]**
-1. [Matlab](matlab) **[TBC]**
+1. [Matlab](matlab)
 1. [Data Format Specification](data-format) **[TBC]**
