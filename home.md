@@ -15,7 +15,6 @@ Setup
 Measurements
 ------------
 1. [Measurement Manual](measurement-manual)
-1. [Measurement Use Cases](measurement-use-cases) **[TBD]**
 1. [Command Line Interface Guide](command-line)
 1. [Web Interface Guide](web-interface) **[TBC]**
 
