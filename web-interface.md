@@ -8,10 +8,11 @@ The RocketLogger web interface enables convenient remote control of the sampling
 * Display information on current measurement and the device
 
 ### Configuration
-* Select the configuration for a new measurement
-* Show configuration of a currently running measurement
-* Store/restore a default configuration
-* Acces log and data files
+*  Select the configuration for a new measurement
+*  Show configuration of a currently running measurement
+*  Store/restore a default configuration
+*  Acces log and data files
+*  If file split is enabled and the maximum file size is reached, a new file with a `_p1` at the end is created (see log file).
 
 **[TBD]** Stored Settings, connect them to the  hardware start/stop button
 
