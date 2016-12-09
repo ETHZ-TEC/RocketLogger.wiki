@@ -33,8 +33,8 @@ The file header lead in contains general measurement information and has a fixed
 | 0x20   | 8           | Start Time Seconds     | Start time seconds in UNIX UTC time (unsigned integer) |
 | 0x28   | 8           | Start Time Nanoseconds | Start time nanoseconds in UNIX UTC time (unsigned integer) |
 | 0x30   | 4           | Comment Length         | Length of header comment in bytes (unsigned integer) |
-| 0x34   | 2           | Binary Channel Count   | Number of binary channels (unsigned integer) |
-| 0x36   | 2           | Analog Channel Count   | Number of analog channels (unsigned integer) |
+| 0x34   | 2           | Binary Channel Count   | Number of binary channels (unsigned integer), n<sub>b</sub> |
+| 0x36   | 2           | Analog Channel Count   | Number of analog channels (unsigned integer), n<sub>a</sub> |
 
 Total size: 56 bytes
 
@@ -69,7 +69,7 @@ Total size per channel: 28 bytes
 
 ### Data
 
-The channel data is stored in a list of blocks. Every data block contains a time stamp in UNIX format (UTC) and multiple samples. The binary channels are merged into binary values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(log2(n<sub>b</sub>))$.
+The channel data is stored in a list of blocks. Every data block contains a time stamp in UNIX format (UTC) and multiple samples. The binary channels are merged into binary values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(log<sub>2</sub>(n<sub>b</sub>)).
 ![Data Block](figures/data_block.png)
 
 | Data Block | | | Size | Type |
