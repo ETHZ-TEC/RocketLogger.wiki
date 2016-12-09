@@ -1,5 +1,5 @@
-RocketLogger Data (RLD) Format Specification
-======================================
+RocketLogger Data Format Specification
+======================
 
 Data File
 -----------
@@ -7,8 +7,8 @@ The sampled data can be stored either in CSV or in binary RLD format, which is e
 
 ### Overview
 
-A RLD file consists of a file header and a data structure. The header contains a constant size [lead-in](#lead-in), a [comment](#comment) and a list of [channel structs](#channels), describing all sampled channels. The data part contains a list of [data blocks](#data).
-All blocks are aligned to 32-bit and the data ist saved in Little-Endian.
+A RLD file consists of a file header and a data structure. The header contains a constant size Lead-In, a comment and a list of [channel structs](https://git.ee.ethz.ch/sigristl/rocketlogger/wikis/data-format#channels), describing all sampled channels. The data part contains a list of [data blocks](https://git.ee.ethz.ch/sigristl/rocketlogger/wikis/data-format#data).
+All blocks are aligned to 32bit and the data ist saved in Little-Endian.
 
 The following picture shows an overview of the file structure. Red blocks define data, whereras all other colors are only used to show the logic structure.
 
@@ -40,7 +40,7 @@ Total size: 56 bytes
 
 #### Comment
 
-An additional comment can be put here in ASCII format. Its size is defined in the header [lead-in](#lead-in) and it is aligned to 32-bit using bit stuffing.
+An additional comment can be put here in ASCII format. Its size is defined in the header [Lead-In](https://git.ee.ethz.ch/sigristl/rocketlogger/wikis/data-format#lead-in) and it is aligned to 32bits using bit stuffing.
 
 
 #### Channels
@@ -50,7 +50,7 @@ Each channel can have a different sample size, however it is recommended to have
 
 | Offset | Size (byte) | Field           | Content |
 | ------ | ----------- | --------------- | ------- |
-| 0x00   | 4           | Channel Unit    | Encoded [channel unit <sup>1</sup>](#1-channel-unit-codings) (integer) |
+| 0x00   | 4           | Channel Unit    | Encoded channel unit<sup>1</sup> (integer) |
 | 0x04   | 4           | Channel Scale   | Channel scaling in power of tens, ignored for binary channels (integer) |
 | 0x08   | 2           | Data Size       | Channel sample size in bytes, ignored for binary channels (unsigned integer) |
 | 0x0A   | 2           | Valid Data Link | Link to additional range valid binary channel (unsigned integer) |
@@ -58,8 +58,7 @@ Each channel can have a different sample size, however it is recommended to have
 
 Total size per channel: 28 bytes
 
-##### <sup>1</sup> Channel unit codings:
-
+<sup>1</sup>Channel codings:
 | Code  | Unit                 |
 | ----- | -------------------- |
 | 0     | Undefined            |
@@ -70,7 +69,8 @@ Total size per channel: 28 bytes
 
 ### Data
 
-Every data block contains a time stamp in UNIX format (UTC) and multiple samples. The binary channels are merged to one value, right aligned with the first channel at LSB.
+The channel data is stored in a list of blocks. Every data block contains a time stamp in UNIX format (UTC) and multiple samples. The binary channels are merged into binary values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to `n<sub>bv</sub> = ceil(log2(n<sub>b</sub>))`.
+![Data Block](figures/data_block.png)
 
 | Data Block | | | Size | Type |
 | ----- | ----- | ----- | ----- | ----- |
