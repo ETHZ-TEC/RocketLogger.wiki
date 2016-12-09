@@ -45,7 +45,7 @@ An additional comment can be put here in ASCII format. Its size is defined in th
 
 #### Channels
 
-This part contains detailed information about all sampled channels. There can be an custom number of channels. The channel order determines the channel position in the [data block](channel-data).
+This part contains detailed information about all sampled channels. There can be an custom number of channels. The channel order determines the channel position in the [data block](#channel-data).
 Each channel can have a different sample size, however it is recommended to have equal sizes for improved import into processing tools (e.g. Matlab).
 
 | Offset | Size (byte) | Field           | Content |
