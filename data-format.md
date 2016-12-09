@@ -1,5 +1,5 @@
 RocketLogger Data Format Specification
-======================
+=================================
 
 Data File
 -----------
@@ -7,7 +7,7 @@ The sampled data can be stored either in CSV or in binary RLD format, which is e
 
 ### Overview
 
-A RLD file consists of a file header and a data structure. The header contains a constant size Lead-In, a comment and a list of [channel structs](#channels), describing all sampled channels. The data part contains a list of [data blocks](https://git.ee.ethz.ch/sigristl/rocketlogger/wikis/data-format#data).
+A RLD file consists of a file header and a data structure. The header contains a constant size Lead-In, a comment and a list of [channel structs](#channels), describing all sampled channels. The data part contains a list of [data blocks](#data).
 All blocks are aligned to 32bit and the data ist saved in Little-Endian.
 
 The following picture shows an overview of the file structure. Red blocks define data, whereras all other colors are only used to show the logic structure.
@@ -40,7 +40,7 @@ Total size: 56 bytes
 
 #### Comment
 
-An additional comment can be put here in ASCII format. Its size is defined in the header [Lead-In](https://git.ee.ethz.ch/sigristl/rocketlogger/wikis/data-format#lead-in) and it is aligned to 32bits using bit stuffing.
+An additional comment can be put here in ASCII format. Its size is defined in the header [Lead-In](#lead-in) and it is aligned to 32bits using bit stuffing.
 
 
 #### Channels
@@ -59,6 +59,7 @@ Each channel can have a different sample size, however it is recommended to have
 Total size per channel: 28 bytes
 
 <sup>1</sup>Channel codings:
+
 | Code  | Unit                 |
 | ----- | -------------------- |
 | 0     | Undefined            |
