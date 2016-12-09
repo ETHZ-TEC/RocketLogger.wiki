@@ -7,7 +7,7 @@ The sampled data can be stored either in CSV or in binary RLD format, which is e
 
 ### Overview
 
-A RLD file consists of a file header and a data structure. The header contains a constant size Lead-In, a comment and a list of [channel structs](https://git.ee.ethz.ch/sigristl/rocketlogger/wikis/data-format#channels), describing all sampled channels. The data part contains a list of [data blocks](https://git.ee.ethz.ch/sigristl/rocketlogger/wikis/data-format#data).
+A RLD file consists of a file header and a data structure. The header contains a constant size Lead-In, a comment and a list of [channel structs](#channels), describing all sampled channels. The data part contains a list of [data blocks](https://git.ee.ethz.ch/sigristl/rocketlogger/wikis/data-format#data).
 All blocks are aligned to 32bit and the data ist saved in Little-Endian.
 
 The following picture shows an overview of the file structure. Red blocks define data, whereras all other colors are only used to show the logic structure.
