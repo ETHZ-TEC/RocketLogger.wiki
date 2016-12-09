@@ -50,7 +50,7 @@ Each channel can have a different sample size, however it is recommended to have
 
 | Offset | Size (byte) | Field           | Content |
 | ------ | ----------- | --------------- | ------- |
-| 0x00   | 4           | Channel Unit    | Encoded channel unit <sup>1</sup> (integer) |
+| 0x00   | 4           | Channel Unit    | Encoded channel unit <sup>[1](google.ch)</sup> (integer) |
 | 0x04   | 4           | Channel Scale   | Channel scaling in power of tens, ignored for binary channels (integer) |
 | 0x08   | 2           | Data Size       | Channel sample size in bytes, ignored for binary channels (unsigned integer) |
 | 0x0A   | 2           | Valid Data Link | Link to additional range valid binary channel (unsigned integer) |
