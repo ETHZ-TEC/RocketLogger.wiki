@@ -31,7 +31,7 @@ The file header lead in contains general measurement information and has a fixed
 | 0x18   | 2           | Sampling Rate          | Sampling rate in SPS (unsigned integer) |
 | 0x1A   | 6 x 1       | MAC Address            | MAC address as device identifier, stored in Big-Endian (unsigned integer) |
 | 0x20   | 8           | Start Time Seconds     | Start time seconds in UNIX UTC time (unsigned integer) |
-| 0x28   | 8           | Start Time Nanoseconds | Start time nanoseconds in UNIX UTC time (unsigned integer) |
+| 0x28   | 8           | Start Time Nanoseconds | Start time nanoseconds (unsigned integer) |
 | 0x30   | 4           | Comment Length         | Length of header comment in bytes (unsigned integer) |
 | 0x34   | 2           | Binary Channel Count   | Number of binary channels (unsigned integer), n<sub>b</sub> |
 | 0x36   | 2           | Analog Channel Count   | Number of analog channels (unsigned integer), n<sub>a</sub> |
@@ -70,31 +70,15 @@ Total size per channel: 28 bytes
 
 ### Data
 
-The channel data is stored in a list of blocks. Every data block contains a time stamp in UNIX format (UTC) and multiple samples. The binary channels are merged into binary values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(n<sub>b</sub>/32).
+The channel data is stored in a list of blocks. Every data block contains the time stamp of the first sample in UNIX format (UTC) and multiple samples.
+The binary channels are merged into bit-stuffed 32-bit values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(log<sub>2</sub>(n<sub>b</sub>)).
+An overview over a data block can be seen in the following figure.
 ![Data Block](figures/data_block.png)
 
-| Data Block | | | Size | Type |
-| ----- | ----- | ----- | ----- | ----- |
-| Block 1 | Time Stamp | Seconds | 8B | Integer |
-| | | Nanoseconds| 8B | Integer |
-| | Sample 1 | Binary Channels | 4B | Binary |
-| | | Channel A<sub>1</sub> | Variable | Integer |
-| | | ... | | |
-| | | Channel A<sub>n</sub> | Variable | Integer |
-| | ... | | | |
-| | Sample n | Binary Channels |  4B | Binary |
-| | | Channel A<sub>1</sub> | Variable | Integer |
-| | | ... | | |
-| | | Channel A<sub>n</sub> | Variable | Integer |
-| ... | | | | |
-| Block n | Time Stamp | Seconds | 8B | Integer |
-| | | Nanoseconds| 8B | Integer |
-| | Sample 1 | Binary Channels | 4B | Binary |
-| | | Channel A<sub>1</sub> | Variable | Integer |
-| | | ... | | |
-| | | Channel A<sub>n</sub> | Variable | Integer |
-| | ... | | | |
-| | Sample n | Binary Channels | 4B | Binary |
-| | | Channel A<sub>1</sub> | Variable | Integer |
-| | | ... | | |
-| | | Channel A<sub>n</sub> | Variable | Integer |
+| Offset | Size (byte)         | Field            | Content |
+| ------ | ------------------- | ---------------- | ------- |
+| 0x00   | 8                   | Seconds          | Timestamp of first sample in UNIX UTC seconds (integer) |
+| 0x08   | 8                   | Nanoseconds      | Nanoseconds timestamp of first sample (integer) |
+| 0x10   | n<sub>bv</sub> x 4  | Binary Values    | Merged binary channels, right aligned, stuffed to 32-bit |
+| 0x#0   | CH<sub>1</sub> size | Analog Channel 1 | First sample of analog channel one (integer) |
+| ...    |                     |                  | |
