@@ -5,6 +5,7 @@ Data Class (rld)
 --------------
 
 *  Read RLD file:`[ obj ] = rld(file_name, decimation_factor)`
+   *  For data files >1GB it is highly recommended to decimate the data during reading (Matlab will use a huge amount of memory).
 *  Plot channels: `plot(channel, absolute_time, pretty_plot)`
 *  Get channel names: `[ names ] = get_channels()`
 *  Get channel data: `[ values ] = get_data(channel)`
