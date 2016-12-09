@@ -82,5 +82,5 @@ An overview over a data block can be seen in the following figure.
 | 0x00   | 8                   | Seconds          | Timestamp of first sample in UNIX UTC seconds (integer) |
 | 0x08   | 8                   | Nanoseconds      | Nanoseconds timestamp of first sample (integer) |
 | 0x10   | n<sub>bv</sub> x 4  | Binary Values    | Merged binary channels, right aligned, stuffed to 32-bit |
-| 0x#0   | CH<sub>1</sub> size | Analog Channel 1 | First sample of analog channel one (integer) |
+| 0x#0   | CH1 size (defined in [channel](#channels) field "Data Size")| Analog Channel 1 | First sample of analog channel one (integer) |
 | ...    |                     |                  | |
