@@ -16,7 +16,7 @@ The RocketLogger web interface enables convenient remote control of the sampling
 *  Configure data file split
    *  If file split is enabled and the maximum file size is reached, new files with `_p#.rdl` at the end are created (see log file), counting from 1 upwards.
    *  The first file is not renamed.
-   *  For long measurements, it is highly recommended to set a maximum file size of some 100MBs, to improve the performance in Matlab.
+   *  It is highly recommended (especially for long measurements) to set a maximum file size of some 100MBs, to improve the performance in Matlab.
 
 
 ### Plots
