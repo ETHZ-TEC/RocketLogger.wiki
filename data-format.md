@@ -70,7 +70,7 @@ Total size per channel: 28 bytes
 
 ### Data
 
-The channel data is stored in a list of blocks. Every data block contains a time stamp in UNIX format (UTC) and multiple samples. The binary channels are merged into binary values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(log<sub>2</sub>(n<sub>b</sub>)).
+The channel data is stored in a list of blocks. Every data block contains a time stamp in UNIX format (UTC) and multiple samples. The binary channels are merged into binary values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(n<sub>b</sub>/32).
 ![Data Block](figures/data_block.png)
 
 | Data Block | | | Size | Type |
