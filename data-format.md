@@ -7,7 +7,7 @@ The sampled data can be stored either in CSV or in binary RLD format, which is e
 
 ### Overview
 
-A RLD file consists of a file header and a data structure. The header contains a constant size [lead-in](#lead-in), a [comment](#comment) and a list of [channel structs](#channels), describing all sampled channels. The data part contains a list of [data blocks](#data).
+A RLD file consists of a file header and a data structure. The header contains a constant size [lead-in](#lead-in), a [comment](#comment) and a list of [channel structs](#channels), describing all sampled channels. The data part contains a list of [data blocks](#channel-data).
 All blocks are aligned to 32-bit and the data ist saved in Little-Endian.
 
 The following picture shows an overview of the file structure. Red blocks define data, whereras all other colors are only used to show the logic structure.
@@ -45,7 +45,7 @@ An additional comment can be put here in ASCII format. Its size is defined in th
 
 #### Channels
 
-This part contains detailed information about all sampled channels. There can be an custom number of channels. The channel order determines the channel position in the data block.
+This part contains detailed information about all sampled channels. There can be an custom number of channels. The channel order determines the channel position in the [data block](channel-data).
 Each channel can have a different sample size, however it is recommended to have equal sizes for improved import into processing tools (e.g. Matlab).
 
 | Offset | Size (byte) | Field           | Content |
@@ -68,7 +68,7 @@ Total size per channel: 28 bytes
 | 3     | Binary               |
 | 4     | Range Valid (binary) |
 
-### Data
+### Channel Data
 
 The channel data is stored in a list of blocks. Every data block contains the time stamp of the first sample in UNIX format (UTC) and multiple samples.
 The binary channels are merged into bit-stuffed 32-bit values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(n<sub>b</sub>/32).
