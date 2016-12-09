@@ -68,7 +68,7 @@ Total size per channel: 28 bytes
 
 ## Channel Data
 
-The channel data is stored in a list of blocks. The number of blocks is defined in [lead-in](#lead-in) field "Data Block Count".  Every data block contains the time stamp of the first sample in UNIX format (UTC) and a specific number of samples (defined in [lead-in](#lead-in) field "Data Block Size").
+The channel data is stored in a list of blocks. The number of blocks is defined in [lead-in](#lead-in) field "Data Block Count".  Every data block contains the time stamp of the first sample in UNIX format (UTC) and a specific number of samples (defined in [lead-in](#lead-in) field "Data Block Size"). The last block may not be full.
 The binary channels are merged into bit-stuffed 32-bit values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(n<sub>b</sub>/32), where n<sub>b</sub> is [lead-in](#lead-in) field "Binary Channel Count". n<sub>bv</sub> may be zero.
 
 An overview over a data block can be seen in the following figure.
