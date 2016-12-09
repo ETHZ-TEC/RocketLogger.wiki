@@ -32,7 +32,7 @@ The file header lead in contains general measurement information and has a fixed
 | 0x1A   | 6 x 1       | MAC Address            | MAC address as device identifier, stored in Big-Endian (unsigned integer) |
 | 0x20   | 8           | Start Time Seconds     | Start time seconds in UNIX UTC time (unsigned integer) |
 | 0x28   | 8           | Start Time Nanoseconds | Start time nanoseconds (unsigned integer) |
-| 0x30   | 4           | Comment Length         | Length of header comment in bytes (unsigned integer) |
+| 0x30   | 4           | Comment Length         | Length of header comment in bytes (unsigned integer), needs to be a multiple of 4 for alignment purposes |
 | 0x34   | 2           | Binary Channel Count   | Number of binary channels (unsigned integer), n<sub>b</sub> |
 | 0x36   | 2           | Analog Channel Count   | Number of analog channels (unsigned integer), n<sub>a</sub> |
 
