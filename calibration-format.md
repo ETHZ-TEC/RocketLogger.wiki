@@ -1,4 +1,4 @@
-Calibration File
+Calibration File Format
 ================
 
 The RocketLogger calibration file is stored Little-Endian and contains the following information:
