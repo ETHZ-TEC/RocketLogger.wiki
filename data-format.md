@@ -1,5 +1,5 @@
-RocketLogger Data Format Specification
-=================================
+RocketLogger Data (RLD) Format Specification
+======================================
 
 Data File
 -----------
