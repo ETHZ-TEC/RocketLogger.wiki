@@ -58,7 +58,7 @@ Each channel can have a different sample size, however it is recommended to have
 
 Total size per channel: 28 bytes
 
-<sup>1</sup> Channel unit codings:
+##### <sup>1</sup> Channel unit codings:
 
 | Code  | Unit                 |
 | ----- | -------------------- |
