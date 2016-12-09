@@ -60,13 +60,13 @@ Total size per channel: 28 bytes
 
 <sup>1</sup> Channel codings:
 
-   | Code  | Unit                 |
-   | ----- | -------------------- |
-   | 0     | Undefined            |
-   | 1     | Voltage              |
-   | 2     | Current              |
-   | 3     | Binary               |
-   | 4     | Range Valid (binary) |
+| Code  | Unit                 |
+| ----- | -------------------- |
+| 0     | Undefined            |
+| 1     | Voltage              |
+| 2     | Current              |
+| 3     | Binary               |
+| 4     | Range Valid (binary) |
 
 ### Data
 
