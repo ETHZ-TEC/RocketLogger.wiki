@@ -87,10 +87,10 @@ An overview over a data block can be seen in the following figure.
 
 | Offset | Size (byte)         | Field            | Content |
 | ------ | ------------------- | ---------------- | ------- |
-| 0x00   | 8                   | Seconds          | Timestamp read from the real-time clock of first sample in UNIX UTC seconds (integer) |
-| 0x08   | 8                   | Nanoseconds      | Nanoseconds of the timestamp read from the real-time clock of first sample (integer) |
-| 0x10   | 8                   | Seconds          | Timestamp read from the monotonic clock of first sample in seconds (integer) |
-| 0x18   | 8                   | Nanoseconds      | Nanoseconds of the timestamp read from the monotonic clock of first sample (integer) |
+| 0x00   | 8                   | Seconds          | Timestamp (real-time clock) of first sample in UNIX UTC seconds (integer) |
+| 0x08   | 8                   | Nanoseconds      | Nanoseconds of timestamp  (real-time clock) of first sample (integer) |
+| 0x10   | 8                   | Seconds          | Timestamp (monotonic clock) of first sample in seconds (integer) |
+| 0x18   | 8                   | Nanoseconds      | Nanoseconds of timestamp (monotonic clock) of first sample (integer) |
 | 0x20   | n<sub>bv</sub> x 4  (n<sub>bv</sub> = ceil(n<sub>b</sub>/32)) | Binary Values    | Merged binary channels, right aligned, stuffed to 32-bit |
 | 0x#0   | CH1 size (defined in [channel](#channels) field "Data Size")| Analog Channel 1 | First sample of analog channel one (integer) |
 | ...    |                     |                  | |
