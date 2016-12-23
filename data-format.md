@@ -68,7 +68,14 @@ Total size per channel: 28 bytes
 
 ## Channel Data
 
-The channel data is stored in a list of blocks. The number of blocks is defined in [lead-in](#lead-in) field "Data Block Count".  Every data block contains the time stamp of the first sample in UNIX format (UTC) and a specific number of samples (defined in [lead-in](#lead-in) field "Data Block Size"). The last block may not be full.
+The channel data is stored in a list of blocks. The number of blocks is defined in [lead-in](#lead-in) field "Data Block Count".
+Every data block starts with two different timestamps, which both specify the time at which the first samples of each block was read.
+The first timestamp is stored in UNIX format (UTC) and is read from the Linux OS real-time clock.
+This timestamp is adjusted by the operating system when time updates are received from the network via a time synchronization protocol.
+The second timestamp is read from the Linux OS monotonic timer and unaffected by these measurements and alywas refers to the (drifting) clock of the hardware.
+It is also stored in UNIX format and has a fixed, but unspecified time reference in the past. More details about the differences of these timers can be found in the [Linux manpage of clock_gettime](https://linux.die.net/man/2/clock_gettime).
+This clock is not being adjusted by any time synchronization and uses a fixed but not necessarily specific time.
+These two timestamps are followed by a specific number of samples (defined in [lead-in](#lead-in) field "Data Block Size"). The last block may not be full.
 The binary channels are merged into bit-stuffed 32-bit values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(n<sub>b</sub>/32), where n<sub>b</sub> is [lead-in](#lead-in) field "Binary Channel Count". n<sub>bv</sub> may be zero.
 
 An overview over a data block can be seen in the following figure.
@@ -81,6 +88,8 @@ An overview over a data block can be seen in the following figure.
 | ------ | ------------------- | ---------------- | ------- |
 | 0x00   | 8                   | Seconds          | Timestamp of first sample in UNIX UTC seconds (integer) |
 | 0x08   | 8                   | Nanoseconds      | Nanoseconds timestamp of first sample (integer) |
-| 0x10   | n<sub>bv</sub> x 4  (n<sub>bv</sub> = ceil(n<sub>b</sub>/32)) | Binary Values    | Merged binary channels, right aligned, stuffed to 32-bit |
+| 0x10   | 8                   | Seconds          | Timestamp of first sample in UNIX UTC seconds (integer) |
+| 0x18   | 8                   | Nanoseconds      | Nanoseconds timestamp of first sample (integer) |
+| 0x20   | n<sub>bv</sub> x 4  (n<sub>bv</sub> = ceil(n<sub>b</sub>/32)) | Binary Values    | Merged binary channels, right aligned, stuffed to 32-bit |
 | 0x#0   | CH1 size (defined in [channel](#channels) field "Data Size")| Analog Channel 1 | First sample of analog channel one (integer) |
 | ...    |                     |                  | |
