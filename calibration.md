@@ -15,7 +15,7 @@ Process
     * General SMU settings:
         * Two wire measurement
         * Voltages:
-            * Source Voltage and Measure Current
+            * Source Voltage and Measure Voltage
             * Voltage Range: Auto
         * Currents:
             * Source Current and Measure Voltage
