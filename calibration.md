@@ -4,26 +4,31 @@ Rocketlogger Calibration
 Requirements
 ------------
 
+* The RocketLogger to calibrate, with [software installed](software) and [initial hardware tests](hardware-initial-operation) passed
 * One Keithley 2450 SMU
 * Two SMU probe cables
 * RocketLogger test leads
+* A 1k resistor for the low current measurements
+* An USB power bank (5V) with 1A+ current rating to decouple SMU and DUT
 
 
 Process
 -------
 
+
 ### Calibration Measuerements
 
-1. Select the 'Calibration Measurement' option in the web interface
-2. Deselect all analog and digital channels and only enable the ones required for the specific measurement
-3. Capture the following sweeps with the RocketLogger: a) Voltages (V1-V4 in parallel), b) Current Low I1, c) Current Low I2, d) Current High (I1+I2 in series)
+1. Power up the RocketLogger. Use the USB power bank to avoid coupling of the SMU with the RocketLogger through the power line...
+2. Select the 'Calibration Measurement' option in the web interface
+3. Deselect all analog and digital channels and only enable the ones required for the specific measurement
+4. Capture the following sweeps with the RocketLogger: a) Voltages (V1-V4 in parallel), b) Current Low I1, c) Current Low I2, d) Current High (I1+I2 in series)
   * Configure the RocketLogger web interface and Keithley 2450 SMU as shown in the table below.
   * Set/Change the SMU settings in the order of the table. The voltage measurement settings are also applied for the current measurements if not defined otherwise.
-4. Connect the channel to measure to the SMU output (Force)
+5. Connect the channel to measure to the SMU output (Force)
   * For *Voltage Calibration* connect all voltage probes in parallel, plus the black wire of one of the current channels (ground)
   * For *Current Low Calibration* only the channel to calibrate with a 1k resistor in series (disconnect the other current channels probe)
   * For *Current High Calibration* both channels in series without shunt resistor. The red wires go each to one of the SMU's terminal.
-5. Run the calibration measurement by
+6. Run the calibration measurement by
   * Turn on the SMU output
   * Start the measurement on the RocketLogger
   * Press the `TRIGGER` button on the SMU to run the configured sweep sequence
