@@ -1,13 +1,14 @@
 Hardware Initial Operation
-======================
+==========================
 
 Once the RocketLogger is assembled, the hardware should be tested quickly. The [extended](#extended) section serves for debugging purposes. You will need:
   * A multimeter
   * A tiny screwdriver or knife
   * [Extended only] One or two power supplies with current limiting and measuring capability 
 
+
 Quick
-------
+-----
 1. Attach the RocketLogger to a (unpowered) BeagleBone
 2. Connect the power supply to the BeagleBone
 3. The power LED should light up and stay on
@@ -17,8 +18,10 @@ Quick
 7. Measure the digital input threshold on TP400 and ajust it to 1V for testing using R401 (Note: The RC time-constant is quite high, expect some lag)
 8. Done, perform a [calibration](calibration)
 
+
 Extended / Simple Assembly Test
-------------
+-------------------------------
+
 1. Connect GND (P9 pins 1, 2 / TP413), all voltages are referenced to this connection
 2. Connect 3.3 V (P9 pins 3, 4 / TP415)
     1. Current limit: 20 mA

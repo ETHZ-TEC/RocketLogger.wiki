@@ -3,11 +3,17 @@ Web Interface User Guide
 
 The RocketLogger web interface enables convenient remote control of the sampling. It consists of the following three parts.
 
-### Status and Control
+
+Status and Control
+------------------
+
 * Start/stop a measurement
 * Display information on current measurement and the device
 
-### Configuration
+
+Configuration
+-------------
+
 *  Select the configuration for a new measurement
 *  Show configuration of a currently running measurement
 *  Acces log and data files
@@ -19,11 +25,15 @@ The RocketLogger web interface enables convenient remote control of the sampling
    *  It is recommended (especially for long measurements) to set a maximum file size of some 100MBs, to improve the performance in Matlab.
 
 
-### Plots
+Plots
+-----
+
 * Plot of recent values in several time scales
 * Can be paused without affecting the measurements
 
-### Shortcut Keys
+
+Shortcut Keys
+-------------
 
 Key   | Action
 ----- | -----

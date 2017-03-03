@@ -1,9 +1,9 @@
 RocketLogger Datasheet
 ======================
 
-
 Absolute Maximum Ratings
 ------------------------
+
 |                                                                                            | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Supply Voltage                                                                             | -0.3 V                |                       | 5.5 V                 | 
@@ -12,8 +12,9 @@ Absolute Maximum Ratings
 | Voltage Channel Input Current                                                              |                       |                       | ± 10 mA               | 
 
 
-Recommended Operating Conditions	
+Recommended Operating Conditions
 --------------------------------
+
 |                                                                                            | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Supply Voltage                                                                             | 4.75 V                |                       | 5.25 V                | 
@@ -23,6 +24,7 @@ Recommended Operating Conditions
 
 Specifications
 --------------
+
 |                                                                                            | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Sampling Rate                                                                              | 1 kSPS                |                       | 64 kSPS               | 
@@ -76,21 +78,27 @@ Specifications
 Typical Characteristics
 -----------------------
 
+
 ### Transient Burden Voltage
 ![Transiet Burden Voltage](figures/range_switching_burden_voltage.png)
 Oscilloscope settings: 20 MHz BW, High-Resolution Mode
 
+
 ### Voltage Channel Frequency Response
 ![Voltage Channel Frequency Response](figures/frequency_rersponse_v.png)
+
 
 ### Current Channel Frequency Response
 ![Current Channel Frequency Response](figures/frequency_rersponse_i.png)
 
+
 Physical Dimensions
 -------------------
+
 | Dimension                            | Value                      |
 | :----------------------------------- | :------------------------- |
 | Size (RocketLogger Cape)             | 100 mm x 68 mm             |
 | Size (With BeagleBone Green)         | 103 mm x 68 mm x 24 mm     |
+| Size (With Case)                     | 104 mm x 83 mm x 34 mm     |
 
 ![Physical Dimensions](figures/physical_dimensions.png)

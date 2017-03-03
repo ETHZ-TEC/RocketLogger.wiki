@@ -26,5 +26,6 @@ The RocketLogger calibration file is stored Little-Endian and contains the follo
 Total size: 104 bytes
 
 
+#### Calibration Measurements
 
-When the calibration is ignored (for a recalibration run), offsets are set to 0, scales to 1.
+When the calibration is ignored (for a recalibration run), all offsets are set to 0, all scales to 1.

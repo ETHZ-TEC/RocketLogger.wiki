@@ -3,7 +3,9 @@ RocketLogger Data (RLD) Format Specification
 
 The sampled data can be stored either in CSV or in binary RLD format, which is explained below.
 
-## Overview
+
+Overview
+--------
 
 A RLD file consists of a file header and a data structure. The header contains a constant size [lead-in](#lead-in), a [comment](#comment) and a list of [channel structs](#channels), describing all sampled channels. The data part contains a list of [data blocks](#channel-data).
 All blocks are aligned to 32-bit and the data ist saved in Little-Endian.
@@ -12,7 +14,9 @@ The following picture shows an overview of the file structure. Red blocks define
 
 ![Data Format](figures/data_format.png)
 
-## File Header
+
+File Header
+-----------
 
 #### Lead-In
 
@@ -36,6 +40,7 @@ The file header lead in contains general measurement information and has a fixed
 
 Total size: 56 bytes
 
+
 #### Comment
 
 An additional comment can be put here in ASCII format. Its size is defined in the header [lead-in](#lead-in) and it is aligned to 32-bit using bit stuffing.
@@ -56,6 +61,7 @@ Each channel can have a different sample size ("Data Size" field), however it is
 
 Total size per channel: 28 bytes
 
+
 ##### <sup>1</sup> Channel unit codings:
 
 | Code  | Unit                 |
@@ -66,7 +72,9 @@ Total size per channel: 28 bytes
 | 3     | Binary               |
 | 4     | Range Valid (binary) |
 
-## Channel Data
+
+Channel Data
+------------
 
 The channel data is stored in a list of blocks. The number of blocks is defined in [lead-in](#lead-in) field "Data Block Count".
 Every data block starts with two different timestamps, which both specify the time at which the first samples of each block was read.
@@ -82,6 +90,7 @@ The binary channels are merged into bit-stuffed 32-bit values, right aligned wit
 An overview over a data block can be seen in the following figure.
 
 ![Data Block](figures/data_block.png)
+
 
 ##### Data Block Offsets
 

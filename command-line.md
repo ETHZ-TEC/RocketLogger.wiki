@@ -1,12 +1,17 @@
 RocketLogger Command Line Interface User Guide
 ==========================================
 
-# Basic Usage
+Basic Usage
+-----------
+
 `rocketlogger mode -[option value]`
 
 Use `rocketlogger --help`to show this help on command line.
 
-# Modes
+
+Modes
+-----
+
     sample number    Acquires number of samples.
     cont             Continuously acquires samples.
     meter            Starts RocketLogger Meter.
@@ -16,7 +21,10 @@ Use `rocketlogger --help`to show this help on command line.
                        Use 'set 0' to reset the default configuration.
     conf             Print default configuration of RocketLogger.
 
-# Options
+
+Options
+-------
+
     -r rate            Acquisition rate selection.
                          Possible rates: 1, 10, 100, 1k, 2k, 4k, 8k, 16k, 32k, 64k
     -u update_rate     Data update rate selection.
@@ -36,7 +44,7 @@ Use `rocketlogger --help`to show this help on command line.
     -d                 Log digital inputs.
                          Use '-d 0' to disable digital input logging.
     -format format     Select file format: csv, bin.
-    -size   file_size  Select max file size (k, m, g can be used).
+    -size file_size    Select max file size (k, m, g can be used).
     -w                 Enable webserver plotting.
                          Use '-w 0' to disable webserver plotting.
     -s                 Set configuration as default.
