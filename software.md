@@ -6,12 +6,18 @@ RocketLogger Software Installation Guide
 ```
 apt-get install ntp gcc libncurses5-dev libi2c-dev clang linux-headers-$(uname -r) lighttpd php5-cgi unzip
 ```
-* Copy the code folder to the RocketLogger
+* Clone this repository on the RocketLogger or copy the 'software' folder to it
 * Change to the subfolder `software/debian/`
 * Run the setup script `./setup_beaglebone.sh`
-* Reboot the system with `reboot`
+* Confirm to reboot at the end of the installation script or reboot the system manually with `reboot`
 
-After this initial system setup you will only be able to login as user rocketlogger and only using the standard ssh key provided in the repo. _We highly recommend that you generate you own ssh key and replace the standard key!_ See for example at [SSH Help at Gitlab](https://gitlab.com/help/ssh/README).
+After this initial system setup you will only be able to login as user rocketlogger using the an default ssh key. The required settings are
+* SSH port: 2322
+* SSH private key: can be downloaded [here](files/rocketlogger.default_rsa), the passphrase to unlock it is available [here](files/pk-passphrase.txt).
+
+ _We highly recommend that you generate you own ssh key and replace the standard key (both files in the /home/rocketlogger/.ssh/ folder)!_
+ 
+ See for example at [SSH Help at Gitlab](https://gitlab.com/help/ssh/README).
 
 
 ### Device Tree Overlay
@@ -30,4 +36,4 @@ After this initial system setup you will only be able to login as user rocketlog
 This component is optional, but highly recommended for convenient device control.
 * Change to the subfolder `software/webserver`
 * Run `./setup_web.sh`
-* Create password file `htpasswd -c /home/rocketlogger/.htpasswd 'username'`
+* Create password file `htpasswd -c /home/rocketlogger/.htpasswd "username"`
