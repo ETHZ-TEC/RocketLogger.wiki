@@ -27,13 +27,14 @@ All you need to know about the hardware.
 2. [Design Data](design-data)
 3. [Datasheet](datasheet)
 4. [Parameter Measurement](parameter-measurement)
-5. [Hardware Improvements/Extensions](hardware-improvements)
+5. [Hardware Errata](hardware-errata)
+6. [Hardware Improvements/Extensions](hardware-improvements)
 
 
 Software
 --------
 Documentation of the RocketLogger Software Stack and definition of the file formats used.
 1. [Doxygen Documentation](https://rocketlogger.ethz.ch/doc/1.0/)
-2. [MATLAB scripts reference](matlab)
+2. [MATLAB Scripts Reference](matlab)
 3. [Data Format Specification](data-format)
 4. [Calibration File Format](calibration-format)

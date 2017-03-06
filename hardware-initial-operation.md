@@ -9,6 +9,7 @@ Once the RocketLogger is assembled, the hardware should be tested quickly. The [
 
 Quick
 -----
+
 1. Attach the RocketLogger to a (unpowered) BeagleBone
 2. Connect the power supply to the BeagleBone
 3. The power LED should light up and stay on
@@ -17,6 +18,8 @@ Quick
 6. Measure the offset voltage on TP306_1 and TP306_2, and adjust it to 0 using R317_1 and R317_2 respectively
 7. Measure the digital input threshold on TP400 and ajust it to 1V for testing using R401 (Note: The RC time-constant is quite high, expect some lag)
 8. Done, perform a [calibration](calibration)
+
+Please make sure that you had a look at the [Hardware Errata](hardware-errata) to learn about known limitations of the hardware.
 
 
 Extended / Simple Assembly Test
