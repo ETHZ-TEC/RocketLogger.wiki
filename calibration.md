@@ -15,19 +15,23 @@ Requirements
 Process
 -------
 
-### Calibration Measuerements
+It is recommended to read through the full procedure and to have a look a the hints below before starting with the measurements.
+
+
+### Calibration Measurements
 
 1. Power up the RocketLogger. Use the USB power bank to avoid coupling of the SMU with the RocketLogger through the power line...
-2. Select the 'Calibration Measurement' option in the web interface
-3. Deselect all analog and digital channels and only enable the ones required for the specific measurement
-4. Capture the following sweeps with the RocketLogger: a) Voltages (V1-V4 in parallel), b) Current Low I1, c) Current Low I2, d) Current High (I1+I2 in series)
+2. Open your browser and open the RocketLogger's web interface. Use the login you have set during [Software Installation](software).
+3. Select the 'Calibration Measurement' option in the web interface
+4. Deselect all analog and digital channels and only enable the ones required for the specific measurement
+5. Capture the following sweeps with the RocketLogger: a) Voltages (V1-V4 in parallel), b) Current Low I1, c) Current Low I2, d) Current High (I1+I2 in series)
   * Configure the RocketLogger web interface and Keithley 2450 SMU as shown in the table below.
   * Set/Change the SMU settings in the order of the table. The voltage measurement settings are also applied for the current measurements if not defined otherwise.
-5. Connect the channel to measure to the SMU output (Force)
+6. Connect the channel to measure to the SMU output (Force)
   * For *Voltage Calibration* connect all voltage probes in parallel, plus the black wire of one of the current channels (ground)
-  * For *Current Low Calibration* only the channel to calibrate with a 1k resistor in series (disconnect the other current channels probe)
-  * For *Current High Calibration* both channels in series without shunt resistor. The red wires go each to one of the SMU's terminal.
-6. Run the calibration measurement by
+  * For *Current Low Calibration* each channel should be calibrated individualy. Connect a 1k resistor in series to the channel being calibrated,  disconnect the other current channel's probe.
+  * For *Current High Calibration* both channels in series without shunt resistor. Each of the red wires goes to one of the SMU's terminals, the polority does not matter (automatically detected by calibration script).
+7. Run the calibration measurement by
   * Turn on the SMU output
   * Start the measurement on the RocketLogger
   * Press the `TRIGGER` button on the SMU to run the configured sweep sequence
@@ -37,7 +41,8 @@ Process
 | Setting                     | *Voltage Calibration*            | *Current Low Calibration*        | *Current High Calibration*       |
 | :-------------------------- | :------------------------------: | :------------------------------: | :------------------------------: |
 | **RocketLogger Web Interface**                                                                                                       |
-| Filename                    | update to avoid overwriting      |                                  |                                  |
+| Filename                    | update to avoid overwriting      | update to avoid overwriting      | update to avoid overwriting      |
+| Sample Rate                 | 1 kSPS                           | 1 kSPS                           | 1 kSPS                           |
 | Calibration Measurement     | ON (check)                       | ON (check)                       | ON (check)                       |
 | Analog Channels Enabled     | V1, V2, V3, and V4               | either I1 or I2                  | I1 and I2                        |
 | Force High Range            | not relevant                     | both OFF (uncheck)               | both ON (check)                  |
@@ -46,17 +51,19 @@ Process
 | *Basic Settings (Menu > Source > QuickSet)*                                                                                          |
 | Function (Measurement Mode) | Source Voltage - Measure Voltage | Source Current - Measure Voltage | Source Current - Measure Voltage |
 | *Sweep Settings (Menu > Source > Sweep)*                                                                                             |
-| Type                        | Linear Dual                                                                                            |
-| Start                       | -5.0V                            | -1.0mA                           | -100mA (1A range not so great)   |
-| Stop                        | +5.0V                            | +1.0mA                           | +100mA                           |
-| Definition                  | Number of Points                                                                                       |
-| Points                      | 101                                                                                                    |
-| Source Delay                | 250ms                                                                                                  |
-| Source Ranging              | Auto                                                                                                   |
-| Generate                    | Generate new sweep after settings changed                                                              |
+| Type                        | Linear Dual                      | Linear Dual                      | Linear Dual                      |
+| Start                       | -5.0 V                           | -1.0 mA                          | -100 mA (1A range not so great)  |
+| Stop                        | +5.0 V                           | +1.0 mA                          | +100 mA                          |
+| Definition                  | Number of Points                 | Number of Points                 | Number of Points                 |
+| Points                      | 101                              | 101                              | 101                              |
+| Source Delay                | 250 ms                           | 250 ms                           | 250 ms                           |
+| Source Limit                | 105 uA                           | 6 V                              | 6 V                              |
+| Source Ranging              | Auto                             | Auto                             | Auto                             |
+| Generate                    | Press *Generate* to store sweep  | Press *Generate* to store sweep  | Press *Generate* to store sweep  |
 | *Measure Settings (Menu > Measure > Settings)*                                                                                       |
-| Measurement Connection      | 2-wire                                                                                                 |
-| Voltage Range               | Auto                             | 2V                               | 2V                               |
+| Measurement Connection      | 2-wire                           | 2-wire                           | 2-wire                           |
+| Voltage Range               | Auto                             | 2 V                              | 2 V                              |
+| *Mesurement View (Home Button)*                                                                                                      |
 | Current Range               | -                                | Auto                             | Auto                             |
 
 

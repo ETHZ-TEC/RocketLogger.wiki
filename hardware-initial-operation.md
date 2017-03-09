@@ -1,14 +1,14 @@
 Hardware Initial Operation
 ==========================
 
-Once the RocketLogger is assembled, the hardware should be tested quickly. The [extended](#extended) section serves for debugging purposes. You will need:
+Once the RocketLogger is assembled, the hardware should be tested quickly. The [assembly test](#assembly-test) section serves for debugging purposes. You will need:
   * A multimeter
   * A tiny screwdriver or knife
-  * [Extended only] One or two power supplies with current limiting and measuring capability 
+  * [Testing only] One or two power supplies with current limiting and measuring capability 
 
 
-Quick
------
+Hardware Setup
+--------------
 
 1. Attach the RocketLogger to a (unpowered) BeagleBone
 2. Connect the power supply to the BeagleBone
@@ -22,8 +22,8 @@ Quick
 Please make sure that you had a look at the [Hardware Errata](hardware-errata) to learn about known limitations of the hardware.
 
 
-Extended / Simple Assembly Test
--------------------------------
+Assembly Test
+-------------
 
 1. Connect GND (P9 pins 1, 2 / TP413), all voltages are referenced to this connection
 2. Connect 3.3 V (P9 pins 3, 4 / TP415)
@@ -51,4 +51,4 @@ Extended / Simple Assembly Test
   1. TP404: +400 mV  ± 50 mV
   2. TP405: -400 mV  ± 50 mV
 4. Disable and disconnect the power supplies
-5. Continue with the [quick](#quick) section
+5. Continue with the [hardware setup](#hardware-setup) section
