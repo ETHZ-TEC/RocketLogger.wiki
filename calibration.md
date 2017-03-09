@@ -38,33 +38,33 @@ It is recommended to read through the full procedure and to have a look a the hi
   * The SMU output is automatically being disable when complete, you can then stop the RocketLogger measurement
   * Move on with the next calibration measurement until you recorded all four traces
 
-| Setting                     | *Voltage Calibration*            | *Current Low Calibration*        | *Current High Calibration*       |
-| :-------------------------- | :------------------------------: | :------------------------------: | :------------------------------: |
-| **RocketLogger Web Interface**                                                                                                       |
-| Filename                    | update to avoid overwriting      | update to avoid overwriting      | update to avoid overwriting      |
-| Sample Rate                 | 1 kSPS                           | 1 kSPS                           | 1 kSPS                           |
-| Calibration Measurement     | ON (check)                       | ON (check)                       | ON (check)                       |
-| Analog Channels Enabled     | V1, V2, V3, and V4               | either I1 or I2                  | I1 and I2                        |
-| Force High Range            | not relevant                     | both OFF (uncheck)               | both ON (check)                  |
-| Digital Input Channels      | OFF (uncheck)                    | OFF (uncheck)                    | OFF (uncheck)                    |
-| **Keithley 2450 SMU Settings**                                                                                                       |
-| *Basic Settings (Menu > Source > QuickSet)*                                                                                          |
-| Function (Measurement Mode) | Source Voltage - Measure Voltage | Source Current - Measure Voltage | Source Current - Measure Voltage |
-| *Sweep Settings (Menu > Source > Sweep)*                                                                                             |
-| Type                        | Linear Dual                      | Linear Dual                      | Linear Dual                      |
-| Start                       | -5.0 V                           | -1.0 mA                          | -100 mA (1A range not so great)  |
-| Stop                        | +5.0 V                           | +1.0 mA                          | +100 mA                          |
-| Definition                  | Number of Points                 | Number of Points                 | Number of Points                 |
-| Points                      | 101                              | 101                              | 101                              |
-| Source Delay                | 250 ms                           | 250 ms                           | 250 ms                           |
-| Source Limit                | 105 uA                           | 6 V                              | 6 V                              |
-| Source Ranging              | Auto                             | Auto                             | Auto                             |
-| Generate                    | Press *Generate* to store sweep  | Press *Generate* to store sweep  | Press *Generate* to store sweep  |
-| *Measure Settings (Menu > Measure > Settings)*                                                                                       |
-| Measurement Connection      | 2-wire                           | 2-wire                           | 2-wire                           |
-| Voltage Range               | Auto                             | 2 V                              | 2 V                              |
-| *Mesurement View (Home Button)*                                                                                                      |
-| Current Range               | -                                | Auto                             | Auto                             |
+| Setting                     | *Voltage Calibration*             | *Current Low Calibration*               | *Current High Calibration*         |
+| :-------------------------- | :-------------------------------: | :-------------------------------------: | :--------------------------------: |
+| **RocketLogger Web Interface**                                                                                                                 |
+| Filename                    | YYYYMMDD_HHMMSS_calibration_v.dat | YYYYMMDD_HHMMSS_calibration_il{1,2}.dat | YYYYMMDD_HHMMSS_calibration_ih.dat |
+| Sample Rate                 | 1 kSPS                            | 1 kSPS                                  | 1 kSPS                             |
+| Calibration Measurement     | ON (check)                        | ON (check)                              | ON (check)                         |
+| Analog Channels Enabled     | V1, V2, V3, and V4                | either I1 or I2                         | I1 and I2                          |
+| Force High Range            | not relevant                      | both OFF (uncheck)                      | both ON (check)                    |
+| Digital Input Channels      | OFF (uncheck)                     | OFF (uncheck)                           | OFF (uncheck)                      |
+| **Keithley 2450 SMU Settings**                                                                                                                 |
+| *Basic Settings (Menu > Source > QuickSet)*                                                                                                    |
+| Function (Measurement Mode) | Source Voltage - Measure Voltage  | Source Current - Measure Voltage        | Source Current - Measure Voltage   |
+| *Sweep Settings (Menu > Source > Sweep)*                                                                                                       |
+| Type                        | Linear Dual                       | Linear Dual                             | Linear Dual                        |
+| Start                       | -5.0 V                            | -1.0 mA                                 | -100 mA (1A range not so great)    |
+| Stop                        | +5.0 V                            | +1.0 mA                                 | +100 mA                            |
+| Definition                  | Number of Points                  | Number of Points                        | Number of Points                   |
+| Points                      | 101                               | 101                                     | 101                                |
+| Source Delay                | 250 ms                            | 250 ms                                  | 250 ms                             |
+| Source Limit                | 105 uA                            | 6 V                                     | 6 V                                |
+| Source Ranging              | Auto                              | Auto                                    | Auto                               |
+| Generate                    | Press *Generate* to store sweep   | Press *Generate* to store sweep         | Press *Generate* to store sweep    |
+| *Measure Settings (Menu > Measure > Settings)*                                                                                                 |
+| Measurement Connection      | 2-wire                            | 2-wire                                  | 2-wire                             |
+| Voltage Range               | Auto                              | 2 V                                     | 2 V                                |
+| *Mesurement View (Home Button)*                                                                                                                |
+| Current Range               | -                                 | Auto                                    | Auto                               |
 
 
 ### Generate Calibration Data File
@@ -72,7 +72,7 @@ It is recommended to read through the full procedure and to have a look a the hi
 Download the four measured sweep measurements and run the calibration script in Matlab (see `rl_do_cal.m` Matlab script)
 1. Set the correct `filename_prefix` in `rl_do_cal.m`
 2. `rl_do_cal(0)` (set create_plots to `1` to plot the residuals and pareto optimal error figures) generates the calibration file from the measurements
-3. Copy `calibration.dat` to `/etc/rocketlogger` on the BeagleBone (via the `/home/rocketlogger` directory)
+3. Copy `calibration.dat` to `/etc/rocketlogger` on the BeagleBone (copy it first to the rocketlogger home `/home/rocketlogger`)
 
 The Matlab calibration functions and the calibration file format is documented in the wiki: [RocketLogger Matlab Scripts](matlab) and [Calibration File Format](calibration-format)
 
