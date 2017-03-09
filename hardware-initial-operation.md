@@ -11,7 +11,7 @@ Hardware Setup
 --------------
 
 1. Attach the RocketLogger to a (unpowered) BeagleBone
-2. Connect the power supply to the BeagleBone
+2. Make sure the SD card with the RocketLogger image is correctly inserted, and connect the power supply to the BeagleBone. 
 3. The power LED should light up and stay on
 4. The BeagleBone should boot normally and all the LEDs should flash after about 5 seconds
 5. Ground all the voltage inputs, open the RocketLogger Meter and check that all channels report values of  < 100 mV, < 1 mA (high, medium), < 1 µA (low) respectively
