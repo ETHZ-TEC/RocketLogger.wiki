@@ -11,6 +11,7 @@ Software Installation Guide
 After this initial system setup you will only be able to login as `rocketlogger` user using the default ssh key. The required settings are
 * SSH port: 2322
 * SSH private key: can be downloaded [here](files/rocketlogger.default_rsa), the passphrase to unlock it is available [here](files/pk-passphrase.txt).
+* The user's password is "beaglebone". However, this is only useful for gaining root permission once logged in (using sudo), as password only and root logins are blocked. 
 
 _We highly recommend that you replace the standard key with an ssh key generated yourself (replace both files in the `/home/rocketlogger/.ssh/` folder)!_
  
