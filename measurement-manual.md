@@ -18,6 +18,7 @@ Measurement Recommendations
 ---------------------------
 
 * Only connect one current LO port to the same potential to avoid ground loops.
+  * Note that the ground of the RocketLogger is connected to the Ethernet shield, which may be connected to mains earth. Disconnect/isolate the Ethernet connection, if necessary.
 * Use low resistance cables for high current measurements.
 * Use a battery or an isolated power supply to reduce the effect of 50Hz noise.
 * Use a sampling rate of at most 16kSPS for the best ADC performance.
@@ -39,7 +40,7 @@ Even though the range switching on the RocketLogger is very fast, it's still pos
 
 #### There is a large ammount of 50 Hz / 100 Hz / 150 Hz interference on the signal
 
-Due to the low noise floor of the RocketLogger, even a small pickup of interference is noticeable. The best way to avoid this inteference, is to shield the entire circuit. For this purpose, the current probes of the RocketLogger are shielded and the voltage probes are guarded, but the CUT also has to be shielded. If complete shielding of the circuit is not possible, you can use twisted cables and try to keep the loop areas as small as possible.
+Due to the low noise floor of the RocketLogger, even a small pickup of interference is noticeable. The pickup is commonly caused by ground loops (see Measurement Recommendations) or 'antenna leads'. The best way to avoid second kind of inteference, is to shield the entire circuit. For this purpose, the current probes of the RocketLogger are shielded and the voltage probes are guarded, but the CUT also has to be shielded. If complete shielding of the circuit is not possible, you can use twisted cables and try to keep the loop areas as small as possible.
 
 
 #### Other Issues
