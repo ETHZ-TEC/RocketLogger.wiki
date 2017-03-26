@@ -41,7 +41,7 @@ It is recommended to read through the full procedure and to have a look a the hi
 | Setting                     | *Voltage Calibration*             | *Current Low Calibration*               | *Current High Calibration*         |
 | :-------------------------- | :-------------------------------: | :-------------------------------------: | :--------------------------------: |
 | **RocketLogger Web Interface**                                                                                                                 |
-| Filename                    | YYYYMMDD_HHMMSS_calibration_v.dat | YYYYMMDD_HHMMSS_calibration_il{1,2}.dat | YYYYMMDD_HHMMSS_calibration_ih.dat |
+| Filename                    | YYYYMMDD_calibration_v.dat        | YYYYMMDD_calibration_i{1,2}l.dat        | YYYYMMDD_calibration_ih.dat        |
 | Sample Rate                 | 1 kSPS                            | 1 kSPS                                  | 1 kSPS                             |
 | Calibration Measurement     | ON (check)                        | ON (check)                              | ON (check)                         |
 | Analog Channels Enabled     | V1, V2, V3, and V4                | either I1 or I2                         | I1 and I2                          |
@@ -57,7 +57,7 @@ It is recommended to read through the full procedure and to have a look a the hi
 | Definition                  | Number of Points                  | Number of Points                        | Number of Points                   |
 | Points                      | 101                               | 101                                     | 101                                |
 | Source Delay                | 250 ms                            | 250 ms                                  | 250 ms                             |
-| Source Limit                | 105 uA                            | 6 V                                     | 6 V                                |
+| Source Limit                | 105 uA                            | 2 V                                     | 2 V                                |
 | Source Ranging              | Auto                              | Auto                                    | Auto                               |
 | Generate                    | Press *Generate* to store sweep   | Press *Generate* to store sweep         | Press *Generate* to store sweep    |
 | *Measure Settings (Menu > Measure > Settings)*                                                                                                 |
