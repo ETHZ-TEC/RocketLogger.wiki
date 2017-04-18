@@ -44,7 +44,7 @@ It is recommended to read through the full procedure and to have a look a the hi
 | Filename                    | YYYYMMDD_calibration_v.dat        | YYYYMMDD_calibration_i{1,2}l.dat        | YYYYMMDD_calibration_ih.dat        |
 | Sample Rate                 | 1 kSPS                            | 1 kSPS                                  | 1 kSPS                             |
 | Calibration Measurement     | ON (check)                        | ON (check)                              | ON (check)                         |
-| Analog Channels Enabled     | V1, V2, V3, and V4                | either I1 or I2                         | I1 and I2                          |
+| Analog Channels Enabled     | V1, V2, V3, and V4                | either I1L or I2L                       | I1H and I2H                        |
 | Force High Range            | not relevant                      | both OFF (uncheck)                      | both ON (check)                    |
 | Digital Input Channels      | OFF (uncheck)                     | OFF (uncheck)                           | OFF (uncheck)                      |
 | **Keithley 2450 SMU Settings**                                                                                                                 |
