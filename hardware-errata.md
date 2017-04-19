@@ -4,11 +4,13 @@ Hardware Errata
 Overview
 --------
 
-The following errata exist in the different hardware revision. Erratas of versions before v1.0 were not tracked here.
+The following errata exist in the different hardware revision. Erratas are tracked here starting with the first public version v1.0.
 
-| Errata | Workaround |  v1.0 |
-| :----- | :--------: | :---: |
-| SUP-1  |     yes    |   x   |
+| Errata | Workaround |  v1.0 |  v1.1 |
+| :----- | :--------: | :---: | :---: |
+| SUP-1  |     yes    |   x   |   -   |
+
+x : Errata present, - : Errata fixed
 
 
 #### SUP-1: Ground Loop in RocketLogger Cape Supply
