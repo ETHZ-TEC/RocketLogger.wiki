@@ -41,7 +41,7 @@ It is recommended to read through the full procedure and to have a look a the hi
 | Setting                     | *Voltage Calibration*             | *Current Low Calibration*               | *Current High Calibration*         |
 | :-------------------------- | :-------------------------------: | :-------------------------------------: | :--------------------------------: |
 | **RocketLogger Web Interface**                                                                                                                 |
-| Filename                    | YYYYMMDD_calibration_v.dat        | YYYYMMDD_calibration_i{1,2}l.dat        | YYYYMMDD_calibration_ih.dat        |
+| Filename                    | YYYYMMDD_calibration_v.rld        | YYYYMMDD_calibration_i{1,2}l.rld        | YYYYMMDD_calibration_ih.rld        |
 | Sample Rate                 | 1 kSPS                            | 1 kSPS                                  | 1 kSPS                             |
 | Calibration Measurement     | ON (check)                        | ON (check)                              | ON (check)                         |
 | Analog Channels Enabled     | V1, V2, V3, and V4                | either I1L or I2L                       | I1H and I2H                        |
