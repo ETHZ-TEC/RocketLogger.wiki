@@ -39,5 +39,5 @@ Webserver/Control Interface
 
 This component is optional, but highly recommended for convenient device control.
 * Change to the subfolder `software/webserver`
-* Run `./setup_web.sh`
+* Run `sudo ./setup_web.sh`
 * Create password file using the command `htpasswd -c /home/rocketlogger/.htpasswd "username"`. Remember the set password, you will use it later to login to the web interface.
