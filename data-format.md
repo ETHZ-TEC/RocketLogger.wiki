@@ -4,8 +4,8 @@ RocketLogger Data (RLD) Format Specification
 The sampled data can be stored either in CSV or in binary RLD format, which is explained below.
 
 
-Binary RocketLogger Data (RLD) Format
--------------------------------------
+Binary RocketLogger Data
+------------------------
 
 ### Overview
 
@@ -19,7 +19,7 @@ The following diagram shows an overview of the file structure. Red blocks define
 
 #### Data Format Version
 
-A file version number (see [lead-in](#lead-in)) is used to track changes and extensions to the data format and guarantee backward compatibility for data import scripts. A list at the end this page keeps track of changes introduced in different RocketLogger releases: [File Format Revisions](#file-format-revisions).
+A file version number (see [lead-in](#lead-in)) is used to track changes and extensions to the data format and guarantee backward compatibility for data import scripts. A list at the end this section keeps track of changes introduced in different RocketLogger releases: [File Format Revisions](#file-format-revisions).
 
 
 ### File Header
@@ -136,3 +136,38 @@ An overview over a data block can be seen in the following figure.
    *Remarks:*
    - Updated indexing of the channel link requires update to data import scripts
 
+
+RocketLogger CSV File
+---------------------
+
+
+The CSV file written by the RocketLogger has a header section of 9 rows containing measurement and device information.
+Separated by a blank line, the channel data header including the units of data follows.
+Starting at row 12, the actual measurement data is stored. Similar to the binary format, data is stored in blocks of header defined size. The first sample of every block is timestamped in the UNIX format (UTC) and nanosecond resolution. The remaining samples of the block have an empty timestamp.
+The columns of the CSV files are separated by the comma (`,`) character. A sample to illustrate the structure of the CSV file is shown below.
+
+```
+RocketLogger CSV File
+File Version,3
+Block Size,1000
+Block Count,4
+Sample Count,4000
+Sample Rate,1000
+MAC Address,12:34:56:78:90:ab
+Start Time,Fri Dec  1 18:46:59 2017
+Comment,Your file comment
+
+,DI1,DI2,DI3,DI4,DI5,DI6,I1L_valid,I2L_valid,I1H [nA],I1L [10pA],V1 [10nV],V2 [10nV],I2H [nA],I2L [10pA],V3 [10nV],V4 [10nV]
+1512154019.573057418,0,0,0,0,0,0,1,1,48004,-69945,19608482,99129414,31489,-262,-242,-599037712
+,0,0,0,0,0,0,1,1,46238,-70173,19623435,99129535,31016,-507,-849,-599040138
+,0,0,0,0,0,0,1,1,44156,-70085,19638144,99129171,31899,-735,-1334,-599039531
+  ...
+```
+
+---
+
+_Limitations:_
+
+For longer term and/or high-data rate measurements you should use the binary format, because text based storing of data is storage inefficient and demands for much higher file system throughputs. Corruption of CSV files might occur if the file system bandwidth cannot handle the higher measurement data rates. Writing to CSV files is only supported for voltages, currents and binary inputs.
+
+---
