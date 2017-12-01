@@ -1,22 +1,28 @@
 RocketLogger Data (RLD) Format Specification
-======================================
+============================================
 
 The sampled data can be stored either in CSV or in binary RLD format, which is explained below.
 
 
-Overview
---------
+Binary RocketLogger Data (RLD) Format
+-------------------------------------
 
-A RLD file consists of a file header and a data structure. The header contains a constant size [lead-in](#lead-in), a [comment](#comment) and a list of [channel structs](#channels), describing all sampled channels. The data part contains a list of [data blocks](#channel-data).
-All blocks are aligned to 32-bit and the data ist saved in Little-Endian.
+### Overview
 
-The following picture shows an overview of the file structure. Red blocks define data, whereras all other colors are only used to show the logic structure.
+A RLD file consists of a file header and a data structure. The header contains a constant size [lead-in](#lead-in), a [comment](#comment) and a list of [channel structures](#channels), describing all sampled channels. The data part contains a list of [data blocks](#channel-data).
+All blocks are aligned to 32-bit and the data is saved in little endian.
+
+The following diagram shows an overview of the file structure. Red blocks define data, whereas all other colors are only used to show the logical structure of the file.
 
 ![Data Format](figures/data_format.png)
 
 
-File Header
------------
+#### Data Format Version
+
+A file version number (see [lead-in](#lead-in)) is used to track changes and extensions to the data format and guarantee backward compatibility for data import scripts. A list at the end this page keeps track of changes introduced in different RocketLogger releases: [File Format Revisions](#file-format-revisions).
+
+
+### File Header
 
 #### Lead-In
 
@@ -31,7 +37,7 @@ The file header lead in contains general measurement information and has a fixed
 | 0x0C   | 4           | Data Block Count       | Number of data blocks (unsigned integer), last block may not be full |
 | 0x10   | 8           | Sample Count           | Total number of samples taken (unsigned integer) |
 | 0x18   | 2           | Sampling Rate          | Sampling rate in SPS (unsigned integer) |
-| 0x1A   | 6 x 1       | MAC Address            | MAC address as device identifier, stored in Big-Endian (unsigned integer) |
+| 0x1A   | 6 x 1       | MAC Address            | MAC address as device identifier, stored in big endian (unsigned integer) |
 | 0x20   | 8           | Start Time Seconds     | Start time seconds in UNIX UTC time (integer) |
 | 0x28   | 8           | Start Time Nanoseconds | Start time nanoseconds (integer) |
 | 0x30   | 4           | Comment Length         | Length of header comment in bytes (unsigned integer), needs to be a multiple of 4 for alignment purposes |
@@ -53,10 +59,10 @@ Each channel can have a different sample size ("Data Size" field), however it is
 
 | Offset | Size (byte) | Field           | Content |
 | ------ | ----------- | --------------- | ------- |
-| 0x00   | 4           | Channel Unit   | Encoded [channel unit <sup>1</sup>](#1-channel-unit-codings) (integer) |
+| 0x00   | 4           | Channel Unit    | Encoded [channel unit <sup>1</sup>](#1-channel-unit-codings) (integer) |
 | 0x04   | 4           | Channel Scale   | Channel scaling in power of tens, ignored for binary channels (integer) |
 | 0x08   | 2           | Data Size       | Channel sample size in bytes, ignored for binary channels (unsigned integer) |
-| 0x0A   | 2           | Valid Data Link | Link to additional range valid binary channel (unsigned integer) |
+| 0x0A   | 2           | Valid Data Link | Link to additional range valid binary channel (unsigned integer, using zero based indexing) |
 | 0x0C   | 16 x 1      | Channel Name    | Name of channel (char array) |
 
 Total size per channel: 28 bytes
@@ -64,19 +70,24 @@ Total size per channel: 28 bytes
 
 ##### <sup>1</sup> Channel unit codings:
 
-| Code  | Unit                 |
-| ----- | -------------------- |
-| 0     | Undefined            |
-| 1     | Voltage              |
-| 2     | Current              |
-| 3     | Binary               |
-| 4     | Range Valid (binary) |
+| Code  | Unit                         |
+| ----- | ---------------------------- |
+| 0     | Unitless                     |
+| 1     | Voltage (in V)               |
+| 2     | Current (in A)               |
+| 3     | Binary                       |
+| 4     | Range Valid (binary)         |
+| 5     | Illuminance (in lux)         |
+| 6     | Temperature (in centigrades) |
+| 7     | Integer                      |
+| 8     | Percent                      |
+| 9     | Pressure (in bar)            |
+| -1    | Undefined                    |
 
 
-Channel Data
-------------
+### Channel Data
 
-The channel data is stored in a list of blocks. The number of blocks is defined in [lead-in](#lead-in) field "Data Block Count".
+The channel data is stored in a sequence of blocks. The number of blocks is defined in [lead-in](#lead-in) field _Data Block Count_.
 Every data block starts with two different timestamps, which both specify the time at which the first samples of each block was read.
 The first timestamp is stored in UNIX format (UTC) and is read from the Linux OS real-time clock.
 This timestamp is adjusted by the operating system when time updates are received via network using any time synchronization protocol.
@@ -84,8 +95,8 @@ The second timestamp is read from the Linux OS monotonic timer and is unaffected
 It is also stored in UNIX format with a fixed, but unspecified time reference in the past and always refers to the (drifting) hardware clock .
 More details about the differences of these timers can be found in the [Linux manpage of clock_gettime](https://linux.die.net/man/2/clock_gettime).
 
-The timestamps are followed by a specific number of samples (defined in [lead-in](#lead-in) field "Data Block Size"). The last block may not be full.
-The binary channels are merged into bit-stuffed 32-bit values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(n<sub>b</sub>/32), where n<sub>b</sub> is [lead-in](#lead-in) field "Binary Channel Count". n<sub>bv</sub> may be zero.
+The timestamps are followed by a specific number of samples (defined in [lead-in](#lead-in) field _Data Block Size_). The last block may not be full.
+The binary channels are merged into bit-stuffed 32-bit values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(n<sub>b</sub>/32), where n<sub>b</sub> is [lead-in](#lead-in) field _Binary Channel Count_. n<sub>bv</sub> may be zero.
 
 An overview over a data block can be seen in the following figure.
 
@@ -101,5 +112,27 @@ An overview over a data block can be seen in the following figure.
 | 0x10   | 8                   | Seconds          | Timestamp (monotonic clock) of first sample in seconds (integer) |
 | 0x18   | 8                   | Nanoseconds      | Nanoseconds of timestamp (monotonic clock) of first sample (integer) |
 | 0x20   | n<sub>bv</sub> x 4  (n<sub>bv</sub> = ceil(n<sub>b</sub>/32)) | Binary Values    | Merged binary channels, right aligned, stuffed to 32-bit |
-| 0x#0   | CH1 size (defined in [channel](#channels) field "Data Size")| Analog Channel 1 | First sample of analog channel one (integer) |
-| ...    |                     |                  | |
+| 0x#0   | CH1 size (defined in [channel](#channels) field _Data Size_)| Analog Channel 1 | First sample of analog channel one (integer of header defined size) |
+| ...    |                     |                  |         |
+
+
+### File Format Revisions
+
+1. Unsupported development format without specification. Can be used for own experimental modification to the format.
+
+2. *Additions:*
+   - Initial definition of the data format
+   *Changes:*
+   - none
+   *Remarks:*
+   - First stable and supported version
+
+3. *Additions:*
+   - unit definitions for for environmental sensors
+   - introduce separate "undefined" unit
+   *Changes:*
+   - channel links are now zero indexed (before one based, but undocumented)
+   - rename unit with index 0x00 to "unitless"
+   *Remarks:*
+   - Updated indexing of the channel link requires update to data import scripts
+
