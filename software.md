@@ -5,9 +5,9 @@ Software Installation Guide
 System Image Initial Setup
 --------------------------
 
-* Download the latest console system image of Debian 7.11 (Wheezy) system image (`bone-debian-7.11-console-armhf-2016-06-15-2gb.img.xz`) from the [firmware release repository](http://debian.beagleboard.org/images/rcn-ee.net/rootfs/bb.org/release/2016-06-15/console/), or using the `get_image.sh` bash script from the `software/debian/` folder.
+* Download the latest console system image of Debian 7.11 (Wheezy) system image (`bone-debian-7.11-console-armhf-2016-06-15-2gb.img.xz`) from the [firmware release repository](http://debian.beagleboard.org/images/rcn-ee.net/rootfs/bb.org/release/2016-06-15/console/), or using the `get_image.sh` bash script found in the `software/debian/` folder.
 * Flash this image onto an empty SD card following step 0 of official BeagleBone [Getting Started Guide](https://beagleboard.org/getting-started) or using the `flash_image.sh <image file> <SD card target>` bash script found in the same folder.
-* Boot your system and login via ssh as root: `ssh root@<device-address>` (NOTE: for security reasons, this will login will be deactivated by the setup script)
+* Boot your system and login via ssh as root: `ssh root@<device-address>` (NOTE: for security reasons, this login will be deactivated by the setup script)
 * Clone this repository on the RocketLogger (install git first using `apt-get install git`) or copy the 'software' folder to it
 * Change to the subfolder `software/debian/`
 * Run the setup script `./setup_beaglebone.sh`
@@ -51,3 +51,14 @@ This component is optional, but highly recommended for convenient device control
 * Run `sudo ./setup_web.sh`
 * Create password file using the command `htpasswd -c /home/rocketlogger/.htpasswd "username"`. Remember the set password, you will use it later to login to the web interface.
 
+
+Software Updates
+----------------
+
+Updating the software is also straight forward. Backup any important measurement data before updating!
+* Pull the last revision of the repository
+* Rebuild and install the [RocketLogger binary](#rocketlogger-binary)
+* Run the [web interface install script](#webservercontrol-interfacerver) to update the web interface (existing password files can be reused)
+* Reboot
+
+Updates to the system configuration or the device tree overlay are not necessary unless otherwise noted in the [release notes](https://git.ee.ethz.ch/sigristl/rocketlogger/blob/master/CHANGELOG.md). You might need to set a new default measurement configuration if the configuration file structure was updated. Calibration is hardware specific and recalibration not necessary when updating the software only.
