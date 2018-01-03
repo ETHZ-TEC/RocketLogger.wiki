@@ -23,6 +23,7 @@ Configuration
    *  If file split is enabled and the maximum file size is reached, new files with `_p#.rld` at the end are created (see log file), counting from 1 upwards.
    *  The first file is not renamed.
    *  It is recommended (especially for long measurements) to set a maximum file size of some 100MBs, to improve the performance in Matlab.
+*  Add a comment briefly summarizing your measurement (optional, but highly recommended). This comment is stored in the header of your measurement data file and will help to better identify your measurement data.
 
 
 Plots

@@ -8,6 +8,8 @@ Basic Usage
 
 Use `rocketlogger --help`to show this help on command line.
 
+To print the installed program version, use `rocketlogger --version`.
+
 
 Modes
 -----
@@ -43,8 +45,15 @@ Options
                          '-f 0' will disable file storing.
     -d                 Log digital inputs.
                          Use '-d 0' to disable digital input logging.
+    -a                 Log ambient sensors, if available.
+                         '-a 0' to disable ambient sensor logging.
+    -g                 Data aggregation mode for low sample rates.
+                        Existing modes: 'average', 'downsample'.
+                         '-g 0' to disable aggregation/low sample rates.
     -format format     Select file format: csv, bin.
     -size file_size    Select max file size (k, m, g can be used).
+    -C comment         Comment stored in file header. Comment is ignored
+                         if file saving is disabled.
     -w                 Enable webserver plotting.
                          Use '-w 0' to disable webserver plotting.
     -s                 Set configuration as default.
