@@ -11,31 +11,34 @@ Get your RocketLogger ready for the first measurements.
 2. [RocketLogger Software Installation](software)
 3. [RocketLogger Calibration](calibration)
 
+From time to time you might want to update the software to install bugfixes and improvements.
+* [Updating the RocketLogger Software](software#software-updates)
+
 
 Measurements
 ------------
 How to use the RocketLogger for your measurements.
-1. [Measurement Manual](measurement-manual)
-2. [Command Line Interface Guide](command-line)
-3. [Web Interface Guide](web-interface)
+* [Measurement Manual](measurement-manual)
+* [Command Line Interface Guide](command-line)
+* [Web Interface Guide](web-interface)
 
 
 Hardware
 --------
 All you need to know about the hardware.
-1. [Initial Operation](hardware-initial-operation)
-2. [Design Data](design-data)
-3. [Datasheet](datasheet)
-4. [Parameter Measurement](parameter-measurement)
-5. [Hardware Errata](hardware-errata)
-6. [Hardware Improvements/Extensions](hardware-improvements)
+* [Initial Operation](hardware-initial-operation)
+* [Design Data](design-data)
+* [Datasheet](datasheet)
+* [Parameter Measurement](parameter-measurement)
+* [Hardware Errata](hardware-errata)
+* [Hardware Improvements/Extensions](hardware-improvements)
 
 
 Software
 --------
 Documentation of the RocketLogger Software Stack and definition of the file formats used.
-1. [Software Doxygen Documentation](https://rocketlogger.ethz.ch/doc/)
-2. [Python Support Documentation](https://rocketlogger.ethz.ch/python/)
-3. [MATLAB Scripts Reference](matlab)
-4. [Data Format Specification](data-format)
-5. [Calibration File Format](calibration-format)
+* [Software Doxygen Documentation](https://rocketlogger.ethz.ch/doc/)
+* [Python Support Documentation](https://rocketlogger.ethz.ch/python/)
+* [MATLAB Support Reference](matlab)
+* [Data Format Specification](data-format)
+* [Calibration File Format](calibration-format)
