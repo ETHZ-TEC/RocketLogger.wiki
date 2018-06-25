@@ -40,7 +40,7 @@ RocketLogger Binary
 * Change to the subfolder `software/rocketlogger`
 * Build and install software: `make` and `sudo make install`
 * Reboot to apply all changes
-* Do a calibration run (see [Calibration Guide](https://git.ee.ethz.ch/sigristl/rocketlogger/wikis/calibration)).
+* Do a calibration run (see [Calibration Guide](https://gitlab.ethz.ch/tec/public/rocketlogger/wikis/calibration)).
 
 
 Webserver/Control Interface
@@ -61,4 +61,4 @@ Updating the software is also straight forward. Backup any important measurement
 * Run the [web interface install script](#webservercontrol-interfacerver) to update the web interface (existing password files can be reused)
 * Reboot
 
-Updates to the system configuration or the device tree overlay are not necessary unless otherwise noted in the [release notes](https://git.ee.ethz.ch/sigristl/rocketlogger/blob/master/CHANGELOG.md). You might need to set a new default measurement configuration if the configuration file structure was updated. Calibration is hardware specific and recalibration not necessary when updating the software only.
+Updates to the system configuration or the device tree overlay are not necessary unless otherwise noted in the [release notes](https://gitlab.ethz.ch/tec/public/rocketlogger/blob/master/CHANGELOG.md). You might need to set a new default measurement configuration if the configuration file structure was updated. Calibration is hardware specific and recalibration not necessary when updating the software only.
