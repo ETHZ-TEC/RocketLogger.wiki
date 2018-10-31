@@ -1,12 +1,18 @@
-RocketLogger Wiki
-=================
+# RocketLogger Wiki
+
 
 Welcome to the official RocketLogger Wiki, your information source for building, configuring, using and extending the RocketLogger platform.
 
+Where to start:
+* If you have just received your RocketLogger cape from the factory, start with the [Initial Setup](#initial-setup).
+* Did you get a calibrated RocketLogger device? Head to [Performing Measurements](#performing-measurements) to start your first measurement.
+* In case you want to process RocketLogger data from someone else, the [Python and MATLAB support](#measurement-data-processing) will be useful.
 
-Quick Start
------------
+
+## Initial Setup
+
 Get your RocketLogger ready for the first measurements.
+
 1. [Hardware Initial Operation](hardware-initial-operation)
 2. [RocketLogger Software Installation](software)
 3. [RocketLogger Calibration](calibration)
@@ -15,17 +21,26 @@ From time to time you might want to update the software to install bugfixes and 
 * [Updating the RocketLogger Software](software#software-updates)
 
 
-Measurements
-------------
+## Performing Measurements
+
 How to use the RocketLogger for your measurements.
-* [Measurement Manual](measurement-manual)
+
+* [Measurement Setups](measurement-setup)
+* [Measurement Control](measurement-control)
 * [Command Line Interface Guide](command-line)
 * [Web Interface Guide](web-interface)
 
 
-Hardware
---------
-All you need to know about the hardware.
+## Measurement Data Processing
+
+For the analysis of RocketLogger measurements we provide binary file import support for Python and MATLAB.
+* [Python Support Documentation](https://rocketlogger.ethz.ch/python/)
+* [MATLAB Support Reference](matlab)
+
+
+## Hardware
+
+For everyone interested in the specifics of the RocketLogger hardware:
 * [Initial Operation](hardware-initial-operation)
 * [Design Data](design-data)
 * [Datasheet](datasheet)
@@ -34,8 +49,8 @@ All you need to know about the hardware.
 * [Hardware Improvements/Extensions](hardware-improvements)
 
 
-Software
---------
+## Software
+
 Documentation of the RocketLogger Software Stack and definition of the file formats used.
 * [Software Doxygen Documentation](https://rocketlogger.ethz.ch/doc/)
 * [Python Support Documentation](https://rocketlogger.ethz.ch/python/)
