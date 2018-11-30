@@ -27,8 +27,9 @@ How to use the RocketLogger for your measurements.
 
 * [Measurement Setups](measurement-setup)
 * [Measurement Control](measurement-control)
-* [Command Line Interface Guide](command-line)
-* [Web Interface Guide](web-interface)
+  * [Command Line Interface](measurement-control#rocketlogger-command-line-interface)
+  * [Web Interface](measurement-control#rocketlogger-web-interface)
+  * [Hardware Button](measurement-control#hardware-startstop-button)
 
 
 ## Measurement Data Processing
