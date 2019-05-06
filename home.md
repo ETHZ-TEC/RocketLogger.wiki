@@ -57,4 +57,4 @@ Documentation of the RocketLogger Software Stack and definition of the file form
 * [Python Support Documentation](https://rocketlogger.ethz.ch/python/)
 * [MATLAB Support Reference](matlab)
 * [Data Format Specification](data-format)
-* [Calibration File Format](calibration-format)
+* [Calibration File Format](calibration-file-format)
