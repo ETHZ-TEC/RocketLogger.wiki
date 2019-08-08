@@ -89,11 +89,11 @@ Total size per channel: 28 bytes
 
 The channel data is stored in a sequence of blocks. The number of blocks is defined in [lead-in](#lead-in) field _Data Block Count_.
 Every data block starts with two different timestamps, which both specify the time at which the first samples of each block was read.
-The first timestamp is stored in UNIX format (UTC) and is read from the Linux OS real-time clock.
+The first timestamp is stored in UNIX format (UTC) and is read from the Linux OS real-time clock (clock_gettime() using CLOCK_REALTIME).
 This timestamp is adjusted by the operating system when time updates are received via network using any time synchronization protocol.
-The second timestamp is read from the Linux OS monotonic timer and is unaffected by these measurements.
+The second timestamp is read from the Linux OS raw monotonic timer and is unaffected by these measurements (clock_gettime() using CLOCK_MONOTONIC_RAW).
 It is also stored in UNIX format with a fixed, but unspecified time reference in the past and always refers to the (drifting) hardware clock .
-More details about the differences of these timers can be found in the [Linux manpage of clock_gettime](https://linux.die.net/man/2/clock_gettime).
+More details about the differences of these timers can be found in the [Linux manpage of clock_gettime(2)](https://linux.die.net/man/2/clock_gettime).
 
 The timestamps are followed by a specific number of samples (defined in [lead-in](#lead-in) field _Data Block Size_). The last block may not be full.
 The binary channels are merged into bit-stuffed 32-bit values, right aligned with the first channel at LSB. The number of binary values n<sub>bv</sub> is equal to n<sub>bv</sub> = ceil(n<sub>b</sub>/32), where n<sub>b</sub> is [lead-in](#lead-in) field _Binary Channel Count_. n<sub>bv</sub> may be zero.
@@ -109,7 +109,7 @@ An overview over a data block can be seen in the following figure.
 | ------ | ------------------- | ---------------- | ------- |
 | 0x00   | 8                   | Seconds          | Timestamp (real-time clock) of first sample in UNIX UTC seconds (integer) |
 | 0x08   | 8                   | Nanoseconds      | Nanoseconds of timestamp  (real-time clock) of first sample (integer) |
-| 0x10   | 8                   | Seconds          | Timestamp (monotonic clock) of first sample in seconds (integer) |
+| 0x10   | 8                   | Seconds          | Timestamp (raw monotonic clock) of first sample in seconds (integer) |
 | 0x18   | 8                   | Nanoseconds      | Nanoseconds of timestamp (monotonic clock) of first sample (integer) |
 | 0x20   | n<sub>bv</sub> x 4  (n<sub>bv</sub> = ceil(n<sub>b</sub>/32)) | Binary Values    | Merged binary channels, right aligned, stuffed to 32-bit |
 | 0x#0   | CH1 size (defined in [channel](#channels) field _Data Size_)| Analog Channel 1 | First sample of analog channel one (integer of header defined size) |
