@@ -7,7 +7,7 @@ System Image Initial Setup
 
 * Download the latest console system image of Debian 7.11 (Wheezy) system image (`bone-debian-7.11-console-armhf-2016-06-15-2gb.img.xz`) from the [firmware release repository](http://debian.beagleboard.org/images/rcn-ee.net/rootfs/bb.org/release/2016-06-15/console/), or using the `get_image.sh` bash script found in the `software/debian/` folder.
 * Flash this image onto an empty SD card following step 0 of official BeagleBone [Getting Started Guide](https://beagleboard.org/getting-started) or using the `flash_image.sh <image file> <SD card target>` bash script found in the same folder.
-* Boot your system and login via ssh as root: `ssh root@<device-address>` (NOTE: for security reasons, this login will be deactivated by the setup script)
+* Insert the newly flashed SD card into the powered-down RocketLogger and boot your system. Once the logger started up, login via ssh as root: `ssh root@<device-address>` (NOTE: for security reasons, this login will be deactivated by the setup script)
 * Clone this repository on the RocketLogger (install git and ntp first using `apt-get install git ntp`) or copy the 'software' folder to it
 * Change to the subfolder `software/debian/`
 * Run the setup script `./setup_beaglebone.sh`
