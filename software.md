@@ -1,22 +1,47 @@
-Software Installation Guide
-===========================
+# Software Installation Guide
 
 
-System Image Initial Setup
---------------------------
+## System Image Setup
 
-* Download the latest console system image of Debian 7.11 (Wheezy) system image (`bone-debian-7.11-console-armhf-2016-06-15-2gb.img.xz`) from the [firmware release repository](http://debian.beagleboard.org/images/rcn-ee.net/rootfs/bb.org/release/2016-06-15/console/), or using the `get_image.sh` bash script found in the `software/debian/` folder.
-* Flash this image onto an empty SD card following step 0 of official BeagleBone [Getting Started Guide](https://beagleboard.org/getting-started) or using the `flash_image.sh <image file> <SD card target>` bash script found in the same folder.
-* Insert the newly flashed SD card into the powered-down RocketLogger and boot your system. Once the logger started up, login via ssh as root: `ssh root@<device-address>` (NOTE: for security reasons, this login will be deactivated by the setup script)
-* Clone this repository on the RocketLogger (install git and ntp first using `apt-get install git ntp`) or copy the 'software' folder to it
-* Change to the subfolder `software/debian/`
-* Run the setup script `./setup_beaglebone.sh`
-* Confirm to reboot at the end of the installation script or reboot the system manually with `reboot`
+Start on your local computer by installing the Debian operating system on the SD card:
+1. Download the latest system image of Debian 7.11 (Wheezy), i.e. the `bone-debian-7.11-lxde-4gb-armhf-2016-06-15-4gb.img.xz` image file from the [firmware release repository](https://debian.beagleboard.org/images/bone-debian-7.11-lxde-4gb-armhf-2016-06-15-4gb.img.xz), or using the `get_image.sh` bash script found in the `software/debian/` folder.
+2. Flash this image onto an empty SD card following steps #0.B to #0.F of official BeagleBone [Getting Started Guide](https://beagleboard.org/getting-started) or using the `flash_image.sh <image file> <SD card target>` bash script found in the same folder.
+3. Remove the SD card from your computer and insert it into the powered-down RocketLogger. Connect the power supply and network cable to boot your system.
+4. Once the logger started up, login via ssh as root: `ssh root@<host>`, where `<host>` refers to the RocketLogger's IP address or hostname. **NOTE:** for security reasons, this login will be deactivated by the setup script.
 
-After this initial system setup you will only be able to login as `rocketlogger` user using the default ssh key. The required settings are
-* SSH port: 2322
-* SSH private key: can be downloaded [here](files/rocketlogger.default_rsa), the passphrase to unlock it is available [here](files/pk-passphrase.txt).
-* The user's password is "beaglebone". However, this is only useful for gaining root privileges once logged in (using `sudo`). Password only and root logins are blocked.
+You should now have an SSH session open in your terminal that should now show `root@beaglebone:~#`. If not, login as described above. It is important that you perform the following steps inside this SSH session.
+
+5. Install `git` and `ntp` tools first using `apt-get install git ntp`
+6. Clone the RocketLogger repository using `git clone https://gitlab.ethz.ch/tec/public/rocketlogger.git`
+7. Change to the folder `software/debian/` of the cloned repository
+8. Run the setup script to perform the necessary system configuration `./setup_beaglebone.sh`
+9. Once completed (it takes a while) the script asks to reboot. Confirm to reboot the system to complete this one-time system configuration.
+
+After reboot you log into the system with the RocketLogger default configuration listed below. You will need SSH access to compile and install the rocketlogger software as described in the following sections.
+
+
+#### SSH login info summary
+
+After initial system setup you will only be able to login as `rocketlogger` user using the default ssh key. The user password is only useful for gaining root privileges once logged in (using `sudo`). Password only and root logins are blocked.
+The required settings are summarized in the table below.
+
+`<host>` refers to the RocketLogger's IP address or hostname.
+
+| Setting        | RocketLogger config |  SSH flag |
+| -------------- | ------------------- | --------- |
+| ssh port       | 2322                | `-p 2322` |
+| private key    | [rocketlogger.default_rsa](files/rocketlogger.default_rsa) | `-i rocketlogger.default_rsa` |
+| key passphrase | [show passphrase](files/pk-passphrase.txt) | prompted for at login |
+| username       | rocketlogger        | `rocketlogger@<host>` |
+| user password  | beaglebone          | not used for login |
+
+
+The full ssh login command for the RocketLogger configuration is:
+```
+ssh -p 2322 -i ~/.ssh/rocketlogger.default_rsa rocketlogger@<host>
+```
+
+After successful login an SSH session starting with `rocketlogger@beaglebone:~$` should be opened.
 
 ---
 
@@ -27,38 +52,44 @@ How to generate your of key is explained in the [SSH Help at Gitlab](https://git
 ---
 
 
-Device Tree Overlay
--------------------
+## RocketLogger Software Installation
 
-* Change to the subfolder `software/device_tree_overlay`
-* Compile and install device tree overlay: `make` and `sudo make install`
+Log into an SSH session as described above. Make sure you have a copy of the rocketlogger repository by cloning (or pulling the latest) the repository: `git clone https://gitlab.ethz.ch/tec/public/rocketlogger.git`.
+ 
 
+### Device Tree Overlay
 
-RocketLogger Binary
--------------------
-
-* Change to the subfolder `software/rocketlogger`
-* Build and install software: `make` and `sudo make install`
-* Reboot to apply all changes
-* Do a calibration run (see [Calibration Guide](https://gitlab.ethz.ch/tec/public/rocketlogger/wikis/calibration)).
+1. Change to the subfolder `software/device_tree_overlay`
+2. Compile and install device tree overlay: `make` and `sudo make install`
 
 
-Webserver/Control Interface
----------------------------
+### RocketLogger Binary
+
+1. Change to the subfolder `software/rocketlogger`
+2. Build and install software: `make` and `sudo make install`
+3. Reboot to apply all changes
+
+
+### Webserver/Control Interface
 
 This component is optional, but highly recommended for convenient device control.
-* Change to the subfolder `software/webserver`
-* Run `sudo ./setup_web.sh`
-* Create password file using the command `htpasswd -c /home/rocketlogger/.htpasswd "username"`. Remember the set password, you will use it later to login to the web interface.
+1. Change to the subfolder `software/webserver`
+2. Run `sudo ./setup_web.sh`
+3. Create password file using the command `htpasswd -c /home/rocketlogger/.htpasswd "username"`. Remember the set password, you will use it later to login to the web interface.
 
 
-Software Updates
-----------------
+### Calibration
+
+Now it is time to perform a calibration of the RocketLogger. To do so follow the [Calibration Guide](https://gitlab.ethz.ch/tec/public/rocketlogger/wikis/calibration). If reinstalling a device with existing calibration, the calibration files can be reused.
+
+
+
+## Software Updates
 
 Updating the software is also straight forward. Backup any important measurement data before updating!
-* Pull the last revision of the repository
-* Rebuild and install the [RocketLogger binary](#rocketlogger-binary)
-* Run the [web interface install script](#webservercontrol-interfacerver) to update the web interface (existing password files can be reused)
-* Reboot
+1. Pull the last revision of the repository
+2. Rebuild and install the [RocketLogger binary](#rocketlogger-binary)
+3. Run the [web interface install script](#webservercontrol-interfacerver) to update the web interface (existing password files can be reused)
+4. Reboot
 
 Updates to the system configuration or the device tree overlay are not necessary unless otherwise noted in the [release notes](https://gitlab.ethz.ch/tec/public/rocketlogger/blob/master/CHANGELOG.md). You might need to set a new default measurement configuration if the configuration file structure was updated. Calibration is hardware specific and recalibration not necessary when updating the software only.
