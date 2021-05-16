@@ -1,11 +1,10 @@
-RocketLogger Data (RLD) Format Specification
-============================================
+# RocketLogger Data (RLD) Format Specification
 
 The sampled data can be stored either in CSV or in binary RLD format, which is explained below.
 
 
-Binary RocketLogger Data
-------------------------
+## Binary RocketLogger Data
+
 
 ### Overview
 
@@ -26,11 +25,11 @@ A file version number (see [lead-in](#lead-in)) is used to track changes and ext
 
 #### Lead-In
 
-The file header lead in contains general measurement information and has a fixed size.
+The file header lead-in contains general measurement information and has a fixed size.
 
 | Offset | Size (byte) | Field                  | Content |
 | ------ | ----------- | ---------------------- | ------- |
-| 0x00   | 4           | Magic Number           | %RLD ( = 0x444C5225) magic number (unsigned integer) |
+| 0x00   | 4           | Magic Number           | `%RLD` (= `0x444C5225`) magic number (unsigned integer) |
 | 0x04   | 2           | File Version           | Current file version number (unsigned integer) |
 | 0x06   | 2           | Header Length          | Total header length in bytes (unsigned integer) |
 | 0x08   | 4           | Data Block Size        | Data block size in samples (unsigned integer) |
@@ -55,7 +54,7 @@ An additional comment can be put here in ASCII format. Its size is defined in th
 #### Channels
 
 This part contains detailed information about all sampled channels. There can be an custom number of channels (defined in [lead-in](#lead-in) field "Binary Channel Count" and "Analog Channel Count"). The channel order determines the channel position in the [data block](#channel-data).
-Each channel can have a different sample size ("Data Size" field), however it is recommended to have equal sizes for improved import into processing tools (e.g. Matlab).
+Each channel can have a different sample size ("Data Size" field).
 
 | Offset | Size (byte) | Field           | Content |
 | ------ | ----------- | --------------- | ------- |
@@ -72,11 +71,11 @@ Total size per channel: 28 bytes
 
 | Code  | Unit                         |
 | ----- | ---------------------------- |
-| 0     | Unitless                     |
+| 0     | Unit-less                    |
 | 1     | Voltage (in V)               |
 | 2     | Current (in A)               |
 | 3     | Binary                       |
-| 4     | Range Valid (binary)         |
+| 4     | Data Valid (binary)          |
 | 5     | Illuminance (in lux)         |
 | 6     | Temperature (in centigrades) |
 | 7     | Integer                      |
@@ -128,18 +127,19 @@ An overview over a data block can be seen in the following figure.
    - First stable and supported version
 
 3. *Additions:*
-   - unit definitions for for environmental sensors
+   - unit definitions for environmental sensors
    - introduce separate "undefined" unit
    *Changes:*
    - channel links are now zero indexed (before one based, but undocumented)
-   - rename unit with index 0x00 to "unitless"
+   - rename unit with index 0x00 to "unit-less"
    *Remarks:*
    - Updated indexing of the channel link requires update to data import scripts
 
+4. *Additions:*
+   - unit definitions for time difference
 
-RocketLogger CSV File
----------------------
 
+## RocketLogger CSV File
 
 The CSV file written by the RocketLogger has a header section of 9 rows containing measurement and device information.
 Separated by a blank line, the channel data header including the units of data follows.
@@ -168,6 +168,8 @@ Comment,Your file comment
 
 _Limitations:_
 
-For longer term and/or high-data rate measurements you should use the binary format, because text based storing of data is storage inefficient and demands for much higher file system throughputs. Corruption of CSV files might occur if the file system bandwidth cannot handle the higher measurement data rates. Writing to CSV files is only supported for voltages, currents and binary inputs.
+For longer term and/or high-data rate measurements the binary format should be used, because text based storing of data is storage inefficient and demands for much higher file system throughput. Corruption of CSV files might occur if the file system bandwidth cannot handle the higher measurement data rates.
+
+Writing to CSV files is only supported for voltages, currents and binary inputs.
 
 ---
