@@ -41,22 +41,22 @@ Total file size: 124 bytes
 
 ## File Format Revisions
 
-1. Calibration file format used for RocketLogger versions 1.x.
+1. Calibration file format used for RocketLogger software versions 1.x.
    
    *Remarks:*
-   - this unversioned file format is considered version 1 of the format
+   * this unversioned file format is considered version 1 of the format
 
 2. *Additions:*
-   - file header magic number
-   - file format version
-   - file header length
-   - calibration values for `DT` channel, i.e. the PRU sampled time interval between measurement samples
+   * file header magic number
+   * file format version
+   * file header length
+   * calibration values for `DT` channel, i.e. the PRU sampled time interval between measurement samples
 
    *Changes:*
-   - sort channel by measured unit
+   * sort channel by measured unit
 
    *Remarks:*
-   - first versioned calibration file format
+   * first versioned calibration file format
 
 
 ## Legacy Calibration File Format

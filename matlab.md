@@ -1,34 +1,33 @@
-RocketLogger Matlab Code
-======================
+# RocketLogger Matlab Code
 
 Note: Starting with v1.1, there is also a Python library to read binary RocketLogger data files. More details in the documentation of the [rocketlogger Python package](https://rocketlogger.ethz.ch/python/).
 
 
-Data Class (rld)
-----------------
 
-*  Read RLD file:`[ obj ] = rld(file_name, decimation_factor)`
-   *  For data files >1GB it is highly recommended to decimate the data during reading (Matlab will use a huge amount of memory).
-*  Plot channels: `plot(channel, absolute_time, pretty_plot)`
-*  Get channel names: `[ names ] = get_channels()`
-*  Get channel data: `[ values ] = get_data(channel)`
-*  Get timestamp of samples: `[ timestamps ] = get_time(absolute_time)`
-*  Merge current channels: `[ obj ] = merge_channels()`
+## Data Class (rld)
 
 
-Calibration Class (rl_cal)
---------------------------
+* Read RLD file:`[ obj ] = rld(file_name, decimation_factor)`
+  * For data files >1GB it is highly recommended to decimate the data during reading (Matlab will use a huge amount of memory).
+* Plot channels: `plot(channel, absolute_time, pretty_plot)`
+* Get channel names: `[ names ] = get_channels()`
+* Get channel data: `[ values ] = get_data(channel)`
+* Get timestamp of samples: `[ timestamps ] = get_time(absolute_time)`
+* Merge current channels: `[ obj ] = merge_channels()`
 
-*  Write calibration file: `write_file(filename)`
-*  Read values from calibration file: `[ obj ] = from_file( filename )`
-*  Fix calibration signs: `fix_signs()`
-*  Calibrate: `[ obj ] = calibrate( v_rld, i1l_rld, i1h_rld, i2l_rld, i2h_rld, plotPareto )`
+
+## Calibration Class (rl_cal)
+
+* Write calibration file: `write_file(filename)`
+* Read values from calibration file: `[ obj ] = from_file( filename )`
+* Fix calibration signs: `fix_signs()`
+* Calibrate: `[ obj ] = calibrate( v_rld, i1l_rld, i1h_rld, i2l_rld, i2h_rld, plotPareto )`
 
 
-Usage Example
--------------
+## Usage Example
 
-#### File Reading
+
+### File Reading
 
 ```matlab
 % read in RLD-file
@@ -43,7 +42,7 @@ channel_cell = data.get_channels();
 If the data file is split, use the name of the first file (without `_p#`) and matlab will automatically read in all part-files available. If the entered filename is a part-file, matlab will only read in the specified file.
 
 
-#### Plotting
+### Plotting
 
 ```matlab
 % plot all channels
@@ -70,7 +69,7 @@ data.plot('all', 1);
 ```
 
 
-#### Data/Time Extraction
+### Data/Time Extraction
 
 ```matlab
 % extract channel data (as matrix) for further processing

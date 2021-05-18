@@ -25,18 +25,18 @@ It is recommended to read through the full procedure and to have a look a the hi
 3. Select the 'Calibration Measurement' option in the web interface
 4. Deselect all analog and digital channels and only enable the ones required for the specific measurement
 5. Capture the following sweeps with the RocketLogger: a) Voltages (V1-V4 in parallel), b) Current Low I1, c) Current Low I2, d) Current High (I1+I2 in series)
-  * Configure the RocketLogger web interface and Keithley 2450 SMU as shown in the table below.
-  * Set/Change the SMU settings in the order of the table. The voltage measurement settings are also applied for the current measurements if not defined otherwise.
+   * Configure the RocketLogger web interface and Keithley 2450 SMU as shown in the table below.
+   * Set/Change the SMU settings in the order of the table. The voltage measurement settings are also applied for the current measurements if not defined otherwise.
 6. Connect the channel to measure to the SMU output (Force)
-  * For *Voltage Calibration* connect all voltage probes in parallel, plus the black wire of one of the current channels (ground)
-  * For *Current Low Calibration* each channel should be calibrated individualy. Connect a 1k resistor in series to the channel being calibrated,  disconnect the other current channel's probe.
-  * For *Current High Calibration* both channels in series without shunt resistor. Each of the red wires goes to one of the SMU's terminals, the polority does not matter (automatically detected by calibration script).
+   * For *Voltage Calibration* connect all voltage probes in parallel, plus the black wire of one of the current channels (ground)
+   * For *Current Low Calibration* each channel should be calibrated individualy. Connect a 1k resistor in series to the channel being calibrated,  disconnect the other current channel's probe.
+   * For *Current High Calibration* both channels in series without shunt resistor. Each of the red wires goes to one of the SMU's terminals, the polority does not matter (automatically detected by calibration script).
 7. Run the calibration measurement by
-  * Turn on the SMU output
-  * Start the measurement on the RocketLogger
-  * Press the `TRIGGER` button on the SMU to run the configured sweep sequence
-  * The SMU output is automatically being disable when complete, you can then stop the RocketLogger measurement
-  * Move on with the next calibration measurement until you recorded all four traces
+   * Turn on the SMU output
+   * Start the measurement on the RocketLogger
+   * Press the `TRIGGER` button on the SMU to run the configured sweep sequence
+   * The SMU output is automatically being disable when complete, you can then stop the RocketLogger measurement
+   * Move on with the next calibration measurement until you recorded all four traces
 
 | Setting                     | *Voltage Calibration*             | *Current Low Calibration*               | *Current High Calibration*         |
 | :-------------------------- | :-------------------------------: | :-------------------------------------: | :--------------------------------: |

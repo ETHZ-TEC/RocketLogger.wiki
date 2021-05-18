@@ -49,7 +49,7 @@ For everyone interested in the specifics of the RocketLogger hardware:
 * [Datasheet](datasheet)
 * [Parameter Measurement](parameter-measurement)
 * [Hardware Errata](hardware-errata)
-* [Hardware Improvements/Extensions](hardware-improvements)
+* [Hardware Improvements/Extensions](hardware-extensions)
 
 
 ## Software

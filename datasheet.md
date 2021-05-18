@@ -1,10 +1,9 @@
-RocketLogger Datasheet
-======================
+# RocketLogger Datasheet
 
-Absolute Maximum Ratings
-------------------------
 
-|                                                                                            | MIN                   | TYP                   | MAX                   | 
+## Absolute Maximum Ratings
+
+| Characteristic                                                                             | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Supply Voltage                                                                             | -0.3 V                |                       | 5.5 V                 | 
 | Current Channel Input Current                                                              |                       |                       | ± 1 A                 | 
@@ -12,23 +11,21 @@ Absolute Maximum Ratings
 | Voltage Channel Input Current                                                              |                       |                       | ± 10 mA               | 
 
 
-Recommended Operating Conditions
---------------------------------
+## Recommended Operating Conditions
 
-|                                                                                            | MIN                   | TYP                   | MAX                   | 
+| Characteristic                                                                             | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Supply Voltage                                                                             | 4.75 V                |                       | 5.25 V                | 
 | Current Channel Input Current                                                              |                       |                       | ± 500 mA              | 
 | Voltage Channel Input Voltage                                                              |                       |                       | ± 5.5 V               | 
 
 
-Specifications
---------------
+## Specifications
 
-|                                                                                            | MIN                   | TYP                   | MAX                   | 
+| Characteristic                                                                             | MIN                   | TYP                   | MAX                   | 
 | :----------------------------------------------------------------------------------------- | --------------------: | --------------------: | --------------------: | 
 | Sampling Rate                                                                              | 1 kSPS                |                       | 64 kSPS               | 
-| Maximumum Measurement Duration (File Format Limit)                                         |                     |                       | 136 years             | 
+| Maximum Measurement Duration (File Format Limit)                                           |                       |                       | 136 years             | 
 | Power Consumption (64 kSPS, ± 500 mA input current, 5 V input voltage)                     |                       | 2.4 W                 |                       | 
 | Power Consumption (1 kSPS, ± 500 mA input current, 5 V input voltage)                      |                       | 2.15 W                |                       | 
 | Power Consumption (1 kSPS, 0 mA input current, 0 V input voltage)                          |                       | 2 W                   |                       | 
@@ -59,8 +56,8 @@ Specifications
 |   Analog Bandwidth (400 mApp)                                                              |                       | 9.5 kHz               |                       | 
 |   HI RMS Noise Floor (1 kSPS, 0.1 - 500 Hz)                                                |                       | 1.34 µVrms            |                       | 
 |   HI RMS Noise Floor (64 kSPS, 0.1 - 32 kHz)                                               |                       | 50.6 µVrms            |                       | 
-|   HI DC Accuracy (24h, possibly limited by SMU)                                            |                       | 0.09% + 3 µA          |                       | 
-|   HI DC Accuracy (24h, 0 to ± 100 mA)                                                      |                       | 0.02% + 3 µA          |                       | 
+|   HI DC Accuracy (24h, possibly limited by SMU)                                            |                       | 0.09 % + 3 µA         |                       | 
+|   HI DC Accuracy (24h, 0 to ± 100 mA)                                                      |                       | 0.02 % + 3 µA         |                       | 
 |   HI Temperature Drift (Design Data) [/°C]                                                 |                       | 5.39 µA + 121 ppm     |                       | 
 |   LOW Input Current                                                                        | -2 mA                 |                       | 2 mA                  | 
 |   LOW RMS Noise Floor (1 kSPS, 0.1 - 500 Hz)                                               |                       | 1.33 nArms            |                       | 
@@ -75,25 +72,25 @@ Specifications
 |   Crosstalk from Voltage Channels                                                          |                       | < 2 nA                |                       |
 
 
-Typical Characteristics
------------------------
-
+## Typical Characteristics
 
 ### Transient Burden Voltage
+
 ![Transiet Burden Voltage](figures/range_switching_burden_voltage.png)
 Oscilloscope settings: 20 MHz BW, High-Resolution Mode
 
 
 ### Voltage Channel Frequency Response
+
 ![Voltage Channel Frequency Response](figures/frequency_rersponse_v.png)
 
 
 ### Current Channel Frequency Response
+
 ![Current Channel Frequency Response](figures/frequency_rersponse_i.png)
 
 
-Physical Dimensions
--------------------
+## Physical Dimensions
 
 | Dimension                            | Value                      |
 | :----------------------------------- | :------------------------- |

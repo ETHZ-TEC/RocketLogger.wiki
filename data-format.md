@@ -121,22 +121,29 @@ An overview over a data block can be seen in the following figure.
 
 2. *Additions:*
    - Initial definition of the data format
+   
    *Changes:*
    - none
+   
    *Remarks:*
    - First stable and supported version
 
 3. *Additions:*
    - unit definitions for environmental sensors
    - introduce separate "undefined" unit
+   
    *Changes:*
    - channel links are now zero indexed (before one based, but undocumented)
    - rename unit with index 0x00 to "unit-less"
+   
    *Remarks:*
    - Updated indexing of the channel link requires update to data import scripts
 
 4. *Additions:*
    - unit definitions for time difference
+
+   *Changes:*
+   - none
 
 
 ## RocketLogger CSV File

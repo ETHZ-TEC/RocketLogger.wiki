@@ -1,8 +1,7 @@
-Hardware Improvements and Extensions
-====================================
+# Hardware Extensions
 
-Battery
--------
+
+## Battery Supply
 
 Several options exist to add a battery to the BeagleBone/RocketLogger:
 1. Power the RocketLogger from a battery pack (charging the battery from the BeagleBone is not possible)

@@ -6,37 +6,38 @@ For your convenience we provide a template that you can use to plan and document
 
 
 ## Important Measurement Considerations
+
 Carefully read and understand the following considerations to perform correct measurements and avoid permanent damage to the RocketLogger.
 
 
 ### Current Channels
 
-- The LO terminal (outer conductor) of both current channels are shorted together and directly connected to the internal ground of the RocketLogger. The resistance between both terminals is < 3 mΩ and not protected against overload. If the RocketLogger is connected to mains earth, these connectors are as well.
-- The HI terminal (inner conductor) of both the current channels are virtually connected to ground. Both of these inputs are fused independently with a 046702.5NR 2.5 A fuse.
-- The RocketLogger's ground plane (and therefore the current LO terminals) is connected to the Ethernet shield on the BeagleBone, and may be connected to mains earth. This can result in short circuits or ground loops trough the network shield and/or the power supply when the device under test is connected to a computer or other networked devices. This can be tricky and the connection can go through many devices like network switch, USB hubs, networked power supplies, etc.
+* The LO terminal (outer conductor) of both current channels are shorted together and directly connected to the internal ground of the RocketLogger. The resistance between both terminals is < 3 mΩ and not protected against overload. If the RocketLogger is connected to mains earth, these connectors are as well.
+* The HI terminal (inner conductor) of both the current channels are virtually connected to ground. Both of these inputs are fused independently with a 046702.5NR 2.5 A fuse.
+* The RocketLogger's ground plane (and therefore the current LO terminals) is connected to the Ethernet shield on the BeagleBone, and may be connected to mains earth. This can result in short circuits or ground loops trough the network shield and/or the power supply when the device under test is connected to a computer or other networked devices. This can be tricky and the connection can go through many devices like network switch, USB hubs, networked power supplies, etc.
 To circumvent problems related this this, we recommend the use of Ethernet connectors that do not connect to the shield on the RocketLogger side.
-- Note that the crosstalk between the current channels can sometimes be significant, when measuring very high and very low currents at the same time.
+* Note that the crosstalk between the current channels can sometimes be significant, when measuring very high and very low currents at the same time.
 
 
 ### Voltage Channels
 
-- The voltage channels have a single measurement connection. The measurement is referenced to internal ground (i.e. the current LO terminals) for all channels.
-- The voltage inputs (inner conductor) have an extremely high input impedance, but only as long as the inputs stay within the measurement range of ±6 V of the ground.
-- The voltage guards (outer conductor) are actively driven by the internal buffer amplifier for reduced leakage. Do not connect anything to them and do not short them together - this can permanently damage the voltage channels.
-- For input voltages outside the allowed voltage range, the voltage channels have a (differential) input resistance of 10 kΩ.
+* The voltage channels have a single measurement connection. The measurement is referenced to internal ground (i.e. the current LO terminals) for all channels.
+* The voltage inputs (inner conductor) have an extremely high input impedance, but only as long as the inputs stay within the measurement range of ±6 V of the ground.
+* The voltage guards (outer conductor) are actively driven by the internal buffer amplifier for reduced leakage. Do not connect anything to them and do not short them together -- this can permanently damage the voltage channels.
+* For input voltages outside the allowed voltage range, the voltage channels have a (differential) input resistance of 10 kΩ.
 
 
 ### General Remarks
 
-- Use probes and cables where both the inner and the outer conductor are isolated.
-- Use low resistance cables for high current measurements.
-- Only connect one of the current LO terminals or digital `GND` to the same potential to avoid ground loops.
-- When large currents are flowing through the RocketLogger current probes, you should use one voltage probe to measure the voltage drop across the ground connection and subtract it from the voltage measurements to get more precise readings. This can also be achieved by keeping the reference `GND` (current LO terminal) directly connected to the device begin measured, but is not always possible.
-- Use a sampling rate of at most 16 kSPS for the best ADC performance.
-- Digital interfaces and other measurement equipment can draw significant currents. Disconnect them if necessary.
-- Try to keep the area of any loops formed by the probes as small as possible. Even small, unshielded segments can result in noticeable interference, usually from the 50 Hz grid frequency.
-- Keep RF transmitters away from the RocketLogger and its probes, whenever possible. WiFi dongles should be connected over an USB cable and kept at least ~40 cm away from the RocketLogger.
-- The Ethernet shield of the BeagleBone is connected to the internal `GND`. Therefore, when using multiple networked loggers or measurement equipment (e.g. computer, networked lab supply) physically connected to the same switch/router, ground loops or short circuits may occur through this hidden current path. Workaround: use Ethernet connectors that do not connect to the shield on the RocketLogger side.
+* Use probes and cables where both the inner and the outer conductor are isolated.
+* Use low resistance cables for high current measurements.
+* Only connect one of the current LO terminals or digital `GND` to the same potential to avoid ground loops.
+* When large currents are flowing through the RocketLogger current probes, you should use one voltage probe to measure the voltage drop across the ground connection and subtract it from the voltage measurements to get more precise readings. This can also be achieved by keeping the reference `GND` (current LO terminal) directly connected to the device begin measured, but is not always possible.
+* Use a sampling rate of at most 16 kSPS for the best ADC performance.
+* Digital interfaces and other measurement equipment can draw significant currents. Disconnect them if necessary.
+* Try to keep the area of any loops formed by the probes as small as possible. Even small, unshielded segments can result in noticeable interference, usually from the 50 Hz grid frequency.
+* Keep RF transmitters away from the RocketLogger and its probes, whenever possible. WiFi dongles should be connected over an USB cable and kept at least ~40 cm away from the RocketLogger.
+* The Ethernet shield of the BeagleBone is connected to the internal `GND`. Therefore, when using multiple networked loggers or measurement equipment (e.g. computer, networked lab supply) physically connected to the same switch/router, ground loops or short circuits may occur through this hidden current path. Workaround: use Ethernet connectors that do not connect to the shield on the RocketLogger side.
 
 
 ## Typical Measurement Setups
@@ -102,11 +103,11 @@ For other issues regarding the measurement setup, we refer you to the freely ava
 
 ## Measurement Channel Input Structure
 
-**Simplified Current Channel Diagram**
+### Simplified Current Channel Diagram
 
 ![Current Channel Diagram](figures/current_channel_diagram_min.png)
 
-**Simplified Voltage Channel Diagram**
+### Simplified Voltage Channel Diagram
 
 ![Voltage Channel Diagram](figures/voltage_channel_diagram_min.png)
 
