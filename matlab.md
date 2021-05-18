@@ -1,7 +1,10 @@
 # RocketLogger Matlab Code
 
-Note: Starting with v1.1, there is also a Python library to read binary RocketLogger data files. More details in the documentation of the [rocketlogger Python package](https://rocketlogger.ethz.ch/python/).
+---
+**Note:**
+As of RocketLogger version 2.0 the MATLAB support is deprecated and the Python Support Library is recommended instead for data processing.
 
+---
 
 
 ## Data Class (rld)

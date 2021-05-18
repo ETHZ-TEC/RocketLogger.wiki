@@ -1,6 +1,14 @@
 # Parameter Measurement
 
 
+---
+**Note**:
+This description of the parameter measurement is based on the MATLAB data processing support included with RocketLogger version 1.x.
+
+As of RocketLogger version 2.0 the MATLAB support is deprecated and the Python Support Library is recommended instead for data processing.
+
+---
+
 ## Power Consumption
 
 Power the RocketLogger and the BeagleBone from the SMU (5V, 4W measurement at the RocketLogger) over the 5V_VDD pins. Supply an input current of 500 mA to both current channels and an input voltage of 5 V to all voltage channels. Start a measurement at 64 kSPS and measure the current draw from the SMU at a high sample rate (900 SPS). Average the measurement on a PC.
