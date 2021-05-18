@@ -48,7 +48,9 @@ The single ended voltage input is connected to the other supply connection to me
 
 ![Single channel power measurement](figures/measurement_setup_single.png)
 
-In post-processing the (merged) current and voltage channels are multiplied component wise to calculate the circuit's power consumption. For both setups this results in a positive power consumption value, because the negative signs of both the current and voltage for the high-side measurement setup cancel out.
+In post-processing the (merged) current and voltage channels are multiplied component wise to calculate the circuit's power consumption.
+The above shown low low-side measurement setup results in current `I2` output that has reverse polarity. When calculating the power consumption the component wise multiplication results have to be multiplied by -1.
+In the high-side measurement setup both `I1` and `V1` outputs have reverse polarity. The component wise calculation of the power consumption however has the correct sign, because the negative signs of both measurements cancel out.
 
 
 ### Parallel Measurement of Independent Subsystems
