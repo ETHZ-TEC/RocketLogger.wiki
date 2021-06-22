@@ -22,13 +22,13 @@ It is recommended to read through the full procedure and to have a look a the hi
 
 1. Power up the RocketLogger. Use the USB power bank to avoid coupling of the SMU with the RocketLogger through the power line...
 2. Open your browser and open the RocketLogger's web interface. Use the login you have set during [Software Installation](software).
-3. Select the 'Calibration Measurement' option in the web interface
-4. Deselect all analog and digital channels and only enable the ones required for the specific measurement
+3. Select the 'Calibration Measurement' option in the web interface.
+4. Deselect all analog and digital channels and only enable the ones required for the specific measurement.
 5. Capture the following sweeps with the RocketLogger: a) Voltages (V1-V4 in parallel), b) Current Low I1, c) Current Low I2, d) Current High (I1+I2 in series)
    * Configure the RocketLogger web interface and Keithley 2450 SMU as shown in the table below.
    * Set/Change the SMU settings in the order of the table. The voltage measurement settings are also applied for the current measurements if not defined otherwise.
 6. Connect the channel to measure to the SMU output (Force)
-   * For *Voltage Calibration* connect all voltage probes in parallel, plus the black wire of one of the current channels (ground)
+   * For *Voltage Calibration* connect all voltage probes in parallel, plus the black wire of one of the current channels (ground).
    * For *Current Low Calibration* each channel should be calibrated individualy. Connect a 1k resistor in series to the channel being calibrated,  disconnect the other current channel's probe.
    * For *Current High Calibration* both channels in series without shunt resistor. Each of the red wires goes to one of the SMU's terminals, the polority does not matter (automatically detected by calibration script).
 7. Run the calibration measurement by
@@ -74,7 +74,7 @@ Download the four measured sweep measurements and run the calibration script in 
 2. `rl_do_cal(0)` (set create_plots to `1` to plot the residuals and pareto optimal error figures) generates the calibration file from the measurements
 3. Copy `calibration.dat` to `/etc/rocketlogger` on the BeagleBone (copy it first to the rocketlogger home `/home/rocketlogger`)
 
-The Matlab calibration functions and the calibration file format is documented in the wiki: [RocketLogger Matlab Scripts](matlab) and [Calibration File Format](calibration-format)
+The Matlab calibration functions and the calibration file format is documented in the Wiki: [RocketLogger Matlab Scripts](matlab) and [Calibration File Format](calibration-file-format).
 
 
 Hints
