@@ -80,7 +80,7 @@ This component is optional, but highly recommended for convenient device control
 
 ### Calibration
 
-Now it is time to perform a calibration of the RocketLogger. To do so follow the [Calibration Guide](../calibration). If reinstalling a device with existing calibration, the calibration files can be reused.
+Now it is time to perform a calibration of the RocketLogger. To do so follow the [Calibration Guide](calibration). If reinstalling a device with existing calibration, the calibration files can be reused.
 
 
 
