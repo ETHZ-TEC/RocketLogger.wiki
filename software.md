@@ -12,7 +12,7 @@ Start on your local computer by installing the Debian operating system on the SD
 You should now have an SSH session open in your terminal that should now show `root@beaglebone:~#`. If not, login as described above. It is important that you perform the following steps inside this SSH session.
 
 5. Install `git` and `ntp` tools first using `apt-get install git ntp`
-6. Clone the RocketLogger repository using `git clone https://gitlab.ethz.ch/tec/public/rocketlogger.git`
+6. Clone the RocketLogger repository using `git clone https://github.com/ETHZ-TEC/RocketLogger.git`
 7. Change to the folder `software/debian/` of the cloned repository
 8. Run the setup script to perform the necessary system configuration `./setup_beaglebone.sh`
 9. Once completed (it takes a while) the script asks to reboot. Confirm to reboot the system to complete this one-time system configuration.
