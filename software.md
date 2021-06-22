@@ -54,7 +54,7 @@ How to generate your of key is explained in the [SSH Help at Gitlab](https://git
 
 ## RocketLogger Software Installation
 
-Log into an SSH session as described above. Make sure you have a copy of the rocketlogger repository by cloning (or pulling the latest) the repository: `git clone https://gitlab.ethz.ch/tec/public/rocketlogger.git`.
+Log into an SSH session as described above. Make sure you have a copy of the rocketlogger repository by cloning (or pulling the latest) the repository: `git clone https://github.com/ETHZ-TEC/RocketLogger.git`.
  
 
 ### Device Tree Overlay
@@ -80,7 +80,7 @@ This component is optional, but highly recommended for convenient device control
 
 ### Calibration
 
-Now it is time to perform a calibration of the RocketLogger. To do so follow the [Calibration Guide](https://gitlab.ethz.ch/tec/public/rocketlogger/wikis/calibration). If reinstalling a device with existing calibration, the calibration files can be reused.
+Now it is time to perform a calibration of the RocketLogger. To do so follow the [Calibration Guide](../calibration). If reinstalling a device with existing calibration, the calibration files can be reused.
 
 
 
@@ -92,4 +92,4 @@ Updating the software is also straight forward. Backup any important measurement
 3. Run the [web interface install script](#webservercontrol-interfacerver) to update the web interface (existing password files can be reused)
 4. Reboot
 
-Updates to the system configuration or the device tree overlay are not necessary unless otherwise noted in the [release notes](https://gitlab.ethz.ch/tec/public/rocketlogger/blob/master/CHANGELOG.md). You might need to set a new default measurement configuration if the configuration file structure was updated. Calibration is hardware specific and recalibration not necessary when updating the software only.
+Updates to the system configuration or the device tree overlay are not necessary unless otherwise noted in the [release notes](https://github.com/ETHZ-TEC/RocketLogger/blob/master/CHANGELOG.md). You might need to set a new default measurement configuration if the configuration file structure was updated. Calibration is hardware specific and recalibration not necessary when updating the software only.
