@@ -13,7 +13,7 @@ All blocks are aligned to 32-bit and the data is saved in little endian.
 
 The following diagram shows an overview of the file structure. Red blocks define data, whereas all other colors are only used to show the logical structure of the file.
 
-![Data Format](figures/data_format.png)
+![Data Format](figures/data_format.svg)
 
 
 #### Data Format Version
@@ -99,7 +99,7 @@ The binary channels are merged into bit-stuffed 32-bit values, right aligned wit
 
 An overview over a data block can be seen in the following figure.
 
-![Data Block](figures/data_block.png)
+![Data Block](figures/data_block.svg)
 
 
 ##### Data Block Offsets

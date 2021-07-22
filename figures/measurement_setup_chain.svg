@@ -1,0 +1,1508 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with sK1/UniConvertor (http://sk1project.org/) -->
+
+<svg
+   width="149.41167mm"
+   height="77.894531mm"
+   viewBox="0 0 423.52916 220.8034"
+   id="svg2"
+   version="1.1"
+   inkscape:version="1.1 (c4e8f9ed74, 2021-05-24)"
+   sodipodi:docname="measurement_setup_chain.svg"
+   style="fill-rule:evenodd"
+   inkscape:export-filename="measurement_setup_chain.png"
+   inkscape:export-xdpi="150"
+   inkscape:export-ydpi="150"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <metadata
+     id="metadata62">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="2560"
+     inkscape:window-height="1383"
+     id="namedview60"
+     showgrid="true"
+     inkscape:zoom="2"
+     inkscape:cx="271"
+     inkscape:cy="134.75"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1698"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:snap-text-baseline="true"
+     units="mm"
+     inkscape:snap-object-midpoints="true"
+     inkscape:lockguides="false"
+     showguides="false"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm">
+    <inkscape:grid
+       type="xygrid"
+       id="grid6047"
+       spacingx="1.4173228"
+       originx="290.95118"
+       originy="64.488179"
+       units="mm"
+       spacingy="1.4173228" />
+  </sodipodi:namedview>
+  <defs
+     id="defs4">
+    <color-profile
+       name="sRGB"
+       xlink:href="file:///usr/share/color/icc/colord/sRGB.icc"
+       id="color-profile565" />
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path5335"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path5329"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(0.6)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Sstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path5317"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         transform="matrix(0.2,0,0,0.2,1.2,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Send"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Send"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path5320"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         transform="matrix(-0.2,0,0,-0.2,-1.2,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       id="ArrowEnd"
+       viewBox="0 0 10 10"
+       refX="0"
+       refY="5"
+       markerUnits="strokeWidth"
+       markerWidth="4"
+       markerHeight="3"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         id="path7"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       id="ArrowStart"
+       viewBox="0 0 10 10"
+       refX="10"
+       refY="5"
+       markerUnits="strokeWidth"
+       markerWidth="4"
+       markerHeight="3"
+       orient="auto">
+      <path
+         d="M 10,0 0,5 10,10 Z"
+         id="path10"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-8"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-2"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-9"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-3"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-2"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-8"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-6"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-6"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-8"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-7"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-2"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-8"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-64"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-1"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-6-5"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-6-0"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-8-8"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-7-5"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-4"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-6"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-3"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-0"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-27"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-4"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-27-3"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-4-8"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-27-2"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-4-5"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-27-23"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-4-88"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-27-6"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-4-0"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-8-8-7"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-7-5-0"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-6-5-5"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-6-0-6"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-8-8-7-6"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-7-5-0-0"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-8-8-7-2"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-7-5-0-1"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-8-8-7-1"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-7-5-0-7"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-8-8-7-6-0"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-7-5-0-0-5"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-8-8-7-2-5"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-7-5-0-1-5"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-1-8-8-7-1-0"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-5-7-5-0-7-1"
+         style="fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-27-3-3"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-4-8-6"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-27-7"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-4-53"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-27-2-5"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-4-5-6"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-27-23-2"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-4-88-9"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Sstart-27-6-1"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path5335-4-0-2"
+         style="fill:#ffcc00;fill-opacity:1;fill-rule:evenodd;stroke:#ffcc00;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(0.3,0,0,0.3,-0.69,0)" />
+    </marker>
+    <clipPath
+       id="clipPath4857"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         style="clip-rule:evenodd"
+         inkscape:connector-curvature="0"
+         id="path4855"
+         d="m 615.512,237.328 v 0 m -100.891,53.281 c -15.211,10.801 -29.883,24.571 -44.82,44.551 0,0 0.09,0 0.09,-0.09 0,0.09 -0.09,0.09 -0.09,0.18 0.09,0 0.179,-0.09 0.179,-0.09 -0.089,0.09 -0.089,0.18 -0.179,0.27 0.09,0 0.179,-0.09 0.179,-0.09 0,0.09 -0.089,0.18 -0.179,0.269 0.09,0 0.09,-0.089 0.179,-0.089 -0.089,0.089 -0.179,0.269 -0.269,0.359 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.27 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.179 -0.18,0.269 0.09,0 0.09,-0.09 0.18,-0.09 -0.09,0.09 -0.18,0.274 -0.27,0.364 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.269 0.09,0 0.18,-0.089 0.18,-0.089 0,0.089 -0.09,0.179 -0.18,0.269 0.09,0 0.18,-0.09 0.18,-0.09 -0.09,0.09 -0.09,0.18 -0.18,0.27 h 0.09 c -0.09,0 -0.09,0.09 -0.18,0.179 h 0.09 c 0,0 -0.09,0 -0.09,0.09 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.27 0.09,0 0.09,-0.09 0.18,-0.09 -0.09,0.09 -0.09,0.18 -0.18,0.27 h 0.09 c -0.09,0 -0.09,0.09 -0.18,0.179 h 0.09 c 0,0 -0.09,0 -0.09,0.09 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.27 0.09,0 0.09,-0.09 0.18,-0.09 -0.09,0.09 -0.09,0.18 -0.18,0.27 h 0.09 c -0.09,0 -0.09,0.089 -0.179,0.179 h 0.089 c 0,0 -0.089,0 -0.089,0.09 0.089,0 0.179,-0.09 0.179,-0.09 0,0.09 -0.09,0.184 -0.179,0.274 0.089,0 0.089,-0.09 0.179,-0.09 -0.09,0.09 -0.09,0.18 -0.179,0.269 h 0.089 c -0.089,0 -0.089,0.09 -0.179,0.18 h 0.09 l -0.09,0.09 c 0.09,0 0.179,-0.09 0.179,-0.09 0,0.09 -0.089,0.18 -0.179,0.27 0.09,0 0.09,-0.09 0.179,-0.09 -0.089,0.09 -0.089,0.179 -0.179,0.269 h 0.09 c -0.09,0 -0.09,0.09 -0.18,0.18 h 0.09 l -0.09,0.09 c 0.09,0 0.09,-0.09 0.18,-0.09 -0.09,0.09 -0.09,0.18 -0.18,0.27 0.09,0 0.09,-0.09 0.18,-0.09 -0.09,0.09 -0.09,0.179 -0.18,0.269 h 0.09 c -0.09,0 -0.09,0.09 -0.184,0.18 0.094,0 0.184,-0.09 0.184,-0.09 -0.09,0.09 -0.09,0.18 -0.184,0.27 h 0.094 l -0.094,0.089 c 0.094,0 0.184,-0.089 0.184,-0.089 -0.09,0.089 -0.09,0.179 -0.184,0.269 h 0.094 c -0.094,0 -0.094,0.094 -0.184,0.184 h 0.09 l -0.09,0.09 c 0.09,0 0.184,-0.09 0.184,-0.09 -0.094,0.09 -0.094,0.179 -0.184,0.269 0.09,0 0.184,-0.09 0.184,-0.09 -0.094,0.09 -0.094,0.18 -0.184,0.27 h 0.09 c -0.09,0 -0.09,0.09 -0.18,0.18 h 0.09 l -0.09,0.089 c 0.09,0 0.18,-0.089 0.18,-0.089 0,0.089 -0.09,0.179 -0.18,0.269 0.09,0 0.09,-0.09 0.18,-0.09 -0.09,0.09 -0.09,0.18 -0.18,0.27 h 0.09 c -0.09,0 -0.09,0.09 -0.179,0.18 0.089,0 0.179,-0.09 0.179,-0.09 0,0.09 -0.09,0.179 -0.179,0.269 h 0.089 l -0.089,0.09 c 0.089,0 0.179,-0.09 0.179,-0.09 0,0.09 -0.09,0.18 -0.179,0.27 h 0.089 c -0.089,0 -0.089,0.09 -0.179,0.179 0.09,0 0.179,-0.089 0.179,-0.089 0,0.089 -0.089,0.179 -0.179,0.269 h 0.09 l -0.09,0.094 c 0.09,0 0.179,-0.094 0.179,-0.094 0,0.094 -0.089,0.184 -0.179,0.274 0.09,0 0.179,-0.09 0.179,-0.09 0,0.09 -0.089,0.179 -0.179,0.269 h 0.09 c -0.09,0 -0.09,0.09 -0.18,0.18 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.27 h 0.09 l -0.09,0.089 h 0.09 c -0.09,0 -0.09,0.09 -0.18,0.18 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.27 h 0.09 l -0.09,0.09 c 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.269 0.09,0 0.18,-0.089 0.18,-0.089 0,0.089 -0.09,0.179 -0.18,0.269 h 0.09 c -0.09,0 -0.09,0.09 -0.18,0.18 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.269 h 0.09 l -0.09,0.09 h 0.09 c -0.09,0 -0.09,0.09 -0.18,0.184 0.09,0 0.18,-0.094 0.18,-0.094 0,0.094 -0.09,0.184 -0.18,0.274 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.179 -0.18,0.269 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.27 h 0.09 l -0.09,0.09 h 0.09 c -0.09,0 -0.09,0.09 -0.179,0.179 0.089,0 0.179,-0.089 0.179,-0.089 0,0.089 -0.09,0.179 -0.179,0.269 h 0.089 l -0.089,0.09 h 0.089 c -0.089,0 -0.089,0.09 -0.179,0.18 0.09,0 0.179,-0.09 0.179,-0.09 0,0.09 -0.089,0.18 -0.179,0.269 0.09,0 0.179,-0.089 0.179,-0.089 0,0.089 -0.089,0.179 -0.179,0.269 h 0.09 l -0.09,0.09 c 0.09,0 0.179,-0.09 0.179,-0.09 0,0.09 -0.089,0.18 -0.179,0.27 h 0.09 c -0.09,0 -0.09,0.089 -0.18,0.179 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.274 h 0.09 l -0.09,0.09 c 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.269 h 0.09 c -0.09,0 -0.09,0.09 -0.18,0.18 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.27 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.269 h 0.09 l -0.09,0.09 h 0.09 c -0.09,0 -0.09,0.09 -0.18,0.18 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.27 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.269 H 468 l -0.09,0.09 H 468 c -0.09,0 -0.09,0.09 -0.18,0.18 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.27 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.179 -0.18,0.269 h 0.09 l -0.09,0.09 h 0.09 c -0.09,0 -0.09,0.094 -0.18,0.184 0.09,0 0.18,-0.09 0.18,-0.09 0,0.09 -0.09,0.18 -0.18,0.269 0.09,0 0.18,-0.089 0.18,-0.089 0,0.089 -0.09,0.179 -0.18,0.269 0.09,0 0.18,-0.09 0.18,-0.09 -0.09,0.09 -0.18,0.27 -0.269,0.36 0.089,0 0.179,-0.09 0.269,-0.09 -0.09,0.09 -0.18,0.179 -0.269,0.269 11.07,-4.14 28.531,-2.609 29.07,-2.25 -1.172,1.258 -2.699,14.942 -9.18,23.758 0.09,0 0.09,0 0.18,0 h 0.09 0.09 c 0.089,0 0.089,0 0.179,0 0.09,0 0.09,0 0.18,0 -0.09,0 -0.09,0.094 -0.09,0.094 0.09,0 0.09,0 0.18,0 h 0.09 c 0.09,0 0.09,0 0.179,0 h 0.09 c 0.09,0 0.18,0 0.27,0 -0.09,0 -0.09,0.09 -0.09,0.09 h 0.09 c 0.09,0 0.09,0 0.179,0 h 0.09 0.09 c 0.094,0 0.184,0 0.274,0 -0.09,0 -0.09,0.09 -0.09,0.09 h 0.09 c 0.089,0 0.089,0 0.179,0 h 0.09 c 0.09,0 0.09,0 0.18,0 0.09,0 0.09,0 0.179,0 -0.089,0 -0.089,0.089 -0.089,0.089 h 0.089 c 0.09,0 0.09,0 0.18,0 h 0.09 c 0.09,0 0.09,0 0.18,0 0.09,0 0.09,0 0.179,0 -0.089,0 -0.089,0.09 -0.089,0.09 0.089,0 0.089,0 0.179,0 h 0.09 0.09 c 0.09,0 0.09,0 0.18,0 0.089,0 0.089,0 0.179,0 -0.09,0 -0.09,0.09 -0.09,0.09 0.09,0 0.09,0 0.18,0 h 0.094 c 0.09,0 0.09,0 0.18,0 h 0.089 c 0.09,0 0.09,0 0.18,0 -0.09,0 -0.09,0.09 -0.09,0.09 0.09,0 0.09,0 0.18,0 h 0.09 c 0.09,0 0.09,0 0.179,0 h 0.09 c 0.09,0 0.18,0 0.27,0 -0.09,0 -0.09,0.09 -0.09,0.09 h 0.09 c 0.09,0 0.09,0 0.18,0 h 0.089 0.09 c 0.09,0 0.09,0 0.18,0 0.09,0 0.09,0 0.18,0 -0.09,0 -0.09,0.09 -0.09,0.09 0.09,0 0.09,0 0.179,0 h 0.09 c 0.09,0 0.09,0 0.184,0 0.09,0 0.09,0 0.18,0 -0.09,0 -0.09,0.089 -0.09,0.089 h 0.09 c 0.089,0 0.089,0 0.179,0 h 0.09 c 0.09,0 0.18,0 0.27,0 -0.09,0 -0.09,0.09 -0.09,0.09 h 0.09 c 0.089,0 0.089,0 0.179,0 h 0.09 0.09 c 0.09,0 0.09,0 0.18,0 0.09,0 0.09,0 0.179,0 -0.089,0 -0.089,0.09 -0.089,0.09 0.089,0 0.089,0 0.179,0 h 0.09 c 0.09,0 0.09,0 0.18,0 0.09,0 0.09,0 0.179,0 -0.089,0 -0.089,0.09 -0.089,0.09 0.089,0 0.089,0 0.179,0 h 0.09 0.094 c 0.09,0 0.09,0 0.18,0 h 0.089 c 0.09,0 0.18,0 0.27,0 -0.09,0 -0.09,0.09 -0.09,0.09 h 0.09 c 0.09,0 0.09,0 0.18,0 h 0.089 0.09 c 0.09,0 0.09,0 0.18,0 0.09,0 0.09,0 0.18,0 -0.09,0 -0.09,0.09 -0.09,0.09 0.09,0 0.09,0 0.18,0 h 0.089 c 0.09,0 0.09,0 0.18,0 0.09,0 0.09,0 0.18,0 -0.09,0 -0.09,0.09 -0.09,0.09 h 0.09 c 0.09,0 0.09,0 0.179,0 h 0.09 c 0.09,0 0.09,0 0.184,0 0.09,0 0.09,0 0.18,0 -0.09,0 -0.09,0.089 -0.09,0.089 0.09,0 0.09,0 0.179,0 h 0.09 c 0.09,0 0.09,0 0.18,0 h 0.09 c 0.09,0 0.09,0 0.179,0 -0.089,0 -0.089,0.09 -0.089,0.09 0.089,0 0.089,0 0.179,0 h 0.09 c 0.09,0 0.09,0 0.18,0 h 0.09 c 0.09,0 0.09,0 0.179,0 0.09,0 0.09,0 0.18,0 -0.09,0 -0.09,0.09 -0.09,0.09 0.09,0 0.09,0 0.18,0 h 0.09 0.09 c 18.453,-0.449 35.64,-17.367 54.089,-42.75 18.364,-25.469 37.981,-59.398 61.114,-93.961 -39.242,22.5 -71.012,32.133 -100.891,53.281" />
+    </clipPath>
+    <inkscape:perspective
+       id="perspective8310"
+       inkscape:persp3d-origin="372.04726 : 350.78739 : 1"
+       inkscape:vp_z="744.09452 : 526.18108 : 1"
+       inkscape:vp_y="0 : 999.99992 : 0"
+       inkscape:vp_x="0 : 526.18108 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="Arrow2Mend"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow2Mend">
+      <path
+         inkscape:connector-curvature="0"
+         transform="scale(-0.6)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path4341" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="Arrow2Mstart-3"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow2Mstart">
+      <path
+         inkscape:connector-curvature="0"
+         transform="scale(0.6)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path4338" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mstart-0"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4338-6"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.40000001;stroke-linejoin:round;stroke-opacity:1"
+         d="M 5.5798962,2.5815905 -1.4126653,0.01024849 5.5798966,-2.561093 c -1.117119,1.518119 -1.1106821,3.5951692 -4e-7,5.1426835 z"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mend-2"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4341-6"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.40000001;stroke-linejoin:round;stroke-opacity:1"
+         d="M -5.5798962,-2.5815905 1.4126653,-0.01024849 -5.5798966,2.561093 c 1.117119,-1.518119 1.1106821,-3.5951692 4e-7,-5.1426835 z"
+         inkscape:connector-curvature="0" />
+    </marker>
+  </defs>
+  <g
+     id="g58"
+     transform="translate(240.446,-362.70839)" />
+  <g
+     id="g1698"
+     transform="translate(290.57607,7.0801977e-6)">
+    <text
+       transform="matrix(0,-0.9995468,-1.0004534,0,0,0)"
+       id="text6400"
+       y="-0.55966741"
+       x="-47.412701"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:4.21196px;line-height:18.75;stroke-width:0.75px"
+         y="-0.55966741"
+         x="-47.412701"
+         id="tspan6398"
+         sodipodi:role="line"> </tspan></text>
+    <path
+       style="fill:#e6e6e6;fill-rule:evenodd;stroke:#000000;stroke-width:0.74999994px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 19.477874,0.37499289 V 100.63027 L 0.37499997,148.34416 v 7.97103 H 132.57807 v -7.97103 L 113.41902,100.63028 V 0.37499289 Z"
+       id="path6227"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccccccc" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.74999994px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 51.334704,35.402595 v 12.74242 h 38.20573 v -12.74242 z"
+       id="path6229"
+       inkscape:connector-curvature="0" />
+    <ellipse
+       ry="2.3657079"
+       rx="2.363564"
+       transform="matrix(0,-1,-1,0,0,0)"
+       cy="-106.26572"
+       cx="-20.975927"
+       id="path5998-9-8-2-7-0"
+       style="display:inline;opacity:1;fill:#666666;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.79144585;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text
+       transform="scale(1.0004534,0.9995468)"
+       id="text5996"
+       y="22.240248"
+       x="76.681343"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="22.240248"
+         x="76.681343"
+         id="tspan5994"
+         sodipodi:role="line">start/stop</tspan></text>
+    <ellipse
+       ry="1.7908938"
+       rx="1.789271"
+       transform="matrix(0,-1,-1,0,0,0)"
+       cy="-25.096092"
+       cx="-13.370002"
+       id="path5998"
+       style="opacity:1;fill:#c83737;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.70874995;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text
+       transform="scale(1.0004534,0.9995468)"
+       id="text5996-1"
+       y="15.011503"
+       x="28.974205"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="15.011503"
+         x="28.974205"
+         id="tspan5994-2"
+         sodipodi:role="line">POWER</tspan></text>
+    <text
+       transform="matrix(0,-0.9995468,1.0004534,0,0,0)"
+       id="text5996-1-6"
+       y="55.471001"
+       x="-61.150043"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="55.471001"
+         x="-61.150043"
+         id="tspan5994-2-1"
+         sodipodi:role="line">GND</tspan></text>
+    <text
+       transform="matrix(0,-0.9995468,1.0004534,0,0,0)"
+       id="text5996-1-6-2"
+       y="60.731285"
+       x="-61.338703"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="60.731285"
+         x="-61.338703"
+         id="tspan5994-2-1-9"
+         sodipodi:role="line">DI 6</tspan></text>
+    <text
+       transform="matrix(0,-0.9995468,1.0004534,0,0,0)"
+       id="text5996-1-6-2-6"
+       y="65.991508"
+       x="-61.338703"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="65.991508"
+         x="-61.338703"
+         id="tspan5994-2-1-9-1"
+         sodipodi:role="line">DI 5</tspan></text>
+    <text
+       transform="matrix(0,-0.9995468,1.0004534,0,0,0)"
+       id="text5996-1-6-2-0"
+       y="71.315407"
+       x="-61.338703"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="71.315407"
+         x="-61.338703"
+         id="tspan5994-2-1-9-6"
+         sodipodi:role="line">DI 4</tspan></text>
+    <text
+       transform="matrix(0,-0.9995468,1.0004534,0,0,0)"
+       id="text5996-1-6-2-3"
+       y="76.512077"
+       x="-61.338703"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="76.512077"
+         x="-61.338703"
+         id="tspan5994-2-1-9-2"
+         sodipodi:role="line">DI 3</tspan></text>
+    <text
+       transform="matrix(0,-0.9995468,1.0004534,0,0,0)"
+       id="text5996-1-6-2-06"
+       y="81.835915"
+       x="-61.338703"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="81.835915"
+         x="-61.338703"
+         id="tspan5994-2-1-9-15"
+         sodipodi:role="line">DI 2</tspan></text>
+    <text
+       transform="matrix(0,-0.9995468,1.0004534,0,0,0)"
+       id="text5996-1-6-2-5"
+       y="87.096199"
+       x="-61.338703"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="87.096199"
+         x="-61.338703"
+         id="tspan5994-2-1-9-4"
+         sodipodi:role="line">DI 1</tspan></text>
+    <text
+       transform="scale(1.0004534,0.9995468)"
+       id="text5996-1-7"
+       y="32.280521"
+       x="89.79763"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="32.280521"
+         x="89.79763"
+         id="tspan5994-2-6"
+         sodipodi:role="line">STAT</tspan></text>
+    <text
+       transform="scale(1.0004534,0.9995468)"
+       id="text5996-1-5"
+       y="37.056278"
+       x="89.707695"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.49275px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="37.056278"
+         x="89.707695"
+         id="tspan5994-2-69"
+         sodipodi:role="line">ERR</tspan></text>
+    <text
+       transform="scale(1.0004534,0.9995468)"
+       id="text5996-1-9"
+       y="151.02803"
+       x="107.89603"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.98551px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="151.02803"
+         x="107.89603"
+         id="tspan5994-2-3"
+         sodipodi:role="line">V1</tspan></text>
+    <text
+       transform="scale(1.0004534,0.9995468)"
+       id="text5996-1-9-3"
+       y="151.02803"
+       x="88.873055"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.98551px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="151.02803"
+         x="88.873055"
+         id="tspan5994-2-3-4"
+         sodipodi:role="line">V2</tspan></text>
+    <text
+       transform="scale(1.0004534,0.9995468)"
+       id="text5996-1-9-6"
+       y="150.90079"
+       x="31.527626"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.98551px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="150.90079"
+         x="31.527626"
+         id="tspan5994-2-3-1"
+         sodipodi:role="line">V3</tspan></text>
+    <text
+       transform="scale(1.0004534,0.9995468)"
+       id="text5996-1-9-5"
+       y="151.02803"
+       x="12.272057"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.98551px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="151.02803"
+         x="12.272057"
+         id="tspan5994-2-3-6"
+         sodipodi:role="line">V4</tspan></text>
+    <ellipse
+       ry="1.7908937"
+       rx="1.7892708"
+       transform="matrix(0,-1,-1,0,0,0)"
+       cy="-105.46854"
+       cx="-30.631216"
+       id="path5998-9"
+       style="display:inline;opacity:1;fill:#c83737;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.70874995;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <ellipse
+       ry="1.7908937"
+       rx="1.7892708"
+       transform="matrix(0,-1,-1,0,0,0)"
+       cy="-105.46854"
+       cx="-35.402599"
+       id="path5998-2"
+       style="display:inline;opacity:1;fill:#c83737;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.70874995;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       ry="0"
+       y="40.433979"
+       x="53.306404"
+       height="2.6249983"
+       width="2.6249983"
+       id="rect1210"
+       style="opacity:1;fill:#000306;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.91800004;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       ry="0"
+       y="40.433979"
+       x="63.852184"
+       height="2.6249983"
+       width="2.6249983"
+       id="rect1210-1"
+       style="opacity:1;fill:#000306;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.91799998;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       ry="0"
+       y="40.433979"
+       x="69.125069"
+       height="2.6249983"
+       width="2.6249983"
+       id="rect1210-9"
+       style="opacity:1;fill:#000306;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.91799998;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       ry="0"
+       y="40.433979"
+       x="74.397957"
+       height="2.6249983"
+       width="2.6249983"
+       id="rect1210-6"
+       style="opacity:1;fill:#000306;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.91799998;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       ry="0"
+       y="40.433979"
+       x="79.670845"
+       height="2.6249983"
+       width="2.6249983"
+       id="rect1210-93"
+       style="opacity:1;fill:#000306;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.91799998;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       ry="0"
+       y="40.433979"
+       x="84.943733"
+       height="2.6249983"
+       width="2.6249983"
+       id="rect1210-3"
+       style="opacity:1;fill:#000306;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.91799998;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       ry="0"
+       y="40.433979"
+       x="58.579296"
+       height="2.6249983"
+       width="2.6249983"
+       id="rect1210-8"
+       style="opacity:1;fill:#000306;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.91799998;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="cccc"
+       inkscape:connector-curvature="0"
+       id="path1517"
+       d="m 54.187794,156.3152 0.04547,-15.59055 h 19.067838 l -2e-6,15.59055"
+       style="fill:none;fill-rule:evenodd;stroke:#808080;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.75, 0.75;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="ccccc"
+       inkscape:connector-curvature="0"
+       id="path1517-9"
+       d="M 54.233266,140.72465 H 35.80807 V 45.764027 h 18.810596 l 2.38e-4,-4.592"
+       style="fill:none;fill-rule:evenodd;stroke:#808080;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.74999998, 0.74999998;stroke-dashoffset:0;stroke-opacity:1" />
+    <text
+       transform="scale(1.0004534,0.9995468)"
+       id="text5996-1-9-1"
+       y="151.02803"
+       x="71.171013"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.98551px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="151.02803"
+         x="71.171013"
+         id="tspan5994-2-3-7"
+         sodipodi:role="line">I1</tspan></text>
+    <text
+       transform="scale(1.0004534,0.9995468)"
+       id="text5996-1-9-2"
+       y="151.02803"
+       x="52.073067"
+       style="font-style:normal;font-weight:normal;font-size:6.73913px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.98551px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="151.02803"
+         x="52.073067"
+         id="tspan5994-2-3-2"
+         sodipodi:role="line">I2</tspan></text>
+  </g>
+  <g
+     id="g2048"
+     transform="translate(290.9056,-0.37500022)">
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-1"
+       d="m 59.527558,156.6902 v 14.17323"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-4"
+       d="m 53.858266,156.6902 v 14.17323"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       transform="matrix(0,-1.0004534,0.9995468,0,0,0)"
+       id="text5996-1-9-2-9"
+       y="65.22641"
+       x="-166.53595"
+       style="font-style:normal;font-weight:normal;font-size:8px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="65.22641"
+         x="-166.53595"
+         id="tspan5994-2-3-2-8"
+         sodipodi:role="line">HI</tspan></text>
+    <text
+       transform="matrix(0,-1.0004534,0.9995468,0,0,0)"
+       id="text5996-1-9-2-9-8"
+       y="52.464722"
+       x="-166.53595"
+       style="font-style:normal;font-weight:normal;font-size:8px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="52.464722"
+         x="-166.53595"
+         id="tspan5994-2-3-2-8-2"
+         sodipodi:role="line">LO</tspan></text>
+  </g>
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 328.38612,156.3152 v 14.17323"
+     id="path1476-4-7-1"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cc" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 385.72463,156.3152 v 14.17323"
+     id="path1476-4-7-3"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cc" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 404.83744,156.3152 v 14.17323"
+     id="path1476-4-7-2"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cc" />
+  <g
+     style="fill-rule:evenodd"
+     id="g2048-0"
+     transform="translate(310.01847,-0.37499813)">
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-1-5"
+       d="m 59.527558,156.6902 v 14.17323"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-4-5"
+       d="m 53.858266,156.6902 v 14.17323"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       transform="matrix(0,-1.0004534,0.9995468,0,0,0)"
+       id="text5996-1-9-2-9-2"
+       y="65.22641"
+       x="-166.53595"
+       style="font-style:normal;font-weight:normal;font-size:8px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="65.22641"
+         x="-166.53595"
+         id="tspan5994-2-3-2-8-9"
+         sodipodi:role="line">HI</tspan></text>
+    <text
+       transform="matrix(0,-1.0004534,0.9995468,0,0,0)"
+       id="text5996-1-9-2-9-8-0"
+       y="52.464722"
+       x="-166.53595"
+       style="font-style:normal;font-weight:normal;font-size:8px;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6px;line-height:18.75;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';stroke-width:0.75px"
+         y="52.464722"
+         x="-166.53595"
+         id="tspan5994-2-3-2-8-2-2"
+         sodipodi:role="line">LO</tspan></text>
+  </g>
+  <g
+     id="g1702"
+     transform="translate(226.79665,28.346487)">
+    <text
+       id="text1557"
+       y="54.267963"
+       x="-188.12894"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;line-height:1.2em;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:9px;text-align:start;text-anchor:start;stroke-width:0.75px"
+         y="54.267963"
+         x="-188.12894"
+         id="tspan1555"
+         sodipodi:role="line">VCC</tspan></text>
+    <text
+       id="text1561"
+       y="116.63017"
+       x="-188.12894"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;line-height:1.2em;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:9px;text-align:start;text-anchor:start;stroke-width:0.75px"
+         y="116.63017"
+         x="-188.12894"
+         id="tspan1559"
+         sodipodi:role="line">GND</tspan></text>
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-4-7-50"
+       d="M -190.96358,42.929381 V 57.10261"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-4-7-50-7"
+       d="m -190.96358,106.70891 v 14.17323"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <rect
+       style="display:inline;overflow:visible;visibility:visible;fill:#c7deb2;fill-opacity:1;fill-rule:nonzero;stroke:#628c3c;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none"
+       height="49.6063"
+       width="70.866142"
+       y="57.102608"
+       x="-226.39665"
+       id="rect5606-1" />
+    <text
+       id="text1553"
+       y="78.473335"
+       x="-191.50557"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:1.2em;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-weight:normal;font-size:12px;text-align:center;text-anchor:middle;stroke-width:0.75px"
+         y="78.473335"
+         x="-191.50557"
+         id="tspan1551"
+         sodipodi:role="line">Device A</tspan><tspan
+         style="font-weight:normal;font-size:12px;text-align:center;text-anchor:middle;stroke-width:0.75px"
+         y="92.873337"
+         x="-191.50557"
+         sodipodi:role="line"
+         id="tspan3381">(source)</tspan></text>
+  </g>
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 363.87674,170.48843 1e-5,21.25981 -228.83108,6e-5 -1e-5,-42.51969"
+     id="path1476-4-7-5-80-9-9"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cccc" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:11px;line-height:1.2em;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     x="0.39999634"
+     y="21.669561"
+     id="text2071"><tspan
+       sodipodi:role="line"
+       x="0.39999634"
+       y="21.669561"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:11px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';stroke-width:0.75px"
+       id="tspan2121">Chain of subsystems measurement setup (low-side)</tspan></text>
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#800000;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 385.72463,170.48843 0.1875,42.5197 H 184.83945 L 184.65196,57.102631"
+     id="path1476-4-7-5-80-9-9-1"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#008080;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 350.43316,170.48843 2e-5,13.7658 -116.17491,0.40746 -1e-5,-35.43308"
+     id="path1476-4-7-5-80-9-99"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#d45500;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 369.54603,170.48843 2e-5,35.77563 -333.712982,-0.34253 v -56.69292"
+     id="path1476-4-7-5-80-9"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#808000;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 404.83744,170.48843 5e-5,49.60629 -319.398128,3e-5 V 57.102631"
+     id="path1476-4-7-5-80-9-9-6"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 309.27325,156.31521 v 14.17323"
+     id="path1476-4-7-1-6"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cc" />
+  <g
+     id="g3454"
+     transform="translate(177.16533,-7.0866051)">
+    <text
+       id="text1557-3"
+       y="89.70105"
+       x="-18.025187"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;line-height:1.2em;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:9px;text-align:start;text-anchor:start;stroke-width:0.75px"
+         y="89.70105"
+         x="-18.025187"
+         id="tspan1555-0"
+         sodipodi:role="line">Vout</tspan></text>
+    <text
+       id="text1561-7"
+       y="152.06326"
+       x="-39.28503"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;line-height:1.2em;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:9px;text-align:start;text-anchor:start;stroke-width:0.75px"
+         y="152.06326"
+         x="-39.28503"
+         id="tspan1559-7"
+         sodipodi:role="line">GND</tspan></text>
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-4-7-50-76"
+       d="m -20.859826,78.362471 v 14.17323"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-4-7-50-7-9"
+       d="m -42.11967,142.142 v 14.17323"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <rect
+       style="display:inline;overflow:visible;visibility:visible;fill:#ecafa4;fill-opacity:1;fill-rule:nonzero;stroke:#a63722;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none"
+       height="49.6063"
+       width="70.866135"
+       y="92.535706"
+       x="-77.552734"
+       id="rect5606-0-8" />
+    <text
+       id="text1553-8"
+       y="113.90643"
+       x="-42.116737"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:1.2em;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-weight:normal;font-size:12px;text-align:center;text-anchor:middle;stroke-width:0.75px"
+         y="113.90643"
+         x="-42.116737"
+         id="tspan1551-2"
+         sodipodi:role="line">Device B</tspan><tspan
+         id="tspan3413"
+         style="font-weight:normal;font-size:12px;text-align:center;text-anchor:middle;stroke-width:0.75px"
+         y="128.30643"
+         x="-42.116737"
+         sodipodi:role="line">(converter)</tspan></text>
+    <text
+       id="text1557-3-0"
+       y="89.70105"
+       x="-60.544868"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;line-height:1.2em;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:9px;text-align:start;text-anchor:start;stroke-width:0.75px"
+         y="89.70105"
+         x="-60.544868"
+         id="tspan1555-0-4"
+         sodipodi:role="line">Vin</tspan></text>
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-4-7-50-76-1"
+       d="M -63.37951,78.36247 V 92.535701"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732299;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+  <g
+     style="fill-rule:evenodd"
+     id="g1691"
+     transform="translate(326.00924,155.90553)">
+    <text
+       id="text1557-3-0-0"
+       y="-73.2911"
+       x="-88.916351"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;line-height:1.2em;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:9px;text-align:start;text-anchor:start;stroke-width:0.75px"
+         y="-73.2911"
+         x="-88.916351"
+         id="tspan1555-0-8"
+         sodipodi:role="line">VCC</tspan></text>
+    <text
+       id="text1561-7-9"
+       y="-10.928883"
+       x="-88.916351"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;line-height:1.2em;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:9px;text-align:start;text-anchor:start;stroke-width:0.75px"
+         y="-10.928883"
+         x="-88.916351"
+         id="tspan1559-7-8"
+         sodipodi:role="line">GND</tspan></text>
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-4-7-50-76-8"
+       d="m -91.750987,-84.629673 v 14.17323"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1476-4-7-50-7-9-0"
+       d="M -91.750987,-20.850144 V -6.6769158"
+       style="fill:none;fill-rule:evenodd;stroke:#4d4d4d;stroke-width:1.41732287;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <rect
+       style="display:inline;overflow:visible;visibility:visible;fill:#f1dd9f;fill-opacity:1;fill-rule:nonzero;stroke:#b08a18;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none"
+       height="49.6063"
+       width="70.866142"
+       y="-70.456444"
+       x="-127.18405"
+       id="rect5606-2-2" />
+    <text
+       id="text1553-8-1"
+       y="-49.085716"
+       x="-91.748047"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:1.2em;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-weight:normal;font-size:12px;text-align:center;text-anchor:middle;stroke-width:0.75px"
+         y="-49.085716"
+         x="-91.748047"
+         id="tspan1551-2-9"
+         sodipodi:role="line">Device C</tspan><tspan
+         style="font-weight:normal;font-size:12px;text-align:center;text-anchor:middle;stroke-width:0.75px"
+         y="-34.685715"
+         x="-91.748047"
+         sodipodi:role="line"
+         id="tspan3439">(consumer)</tspan></text>
+  </g>
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#800000;stroke-width:1.41732299;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 234.25825,71.275866 V 57.102638 h -77.95274 v 14.173228"
+     id="path1476-4-7-5-80-9-9-1-4"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#808000;stroke-width:1.41732299;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 113.78582,71.275866 V 57.102638 H 35.833074 v 14.173228"
+     id="path1476-4-7-5-80-9-9-6-8"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="cccc" />
+  <circle
+     style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.56692916;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     id="path1533-7"
+     cx="85.439362"
+     cy="57.102619"
+     r="1.417323" />
+  <circle
+     style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.56692916;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     id="path1533-0"
+     cx="184.65196"
+     cy="57.102619"
+     r="1.417323" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#d45500;stroke-width:1.41750002;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:2.83500009, 1.41750005;stroke-dashoffset:0;stroke-opacity:1"
+     d="m 328.38612,170.48843 0,28.34646 -285.46643,3e-5 0,-42.51969 h -7.086614"
+     id="path1476-4-7-5-80-9-9-6-2"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="ccccc" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#008080;stroke-width:1.41750002;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:2.83500013, 1.41750007;stroke-dashoffset:0;stroke-opacity:1"
+     d="m 309.27325,170.48844 0,7.08661 -67.92837,2e-5 0,-21.25984 h -7.08661"
+     id="path1476-4-7-5-80-9-9-6-2-7"
+     inkscape:connector-curvature="0"
+     sodipodi:nodetypes="ccccc" />
+  <circle
+     style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.56692916;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     id="path1533-6"
+     cx="234.25827"
+     cy="156.31522"
+     r="1.4173229" />
+  <text
+     id="text1532"
+     y="173.32312"
+     x="230.00629"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:1.2em;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans';text-align:end;letter-spacing:0px;word-spacing:0px;text-anchor:end;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:end;text-anchor:end;fill:#008080;stroke-width:0.75px"
+       y="173.32312"
+       x="230.00629"
+       id="tspan1530"
+       sodipodi:role="line">I2</tspan></text>
+  <path
+     style="fill:#008080;fill-rule:evenodd;stroke:#008080;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     d="m 231.4236,166.62781 2.83465,7.08661 2.83464,-7.08661 z"
+     id="path1513"
+     inkscape:connector-curvature="0" />
+  <text
+     id="text1532-92"
+     y="157.73257"
+     x="230.00629"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:1.2em;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans';text-align:end;letter-spacing:0px;word-spacing:0px;text-anchor:end;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:end;text-anchor:end;fill:#008080;stroke-width:0.75px"
+       y="157.73257"
+       x="230.00629"
+       id="tspan1530-2"
+       sodipodi:role="line">V4</tspan></text>
+  <circle
+     style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.56692916;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     id="path1533-6-7"
+     cx="35.833076"
+     cy="156.31522"
+     r="1.4173229" />
+  <text
+     id="text1532-1"
+     y="173.3231"
+     x="31.581095"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:1.2em;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans';text-align:end;letter-spacing:0px;word-spacing:0px;text-anchor:end;fill:#d45500;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:end;text-anchor:end;fill:#d45500;stroke:none;stroke-width:0.75px"
+       y="173.3231"
+       x="31.581095"
+       id="tspan1530-1"
+       sodipodi:role="line">I1</tspan></text>
+  <path
+     style="fill:#d45500;fill-rule:evenodd;stroke:#d45500;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     d="m 32.998413,166.62781 2.834649,7.08661 2.834641,-7.08661 z"
+     id="path1513-5"
+     inkscape:connector-curvature="0" />
+  <text
+     id="text1532-92-9"
+     y="157.73256"
+     x="31.581095"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:1.2em;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans';text-align:end;letter-spacing:0px;word-spacing:0px;text-anchor:end;fill:#d45500;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:end;text-anchor:end;fill:#d45500;stroke:none;stroke-width:0.75px"
+       y="157.73256"
+       x="31.581095"
+       id="tspan1530-2-7"
+       sodipodi:role="line">V3</tspan></text>
+  <text
+     id="text1532-9-8-9"
+     y="54.267979"
+     x="78.35276"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:1.2em;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#d45500;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:start;text-anchor:start;fill:#808000;stroke-width:0.75px"
+       y="54.267979"
+       x="78.35276"
+       id="tspan1530-4-2-9"
+       sodipodi:role="line">V1</tspan></text>
+  <text
+     id="text1532-9-8-9-5"
+     y="54.267979"
+     x="177.56535"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;line-height:1.2em;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#800000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:start;text-anchor:start;fill:#800000;stroke-width:0.75px"
+       y="54.267979"
+       x="177.56535"
+       id="tspan1530-4-2-9-6"
+       sodipodi:role="line">V2</tspan></text>
+  <image
+     width="52.628033"
+     height="19.077662"
+     preserveAspectRatio="none"
+     xlink:href="data:image/png;base64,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 /8amresuzP87AAAAAElFTkSuQmCC "
+     id="image180"
+     x="330.73859"
+     y="96.153526"
+     style="fill-rule:evenodd;stroke-width:2.9927" />
+</svg>

@@ -126,4 +126,4 @@ The RocketLogger also features a hardware button to start and stop continuous me
 
 The location of the hardware START/STOP button and the STATUS LED on the RocketLogger:
 
-![RocketLogger Hardware Interface](figures/rocketlogger_hardware_interface.png)
+![RocketLogger Hardware Interface](figures/rocketlogger_hardware_interface.svg)

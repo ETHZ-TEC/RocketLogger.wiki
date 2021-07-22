@@ -47,7 +47,7 @@ To circumvent problems related this this, we recommend the use of Ethernet conne
 The power measurement of a single consumer is straight forward. The current LO terminal (internal ground reference) of the current channel is connected on the consumer side: for the low-side measurement (recommended) to the circuit ground (`GND`) as shown on the left for *Device A*. When performing high-side measurements it is connected to the supply of the circuit (`VCC`) as shown on the left for *Device B*. The current HI terminal is connected to the supply voltage `Vsup` or ground `GND` of the power supply, for high- and low-side measurements, respectively.
 The single ended voltage input is connected to the other supply connection to measure the circuits exact voltage supply, which is referenced to the RocketLogger internal ground, i.e. the current channel's LO terminal.
 
-![Single channel power measurement](figures/measurement_setup_single.png)
+![Single channel power measurement](figures/measurement_setup_single.svg)
 
 In post-processing the (merged) current and voltage channels are multiplied component wise to calculate the circuit's power consumption.
 The above shown low low-side measurement setup results in current `I2` output that has reverse polarity. When calculating the power consumption the component wise multiplication results have to be multiplied by -1.
@@ -65,12 +65,12 @@ If the circuits share the same power supply or use non-isolated power supplies, 
 
 For split current measurement of internally or externally connected subsystems the single circuit measurement is repeated on both current channels. However, because of the shared `GND` (or `VCC`) connection on the rocketlogger side, only one of the current LO terminals is connected to the power supply side. A low-side measurement setup is recommended due to its flexibility and support for independent supply voltages for each of the subsystems. In this setup (only) one of the LO terminals is connected to the *common ground* of both systems. The HI terminals are connected to the `GND` of the corresponding subsystems.
 
-![Parallel power measurement low-side](figures/measurement_setup_split_low.png)
+![Parallel power measurement low-side](figures/measurement_setup_split_low.svg)
 
 However, a low side measurement setup can be difficult for fixed hardware designs as often a shared ground plane is used. In this case a high-side measurement setup for subsystems with equal supply voltage can be used.
 In the high-side measurement setup one of the current LO terminal is connected to the *common supply voltage* `Vsup`. The HI terminals are connected to the `VCC` of the corresponding subsystems.
 
-![Parallel power measurement high-side](figures/measurement_setup_split_high.png)
+![Parallel power measurement high-side](figures/measurement_setup_split_high.svg)
 
 For both measurement setups a minimal drop across the current channels is expected (see [datasheet](datasheet.md)). When measureing only small currents, one might neglect this impact and measure only the total supply voltage of the subsystems (`V1`, and `V2` for low-side setup). For highest accuracy, it is however recommended to measure in addition the voltage drops across the current channels using two additional voltage channels (`V3` and `V4` in the setups above). In the analysis one will use the difference of the total voltage and the individual voltage drop to get the exact subsystem supply voltage.
 
@@ -81,7 +81,7 @@ To measure the power flow in a typical energy harvesting system one has to deal 
 To measure the current flow in this subsystem with typically different voltage levels in each subsystem, a low-side measurement setup is required. To avoid any ground loops invalidating the measurement the `GND` of the intermediate converter subsystem has to be connected the one of the LO terminals. The current HI terminals are connected to the `GND` of the source and the consumer circuit's `GND`. The corresponding two voltage levels on the source and application side are also recorded to complete the power measurement.
 Again, it is recommended to measure the voltage drops across the current channels using two additional voltage channels for highest current measurement accuracy (`V3` and `V4` in the diagram).
 
-![Chain of subsystem power measurement](figures/measurement_setup_chain.png)
+![Chain of subsystem power measurement](figures/measurement_setup_chain.svg)
 
 Due to reversed polarity, the sign of the source current channel (`I1`) has to be inverted in post processing for correct current flow calculations from source to consumer.
 
@@ -105,10 +105,11 @@ For other issues regarding the measurement setup, we refer you to the freely ava
 
 ### Simplified Current Channel Diagram
 
-![Current Channel Diagram](figures/current_channel_diagram_min.png)
+![Current Channel Diagram](figures/current_channel_diagram_min.svg)
+
 
 ### Simplified Voltage Channel Diagram
 
-![Voltage Channel Diagram](figures/voltage_channel_diagram_min.png)
+![Voltage Channel Diagram](figures/voltage_channel_diagram_min.svg)
 
 For more detailed circuit info we refer you to the [design data](design-data).
