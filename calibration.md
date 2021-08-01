@@ -1,19 +1,16 @@
-Rocketlogger Calibration
-========================
+# RocketLogger Calibration
 
-Requirements
-------------
+## Requirements
 
 * The RocketLogger to calibrate, with [initial hardware tests](hardware-initial-operation) passed and [software installed](software)
 * A Keithley 2450 SMU
 * Two SMU probe cables
 * RocketLogger test leads
 * A 1k resistor for the low current measurements
-* An USB power bank (5V) with 1A+ current rating to decouple SMU and DUT
+* An USB power bank (5V) with 1A+ current rating to decouple SMU and RocketLogger to calibrate
 
 
-Process
--------
+## Process
 
 It is recommended to read through the full procedure and to have a look a the hints below before starting with the measurements.
 
@@ -63,7 +60,7 @@ It is recommended to read through the full procedure and to have a look a the hi
 | *Measure Settings (Menu > Measure > Settings)*                                                                                                 |
 | Measurement Connection      | 2-wire                            | 2-wire                                  | 2-wire                             |
 | Voltage Range               | Auto                              | 2 V                                     | 2 V                                |
-| *Mesurement View (Home Button)*                                                                                                                |
+| *Measurement View (Home Button)*                                                                                                               |
 | Current Range               | -                                 | Auto                                    | Auto                               |
 
 
@@ -77,8 +74,7 @@ Download the four measured sweep measurements and run the calibration script in 
 The Matlab calibration functions and the calibration file format is documented in the Wiki: [RocketLogger Matlab Scripts](matlab) and [Calibration File Format](calibration-file-format).
 
 
-Hints
------
+## Hints
 
 * Before triggering the sweep, SMU output has to be on (to avoid noise on the measurement). There should also be a step between the initial measurement and the first calibration level -> set the SMU output to 0 before triggering.
   * Alternatively you can start a sweep and then push the ON/OFF button twice to stop at another level.

@@ -1,6 +1,6 @@
 # Measurement Setups using the RocketLogger
 
-This page describes three typical measurement setups using the RocketLogger and important considerations for setting up your own measurements. For configuration and controlling the actual measurement, checkout the [RocketLogger Measurement Control](measurement-control.md) page.
+This page describes three typical measurement setups using the RocketLogger and important considerations for setting up your own measurements. For configuration and controlling the actual measurement, checkout the [RocketLogger Measurement Control](measurement-control) page.
 
 For your convenience we provide a template that you can use to plan and document your experimental setups: [RocketLogger Measurement Setup Template](files/rocketlogger-measurement-setup-template.pdf)
 
@@ -63,7 +63,7 @@ If the circuits share the same power supply or use non-isolated power supplies, 
 
 ### Split Measurement of Connected Subsystems
 
-For split current measurement of internally or externally connected subsystems the single circuit measurement is repeated on both current channels. However, because of the shared `GND` (or `VCC`) connection on the rocketlogger side, only one of the current LO terminals is connected to the power supply side. A low-side measurement setup is recommended due to its flexibility and support for independent supply voltages for each of the subsystems. In this setup (only) one of the LO terminals is connected to the *common ground* of both systems. The HI terminals are connected to the `GND` of the corresponding subsystems.
+For split current measurement of internally or externally connected subsystems the single circuit measurement is repeated on both current channels. However, because of the shared `GND` (or `VCC`) connection on the RocketLogger side, only one of the current LO terminals is connected to the power supply side. A low-side measurement setup is recommended due to its flexibility and support for independent supply voltages for each of the subsystems. In this setup (only) one of the LO terminals is connected to the *common ground* of both systems. The HI terminals are connected to the `GND` of the corresponding subsystems.
 
 ![Parallel power measurement low-side](figures/measurement_setup_split_low.svg)
 
@@ -72,7 +72,7 @@ In the high-side measurement setup one of the current LO terminal is connected t
 
 ![Parallel power measurement high-side](figures/measurement_setup_split_high.svg)
 
-For both measurement setups a minimal drop across the current channels is expected (see [datasheet](datasheet.md)). When measureing only small currents, one might neglect this impact and measure only the total supply voltage of the subsystems (`V1`, and `V2` for low-side setup). For highest accuracy, it is however recommended to measure in addition the voltage drops across the current channels using two additional voltage channels (`V3` and `V4` in the setups above). In the analysis one will use the difference of the total voltage and the individual voltage drop to get the exact subsystem supply voltage.
+For both measurement setups a minimal drop across the current channels is expected (see [datasheet](datasheet.md)). When measuring only small currents, one might neglect this impact and measure only the total supply voltage of the subsystems (`V1`, and `V2` for low-side setup). For highest accuracy, it is however recommended to measure in addition the voltage drops across the current channels using two additional voltage channels (`V3` and `V4` in the setups above). In the analysis one will use the difference of the total voltage and the individual voltage drop to get the exact subsystem supply voltage.
 
 
 ### Chain of Subsystems Measurement
@@ -112,4 +112,4 @@ For other issues regarding the measurement setup, we refer you to the freely ava
 
 ![Voltage Channel Diagram](figures/voltage_channel_diagram_min.svg)
 
-For more detailed circuit info we refer you to the [design data](design-data).
+For more detailed circuit info we refer you to the [hardware design data](hardware-design-data).

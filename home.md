@@ -36,7 +36,7 @@ How to use the RocketLogger for your measurements.
 
 For the analysis of RocketLogger measurements we provide binary file import support for Python and MATLAB.
 * [Python Support Documentation](https://rocketlogger.ethz.ch/python/) (available from the [Python Package Index](https://pypi.org/project/rocketlogger/))
-* [MATLAB Support Reference](matlab) (to be deprecated in future, see #126)
+* [MATLAB Support Reference](matlab) (deprecated, to be removed, see #11)
 
 **Code Example:** For an extensive data processing example, we refer to our recent [dataset publication](https://doi.org/10.5281/zenodo.3346975). Beside sample data, it includes documented processing scripts that make use of the Python Support Library.
 
@@ -45,7 +45,7 @@ For the analysis of RocketLogger measurements we provide binary file import supp
 
 For everyone interested in the specifics of the RocketLogger hardware:
 * [Initial Operation](hardware-initial-operation)
-* [Design Data](design-data)
+* [Design Data](hardware-design-data)
 * [Datasheet](datasheet)
 * [Parameter Measurement](parameter-measurement)
 * [Hardware Errata](hardware-errata)

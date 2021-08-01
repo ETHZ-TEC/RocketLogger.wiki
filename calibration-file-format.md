@@ -7,7 +7,7 @@ To output the raw measurement data output from the analog-to-digital converters,
 of offset `0` and scale `1.0` is applied during recalibration measurements. 
 
 
-## Calibration File Format
+## Calibration File Format Version 2
 
 The data of the RocketLogger calibration is stored in *little-endian* format and stores the data listed in the table below.
 
@@ -39,27 +39,7 @@ The data of the RocketLogger calibration is stored in *little-endian* format and
 Total file size: 124 bytes
 
 
-## File Format Revisions
-
-1. Calibration file format used for RocketLogger software versions 1.x.
-   
-   *Remarks:*
-   * this unversioned file format is considered version 1 of the format
-
-2. *Additions:*
-   * file header magic number
-   * file format version
-   * file header length
-   * calibration values for `DT` channel, i.e. the PRU sampled time interval between measurement samples
-
-   *Changes:*
-   * sort channel by measured unit
-
-   *Remarks:*
-   * first versioned calibration file format
-
-
-## Legacy Calibration File Format
+## Calibration File Format Version 1
 
 Up to and including RocketLogger versions 1.x the file format detailed below was used. This unversioned format is considered file format version 1.
 All file data is stored in *little-endian* format.
@@ -85,3 +65,24 @@ All file data is stored in *little-endian* format.
 | 0x60    | 8           | V4 Scale        | Scale of channel V4 in 10nV/bit (double)                      |
 
 Total file size: 104 bytes
+
+
+## Calibration File Format Revisions
+
+1. Calibration file format used for RocketLogger software versions 1.x.
+   
+   *Remarks:*
+   * this unversioned file format is considered version 1 of the format
+
+2. *Additions:*
+   * file header magic number
+   * file format version
+   * file header length
+   * calibration values for `DT` channel, i.e. the PRU sampled time interval between measurement samples
+
+   *Changes:*
+   * sort channel by measured unit
+
+   *Remarks:*
+   * first versioned calibration file format
+
