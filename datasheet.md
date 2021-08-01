@@ -82,12 +82,12 @@ Oscilloscope settings: 20 MHz BW, High-Resolution Mode
 
 ### Voltage Channel Frequency Response
 
-![Voltage Channel Frequency Response](figures/frequency_rersponse_v.png)
+![Voltage Channel Frequency Response](figures/frequency_response_voltage.png)
 
 
 ### Current Channel Frequency Response
 
-![Current Channel Frequency Response](figures/frequency_rersponse_i.png)
+![Current Channel Frequency Response](figures/frequency_response_current.png)
 
 
 ## Physical Dimensions
