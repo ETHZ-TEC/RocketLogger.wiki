@@ -5,21 +5,16 @@ The RocketLogger hardware and software proudly serves the power measurements of 
 
 To benefit from RocketLogger software improvements and fixes a dedicated `flocklab`
 branch is maintained by the FlockLab 2 developers within the RocketLogger repository.
-
-The page focuses on adaptations related to the RocketLogger based power measurement
-capabilities that are tracked on the `flocklab` branch. Apart from power measurement,
-FlockLab 2 provides a wide range of additional features for wireless sensor network
-testing and debugging. For a complete list of features we refer you to the official
+The page focuses on adaptations made to the RocketLogger hardware and software to
+adapt it to for the FlockLab 2 observer platform. In addition to power measurement,
+FlockLab 2 provides a wide range of features for wireless sensor network testing
+and debugging. For a complete list of features we refer you to the official
 [FlockLab 2 documentation](https://flocklab.ethz.ch).
 
-
----
-
-**Note:** No official support or documentation for FlockLab 2 is provided
-through the RocketLogger repository. For any FlockLab 2 related questions please
-refer to <https://flocklab.ethz.ch> and get in contact with the maintainers.
-
----
+> **Note:**
+> No official support or documentation for FlockLab 2 is provided via the RocketLogger
+> repository. For any FlockLab 2 related questions please refer to the official project
+> website and <https://flocklab.ethz.ch> to get in contact with the testbed maintainers.
 
 
 ## Hardware Adaptations for FlockLab 2
@@ -46,13 +41,16 @@ tools:
   * minimal library, includes and boot configuration changes
   * remapped PWM device names
   * use of legacy SYSFS interface for GPIO handling, with HW button functionality
-    limited to start/stop measurements
+    limited to start/stop measurements only
 * device-tree adaptations for changed GPIO mapping
 * PRU firmware interfacing with single ADC only (provide 0 data for unavailable channels)
 * addition of two FlockLab 2 specific options to RocketLogger command line interface
   * `--tstart=TIMESTAMP` (short `-t`) -- Unix timestamp of the sampling start for delayed measurement start
   * `--offset=OFFSET` (short `-x`) -- Time correction offset in seconds to apply to the realtime timer values
 * drop web interface capabilities
-* system configuration related changes to default settings
 * customized system configuration and installation scripts
-* installation of additional tools and software is not covered by the branch
+* no support for docker based system software image generation
+
+> **Note:**
+> Installation of additional tools and software is not covered by the installation scripts
+> on the `flocklab` branch, refer to the full setup instructions at <https://flocklab.ethz.ch>.
