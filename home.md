@@ -14,11 +14,11 @@ Where to start:
 Get your RocketLogger ready for the first measurements.
 
 1. [Hardware Initial Operation](hardware-initial-operation)
-2. [RocketLogger Software Installation](software)
+2. [RocketLogger Software Installation](software-installation)
 3. [RocketLogger Calibration](calibration)
 
 From time to time you might want to update the software to install bugfixes and improvements.
-* [Updating the RocketLogger Software](software#software-updates)
+* [Updating the RocketLogger Software](software-installation#software-updates)
 
 
 ## Performing Measurements

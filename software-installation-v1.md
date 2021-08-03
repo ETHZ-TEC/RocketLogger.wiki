@@ -1,5 +1,6 @@
-# Software Installation Guide
+# RocketLogger Software Installation (Version 1.x)
 
+> For the installation of version 2.0.0 and later refer to [Software Installation](software-installation).
 
 ## System Image Setup
 
@@ -43,13 +44,12 @@ ssh -p 2322 -i ~/.ssh/rocketlogger.default_rsa rocketlogger@<host>
 
 After successful login an SSH session starting with `rocketlogger@beaglebone:~$` should be opened.
 
----
 
-_We highly recommend that you replace the standard key with an ssh key generated yourself (replace both files in the `/home/rocketlogger/.ssh/` folder)!_
-
-How to generate your of key is explained in the [SSH Help at Gitlab](https://gitlab.com/help/ssh/README).
-
----
+> **Note:**
+> _We highly recommend that you replace the standard key with an ssh key generated yourself._
+> _To do so, replace both files in the `/home/rocketlogger/.ssh/` folder!_
+>
+> How to generate your of key is explained in the [SSH Help at Gitlab](https://gitlab.com/help/ssh/README).
 
 
 ## RocketLogger Software Installation
