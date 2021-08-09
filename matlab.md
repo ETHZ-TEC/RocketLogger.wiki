@@ -1,17 +1,17 @@
-# RocketLogger Matlab Code
+# RocketLogger Matlab Support
 
----
-**Note:**
-As of RocketLogger version 2.0 the MATLAB support is deprecated and the Python Support Library is recommended instead for data processing.
-
----
+> **Note:**
+> As of RocketLogger version 2.0 the MATLAB support is deprecated and the
+> [RocketLogger Python Support Library](python) is recommended instead
+> for processing measurement data files.
 
 
 ## Data Class (rld)
 
 
 * Read RLD file:`[ obj ] = rld(file_name, decimation_factor)`
-  * For data files >1GB it is highly recommended to decimate the data during reading (Matlab will use a huge amount of memory).
+  * For data files > 1 GB it is highly recommended to decimate the data during
+    reading (Matlab will use a huge amount of memory).
 * Plot channels: `plot(channel, absolute_time, pretty_plot)`
 * Get channel names: `[ names ] = get_channels()`
 * Get channel data: `[ values ] = get_data(channel)`
@@ -42,7 +42,9 @@ data = rld('data.rld', 100);
 % show all sampled channels
 channel_cell = data.get_channels();
 ```
-If the data file is split, use the name of the first file (without `_p#`) and matlab will automatically read in all part-files available. If the entered filename is a part-file, matlab will only read in the specified file.
+If the data file is split, use the name of the first file (without `_p#`) and
+Matlab will automatically read in all part-files available. If the entered
+filename is a part-file, Matlab will only read in the specified file.
 
 
 ### Plotting

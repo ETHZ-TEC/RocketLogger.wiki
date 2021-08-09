@@ -1,0 +1,18 @@
+# RocketLogger Python Support Documentation
+
+
+The RocketLogger Python Support Library code base is documented inline using
+[Sphinx](https://www.sphinx-doc.org) markup.
+
+For automatically generated documentation pages for specific releases of the
+RocketLogger Python Support Library check the table below.
+
+
+| Release       | Documentation Link                                                                        |
+| :-------------| :---------------------------------------------------------------------------------------- |
+| **v2.0.0**    | [Python Support Documentation](https://ethz-tec.github.com/RocketLogger/python/v2.0.0/)   |
+| v1.1.6        | [Python Support Documentation](https://ethz-tec.github.com/RocketLogger/python/v1.1.6/)   |
+| v1.1.5        | [Python Support Documentation](https://ethz-tec.github.com/RocketLogger/python/v1.1.5/)   |
+| v1.1.4        | [Python Support Documentation](https://ethz-tec.github.com/RocketLogger/python/v1.1.4/)   |
+| v1.1          | [Python Support Documentation](https://ethz-tec.github.com/RocketLogger/python/v1.1/)     |
+| v1.0          | [Python Support Documentation](https://ethz-tec.github.com/RocketLogger/python/v1.0/)     |
