@@ -3,18 +3,21 @@
 The RocketLogger offers three options for controlling the system and performing measurements:
 
 1. The fully featured [command line interface tool](#rocketlogger-command-line-interface)
-2. A feature rich [web interface](#rocketlogger-web-interface) for convenient remote control with sample live preview
-3. A [hardware button](#hardware-startstop-button) to start/stop measurements or reset/reboot the RocketLogger device without any network connectivity
+2. A feature rich [web interface](#rocketlogger-web-interface) for convenient
+   remote control with sample live preview
+3. A [hardware button interface](#hardware-button-and-leds) to control the
+   RocketLogger device and measurements without any network connectivity
 
 
 ## RocketLogger Command Line Interface
 
-The RocketLogger command line interface (CLI) offers control over every aspect of the measurements.
+The RocketLogger command line interface (CLI) offers detailed control over measurements.
 
----
-**Note:** the CLI interface changed and is not directly compatible with version 1.x CLI commands. For the list of changes and how to remap version 1.x commands see the [CLI changes summary](#command-line-interface-changes-from-version-1x-to-200).
+> **Note:**
+> the CLI interface changed and is not directly compatible with version 1.x CLI
+> commands. For the list of changes and how to remap version 1.x commands see
+> the [CLI changes summary](#command-line-interface-changes-from-version-1x-to-200).
 
----
 
 ### Basic Usage
 
@@ -24,8 +27,9 @@ The basic CLI command structure is:
 rocketlogger [OPTION...] ACTION
 ```
 
-A detailed list of all available *ACTION* and *OPTION* arguments of the CLI are listed using `rocketlogger --help`.
-The installed program version is identified using `rocketlogger --version`.
+A detailed list of all available *ACTION* and *OPTION* arguments of the CLI are
+listed using `rocketlogger --help`. The installed program version is identified
+using `rocketlogger --version`.
 
 
 ### CLI Actions
@@ -34,8 +38,9 @@ The RocketLogger CLI supports two actions to control measurement sampling:
 * `start` -- Start a new measurement with provided configuration,
 * `stop`  -- Stop measurement running in the background,
 
-and two additional actions for configuration of the measurement parameters and polling the measurement status:
-* `config` -- Display configuration, not starting a new or affecting a running measurement,
+and two additional actions for configuration of the measurement parameters and
+polling the measurement status:
+* `config` -- Display configuration, not starting a new or affecting a ongoing measurements,
 * `status` -- Display the current sampling status.
 
 
@@ -106,11 +111,14 @@ Generic program switches:
 
 ## Command Line Interface Changes from Version 1.x to 2.0.0
 
-This section summarizes all changes introduced with version 2.0.0 compared to the previous version 1.x.
+This section summarizes all changes introduced with version 2.0.0 compared to
+the previous version 1.x.
 
 ### CLI Mode Changes
 
-A overview of all RocketLogger modes available in versions 1.x and how they are to be mapped to the simplified modes in version 2.0.0 for equivalent functionality is given in the following table: below
+A overview of all RocketLogger modes available in versions 1.x and how they are
+to be mapped to the simplified modes in version 2.0.0 for equivalent
+functionality is given in the table below:
 
 | Mode (v1.x)                   | Equivalent Command (v2.0.0)           | Comment               |
 | :---------------------------- | :------------------------------------ | :-------------------- |
@@ -125,7 +133,8 @@ A overview of all RocketLogger modes available in versions 1.x and how they are 
 
 ### CLI Option Changes
 
-The subset of command line options that have changed from version 1.x to version 2.0.0 are summarized in the table below.
+The subset of command line options that have changed from version 1.x to
+version 2.0.0 are summarized in the table below.
 
 | Option (v1.x) | Equivalent Option (v2.0.0)    | Comment                                   |
 | :------------ | :---------------------------- | :---------------------------------------- |
@@ -144,12 +153,14 @@ The subset of command line options that have changed from version 1.x to version
 | N/A           | `--cli`                       | print CLI command for stored configuration    |
 | N/A           | `--json`                      | format status or configuration output as JSON |
 
-All other command line options from version 1.x are also available in version 2.0.0 without changes.
+All other command line options from version 1.x are also available in version
+2.0.0 without changes.
 
 
 ## RocketLogger Web Interface
 
-The RocketLogger web interface enables convenient remote control of the sampling. It consists of the following three parts.
+The RocketLogger web interface enables convenient remote control of the
+sampling. It consists of the following three parts.
 
 ### Status and Control
 
@@ -159,16 +170,22 @@ The RocketLogger web interface enables convenient remote control of the sampling
 
 ### Measurement Configuration
 
-*  Select the configuration for a new measurement
-*  Show configuration of a currently running measurement
-*  Access log and data files
-*  Store/restore a default configuration
-   *  The default configuration is stored on the board and can be used for offline measurements. The RocketLogger daemon will apply this configuration, when triggered with the hardware start/stop button.
-*  Configure data file split
-   *  If file split is enabled and the maximum file size is reached, new files with `_p#.rld` at the end are created (see log file), counting from 1 upwards.
-   *  The first file is not renamed.
-   *  It is recommended (especially for long measurements) to set a maximum file size of some 100 MB to few GB, to improve the performance in Matlab.
-*  Add a comment briefly summarizing your measurement (optional, but highly recommended). This comment is stored in the header of your measurement data file and will help to better identify your measurement data.
+* Select the configuration for a new measurement
+* Show configuration of a currently running measurement
+* Access log and data files
+* Store/restore a default configuration
+  * The default configuration is stored on the board and can be used for
+    offline measurements. The RocketLogger daemon will apply this
+    configuration, when triggered with the hardware start/stop button.
+* Configure data file split
+  * If file split is enabled and the maximum file size is reached, new files
+    with `_p#.rld` suffix are created (see log file), counting from 1 upwards.
+  * The first file is not renamed.
+  * It is recommended (especially for long measurements) to set a maximum file
+    size of some 100 MB to few GB, to improve the performance in Matlab.
+* Add a comment briefly summarizing your measurement (optional, but highly
+  recommended). This comment is stored in the header of your measurement data
+  file and will help to better identify your measurement data.
 
 
 ### Measurement Preview Plots
@@ -191,23 +208,39 @@ Key   | Action
 
 
 
-## Hardware Start/Stop Button
+## Hardware Button and LEDs
 
-The RocketLogger also features a hardware button to start and stop continuous measurements. Depending on the measurement state indicated by the status LED (off: idle, on: measurement running), a new measurement with the stored default settings is started or the currently running measurement stopped. The default configuration used for a new measurement is configurable using the command line or web interface.
+As of version 2.0.0 the RocketLogger support a set of hardware button
+gestures to control the logger:
+* Short press (< 2 sec): stops an ongoing measurement or starts a continuous
+  measurement using the stored default measurement configuration. The default
+  measurement configuration is configured using the command line or the web
+  interface.
+* Long press (> 3 sec): resets the RocketLogger measurement frontend
+* Very long press (> 6 sec): reboots the RocketLogger system
+* Extra long press (> 10 sec): power down the RocketLogger system
 
-The location of the hardware START/STOP button and the STATUS LED on the RocketLogger:
+> RocketLogger versions 1.x support only the short press functionality.
+
+The measurement state is indicated by the status and error LEDs. When idle, the
+status LED is off, when a measurement is ongoing, the status LED is on. The
+error LED indicates an ADC interface issues when active.
+
+The location of the hardware button and the status LEDs on the RocketLogger:
 
 ![RocketLogger Hardware Interface](figures/rocketlogger_hardware_interface.svg)
 
 
-
 ## RocketLogger CLI Version 1.x (Legacy CLI)
 
-Prior to version 2.0.0, the RocketLogger command line interface (CLI) used a different, in-compatible command line interface.
-The documentation of the arguments of his legacy CLI is given below.
+Prior to version 2.0.0, the RocketLogger command line interface (CLI) used a
+different, incompatible command line interface. The documentation of the
+arguments of his legacy CLI is given below.
 
-When using RocketLogger version 2.0.0 or later, refer to the [latest CLI documentation](#rocketlogger-command-line-interface).
-To port existing scripts/interfaces from version 1.x to version 2.0.0, refer to the [CLI changes summary](#command-line-interface-changes-from-version-1x-to-200).
+> When using RocketLogger version 2.0.0 or later, refer to the
+> [latest CLI documentation](#rocketlogger-command-line-interface).
+> To port existing scripts/interfaces from version 1.x to version 2.0.0, refer to
+> the [CLI changes summary](#command-line-interface-changes-from-version-1x-to-200).
 
 ### Basic Usage
 
