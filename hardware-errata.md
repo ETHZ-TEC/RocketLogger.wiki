@@ -22,7 +22,7 @@ Workload on the BeagleBone can generate spikes in measurements.
 
 ### Workaround
 
-Physically cut the following BeableBone connector headers. Please refer to the
+Physically cut the following BeagleBone connector headers. Please refer to the
 schematic, available under [Hardware Design Data](design-data).
 * Header P8: cut two GND pins 01 and 02 (801 and 802 in schematic, page 2)
 * Header P9: cut four GND pins 43 to 46 (943, 944, 945, and 946 in schematic, page 2)
