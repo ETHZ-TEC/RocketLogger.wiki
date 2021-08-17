@@ -48,7 +48,7 @@ After successful login an SSH session starting with `rocketlogger@beaglebone:~$`
 > _We highly recommend that you replace the standard key with an ssh key generated yourself._
 > _To do so, replace both files in the `/home/rocketlogger/.ssh/` folder!_
 >
-> How to generate your of key is explained in the [SSH Help at Gitlab](https://gitlab.com/help/ssh/README).
+> How to generate your of key is explained in the [SSH Help at GitLab](https://gitlab.com/help/ssh/README).
 
 
 ## RocketLogger Software Installation
@@ -88,7 +88,7 @@ Now it is time to perform a calibration of the RocketLogger. To do so follow the
 Updating the software is also straight forward. Backup any important measurement data before updating!
 1. Pull the last revision of the repository
 2. Rebuild and install the [RocketLogger binary](#rocketlogger-binary)
-3. Run the [web interface install script](#webservercontrol-interfacerver) to update the web interface (existing password files can be reused)
+3. Run the [web interface install script](#webservercontrol-interface) to update the web interface (existing password files can be reused)
 4. Reboot
 
 Updates to the system configuration or the device tree overlay are not necessary unless otherwise noted in the [release notes](https://github.com/ETHZ-TEC/RocketLogger/blob/master/CHANGELOG.md). You might need to set a new default measurement configuration if the configuration file structure was updated. Calibration is hardware specific and recalibration not necessary when updating the software only.

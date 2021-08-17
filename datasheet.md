@@ -76,7 +76,7 @@
 
 ### Transient Burden Voltage
 
-![Transiet Burden Voltage](figures/range_switching_burden_voltage.png)
+![Transient Burden Voltage](figures/range_switching_burden_voltage.png)
 Oscilloscope settings: 20 MHz BW, High-Resolution Mode
 
 

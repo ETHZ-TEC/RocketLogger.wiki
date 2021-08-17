@@ -1,12 +1,17 @@
 # RocketLogger Wiki
 
 
-Welcome to the official RocketLogger Wiki, your information source for building, configuring, using and extending the RocketLogger platform.
+Welcome to the RocketLogger wiki pages, your primary information source on
+installing, configuring, using and extending the RocketLogger platform.
 
 Where to start:
-* If you have just received your RocketLogger cape from the factory, start with the [Initial Setup](#initial-setup).
-* Did you get a calibrated RocketLogger device? Head to [Performing Measurements](#performing-measurements) to start your first measurement.
-* In case you want to process RocketLogger data from someone else, the [Python and MATLAB support](#measurement-data-processing) will be useful.
+* To get started with a RocketLogger cape fresh from the factory, start with
+  the [Initial Setup](#initial-setup).
+* For setting up an already assembled RocketLogger, proceed to the second
+  step, the [Software Installation](#initial-setup).
+* When having a fully calibrated RocketLogger device, head to [Performing Measurements](#performing-measurements) to start your first measurement.
+* The post processing of RocketLogger measurements is best done using the
+  feature-rich [data processing support](#measurement-data-processing).
 
 
 ## Initial Setup
@@ -18,7 +23,8 @@ Get your RocketLogger ready for the first measurements.
 3. [RocketLogger Calibration](calibration)
 
 From time to time you might want to update the software to install bugfixes and improvements.
-* [Updating the RocketLogger Software](software-installation#software-updates)
+* [Upgrade to RocketLogger Version 2.0.0](upgrade-v2)
+* [Update the RocketLogger Software](software-installation#software-updates)
 
 
 ## Performing Measurements

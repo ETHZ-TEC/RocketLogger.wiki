@@ -176,7 +176,7 @@ any SD card with [FAT32][] file system covering the entire SD card:
    * `list disk` - lists all available disks. Identify the disk number of the
      SD card to format using the shown output -- the disk size column helps
      identifying the correct disk.
-   * `select disk N`, where `N` refers to the disk number identiefied in the
+   * `select disk N`, where `N` refers to the disk number identified in the
      in the previous step - selects the SD card disk for the steps following.
    * `clean` - erases the SD card contents (irrecoverably)
    * `create partition primary` - creates a new primary partition covering the
@@ -193,7 +193,7 @@ any SD card with [FAT32][] file system covering the entire SD card:
 > _It is highly recommend to replace the standard key with a self generated ssh key._
 > _To do so, replace both files in the `/home/rocketlogger/.ssh/` folder!_
 >
-> How to generate your of key is explained in the [SSH Help at Gitlab](https://gitlab.com/help/ssh/README).
+> How to generate your of key is explained in the [SSH Help at GitLab](https://gitlab.com/help/ssh/README).
 
 
 After the RocketLogger installation you will only be able to login as `rocketlogger`
