@@ -58,7 +58,7 @@ that are divided into three sections.
      instructions follow [Steps #0.B to #0.F][beaglebone] of the official
      BeagleBone getting started documentation.
 
-### Flashing the RocketLogger System
+### Flash the RocketLogger System
 4. Insert the SD card into the (powered-down) RocketLogger.
 5. Power up the RocketLogger by inserting the micro USB power supply.
    > When installing to a BeagleBone Black: make sure to press the USER/BOOT
@@ -88,12 +88,43 @@ that are divided into three sections.
 
 ## Install on Official BeagleBone Image
 
-> :construction: _This section is still under construction!_
-> 
-> For now refer to the still closely related instructions under
-> [Software Installation (Version 1.x)](software-installation-v1) and the final
-> steps in section [Finalize RocketLogger System](#finalize-rocketlogger-system).
+> The recommended and most straight-forward way to install the RocketLogger
+> software is flashing the prebuilt [RocketLogger system flasher image](#install-prebuilt-system-image)
+> provided with every RocketLogger release (starting with version 2.0.0).
 
+To install the RocketLogger software on top of an official BeagleBone system image
+follow the installation steps below that are divided into four sections.
+
+
+### Prepare the BeagleBone SD Card
+
+1. Clone the RocketLogger git repository from <https://github.com/ETHZ-TEC/RocketLogger>
+   and change to the `software/system` folder for the following steps.
+2. Download and verify the BeagleBone Debian image using the `get_image.sh` script.
+3. Flash the downloaded BeagleBone image to the SD card using the
+   [`flash_system.sh`][flash_image.sh] script. The command line arguments are
+   detailed in the comments section at the beginning of that script.
+
+### Flash the BeagleBone System
+4. Flash the BeagleBone image using the prepared SD card by following the steps
+   described in section [Flash the RocketLogger System](#flash-the-rocketlogger-system).
+5. Once the flashing procedure has completed, remove the SD card and reboot the
+   RocketLogger by removing and re-plugging the micro USB power supply.
+
+### Install the RocketLogger System
+6. Start the system installation by executing the `remote_setup.sh` from within
+   the repository's `software/system` folder. The script requires a mandatory
+   argument specifying host to initialize and an optional hostname to configure.
+   The remote setup script requires manual input for logging into the system:
+   * To start the initial system reconfiguration, the BeagleBone image default
+     password `temppwd` will be asked several times.
+   * The software installation step after system reconfiguration will ask for
+     the default RocketLogger password for the rocketlogger user: `beaglebone`.
+7. Wait for the setup to complete and the BeagleBone to shut down
+
+### Finalize Remote System Setup
+8. Complete the system setup by following the final steps in the
+   [Finalize RocketLogger System](#finalize-rocketlogger-system) section above.
 
 
 ## RocketLogger Data SD Card
