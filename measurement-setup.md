@@ -2,8 +2,6 @@
 
 This page describes three typical measurement setups using the RocketLogger and important considerations for setting up your own measurements. For configuration and controlling the actual measurement, checkout the [RocketLogger Measurement Control](measurement-control) page.
 
-For your convenience we provide a template that you can use to plan and document your experimental setups: [RocketLogger Measurement Setup Template](files/rocketlogger-measurement-setup-template.pdf)
-
 
 ## Important Measurement Considerations
 
