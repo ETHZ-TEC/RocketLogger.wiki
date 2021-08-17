@@ -79,6 +79,8 @@ that are divided into three sections.
    how to set it up manually, refer to the section [RocketLogger Data SD Card](#rocketlogger-data-sd-card).
 9. Insert the prepared RocketLogger data SD card and power up the RocketLogger
    to complete the software installation.
+10. For security reasons, consider updating the [default login configuration](#rocketlogger-ssh-configuration).
+
 
 > Before using the RocketLogger for power measurement you should perform a
 > calibration by following the instruction under [Calibration](calibration).
@@ -154,6 +156,38 @@ any SD card with [FAT32][] file system covering the entire SD card:
    folder structure of the RocketLogger Data SD card.
 
 
+## RocketLogger SSH Configuration
+
+> **Note:**
+> _It is highly recommend to replace the standard key with a self generated ssh key._
+> _To do so, replace both files in the `/home/rocketlogger/.ssh/` folder!_
+>
+> How to generate your of key is explained in the [SSH Help at Gitlab](https://gitlab.com/help/ssh/README).
+
+
+After the RocketLogger installation you will only be able to login as `rocketlogger`
+user using the default ssh key. The user password is only useful for gaining root
+privileges once logged in (using `sudo`). Password only and root logins are blocked.
+The required settings are summarized in the table below.
+
+`<host>` refers to the RocketLogger's IP address or hostname.
+
+| Setting           | RocketLogger default  |  SSH flag             |
+| ----------------- | --------------------- | --------------------- |
+| ssh port          | 2322                  | `-p 2322`             |
+| private key       | [rocketlogger.default_rsa][rocketlogger.default_rsa] | `-i rocketlogger.default_rsa` |
+| username          | rocketlogger          | `rocketlogger@<host>` |
+| user password     | beaglebone            | not used for login    |
+
+
+The full ssh login command for the RocketLogger configuration is:
+```
+ssh -p 2322 -i ~/.ssh/rocketlogger.default_rsa rocketlogger@<host>
+```
+
+After successful login an SSH session starting with `rocketlogger@beaglebone:~$` should be opened.
+
+
 ## Troubleshooting Installation
 
 1. *The BeagleBone does not boot from SD card.*
@@ -181,6 +215,7 @@ any SD card with [FAT32][] file system covering the entire SD card:
 [flash_image.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/flash_image.sh
 [prepare_sdcard.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/prepare_sdcard.sh
 [readme-image-patching]: https://github.com/ETHZ-TEC/RocketLogger/tree/release-2.0.0/software/system#readme
+[rocketlogger.default_rsa]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/setup/user/rocketlogger.default_rsa
 
 [beaglebone]: https://beagleboard.org/getting-started#update
 [balenaEtcher]: https://www.balena.io/etcher/

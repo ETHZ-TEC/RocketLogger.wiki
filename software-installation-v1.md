@@ -31,8 +31,7 @@ The required settings are summarized in the table below.
 | Setting        | RocketLogger config |  SSH flag |
 | -------------- | ------------------- | --------- |
 | ssh port       | 2322                | `-p 2322` |
-| private key    | [rocketlogger.default_rsa](files/rocketlogger.default_rsa) | `-i rocketlogger.default_rsa` |
-| key passphrase | [show passphrase](files/pk-passphrase.txt) | prompted for at login |
+| private key    | [rocketlogger.default_rsa][rocketlogger.default_rsa] | `-i rocketlogger.default_rsa` |
 | username       | rocketlogger        | `rocketlogger@<host>` |
 | user password  | beaglebone          | not used for login |
 
@@ -93,3 +92,7 @@ Updating the software is also straight forward. Backup any important measurement
 4. Reboot
 
 Updates to the system configuration or the device tree overlay are not necessary unless otherwise noted in the [release notes](https://github.com/ETHZ-TEC/RocketLogger/blob/master/CHANGELOG.md). You might need to set a new default measurement configuration if the configuration file structure was updated. Calibration is hardware specific and recalibration not necessary when updating the software only.
+
+
+
+[rocketlogger.default_rsa]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/setup/user/rocketlogger.default_rsa
