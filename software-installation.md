@@ -151,7 +151,7 @@ with the following folder structure:
 To set up a RocketLogger Data SD card from your favorite operating system:
 1. Format the SD card with an [ext3][], [ext4][] or [FAT32][] file system
 2. Mount the file system and create a `rocketlogger` folder, and within the
-   `rocketlogger` folder create tow additional `config` and `data` subfolders.
+   `rocketlogger` folder create the three subfolders: `config`, `data` and `log`.
 3. For Linux file systems provide write access to the `rocketlogger` folder
    to all users, e.g. by executing
    ```bash
