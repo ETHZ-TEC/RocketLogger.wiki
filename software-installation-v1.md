@@ -53,13 +53,13 @@ After successful login, an SSH session starting with `rocketlogger@beaglebone:~$
 
 ## RocketLogger Software Installation
 
-Log into an SSH session as described above. Make sure you have a copy of the rocketlogger repository by cloning (or pulling the latest) the repository: `git clone https://github.com/ETHZ-TEC/RocketLogger.git`.
+Log into an SSH session as described above. Make sure you have a copy of the RocketLogger repository by cloning (or pulling the latest version of) the repository: `git clone https://github.com/ETHZ-TEC/RocketLogger.git`.
  
 
 ### Device Tree Overlay
 
 1. Change to the subfolder `software/device_tree_overlay`
-2. Compile and install device tree overlay: `make` and `sudo make install`
+2. Compile and install the device tree overlay: `make` and `sudo make install`
 
 
 ### RocketLogger Binary
@@ -69,30 +69,26 @@ Log into an SSH session as described above. Make sure you have a copy of the roc
 3. Reboot to apply all changes
 
 
-### Webserver/Control Interface
+### Webserver / Control Interface
 
-This component is optional, but highly recommended for convenient device control.
+This component is optional, but highly recommended for convenient device control:
 1. Change to the subfolder `software/webserver`
 2. Run `sudo ./setup_web.sh`
-3. Create password file using the command `htpasswd -c /home/rocketlogger/.htpasswd "username"`. Remember the set password, you will use it later to login to the web interface.
+3. Create a password file using the command `htpasswd -c /home/rocketlogger/.htpasswd "username"`. Remember the set password, as you will use it later to login to the web interface.
 
 
 ### Calibration
 
-Now it is time to perform a calibration of the RocketLogger. To do so follow the [Calibration Guide](calibration). If reinstalling a device with existing calibration, the calibration files can be reused.
+Now, it is time to perform a calibration of the RocketLogger. To do so, follow the [Calibration Guide](calibration). If you are reinstalling a device with existing calibration, the calibration files can be reused.
 
 
 
 ## Software Updates
 
-Updating the software is also straight forward. Backup any important measurement data before updating!
+Updating the software is also straight forward. Be sure to backup any important measurement data before updating!
 1. Pull the last revision of the repository
 2. Rebuild and install the [RocketLogger binary](#rocketlogger-binary)
 3. Run the [web interface install script](#webservercontrol-interface) to update the web interface (existing password files can be reused)
 4. Reboot
 
 Updates to the system configuration or the device tree overlay are not necessary unless otherwise noted in the [release notes](https://github.com/ETHZ-TEC/RocketLogger/blob/master/CHANGELOG.md). You might need to set a new default measurement configuration if the configuration file structure was updated. Calibration is hardware specific and recalibration not necessary when updating the software only.
-
-
-
-[rocketlogger.default_rsa]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/setup/user/rocketlogger.default_rsa
