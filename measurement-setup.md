@@ -42,7 +42,7 @@ To circumvent problems related this this, we recommend the use of Ethernet conne
 
 ### Single Channel Measurement
 
-The power measurement of a single consumer is straight forward. The current LO terminal (internal ground reference) of the current channel is connected on the consumer side: for the low-side measurement (recommended) to the circuit ground (`GND`) as shown on the left for *Device A*. When performing high-side measurements it is connected to the supply of the circuit (`VCC`) as shown on the left for *Device B*. The current HI terminal is connected to the supply voltage `Vsup` or ground `GND` of the power supply, for high- and low-side measurements, respectively.
+The power measurement of a single consumer is straight forward. The current LO terminal (internal ground reference) of the current channel is connected on the consumer side: for the low-side measurement (recommended) to the circuit ground (`GND`) as shown on the left for *Device A*. When performing high-side measurements, it is connected to the supply of the circuit (`VCC`) as shown on the left for *Device B*. The current HI terminal is connected to the supply voltage `Vsup` or ground `GND` of the power supply, for high- and low-side measurements, respectively.
 The single ended voltage input is connected to the other supply connection to measure the circuits exact voltage supply, which is referenced to the RocketLogger internal ground, i.e. the current channel's LO terminal.
 
 ![Single channel power measurement](figures/measurement_setup_single.svg)
