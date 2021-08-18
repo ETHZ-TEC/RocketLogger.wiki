@@ -58,8 +58,8 @@ For everyone interested in the specifics of the RocketLogger hardware:
 ## Software
 
 Documentation of the RocketLogger software stack and definition of the file formats used:
-* [Software Doxygen Documentation](https://rocketlogger.ethz.ch/doc/)
-* [Python Support Documentation](https://rocketlogger.ethz.ch/python/)
+* [Software Doxygen Documentation](https://github.com/ETHZ-TEC/RocketLogger/wiki/software)
+* [Python Support Documentation](https://github.com/ETHZ-TEC/RocketLogger/wiki/python)
 * [MATLAB Support Reference](matlab)
 * [Data Format Specification](data-format)
 * [Calibration File Format](calibration-file-format)
