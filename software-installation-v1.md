@@ -8,9 +8,9 @@ Start on your local computer by installing the Debian operating system on the SD
 1. Download the latest system image of Debian 7.11 (Wheezy), i.e. the `bone-debian-7.11-lxde-4gb-armhf-2016-06-15-4gb.img.xz` image file from the [firmware release repository](https://debian.beagleboard.org/images/bone-debian-7.11-lxde-4gb-armhf-2016-06-15-4gb.img.xz), or using the `get_image.sh` bash script found in the `software/debian/` folder.
 2. Flash this image onto an empty SD card following steps #0.B to #0.F of official BeagleBone [Getting Started Guide](https://beagleboard.org/getting-started) or using the `flash_image.sh <image file> <SD card target>` bash script found in the same folder.
 3. Remove the SD card from your computer and insert it into the powered-down RocketLogger. Connect the power supply and network cable to boot your system.
-4. Once the logger started up, login via ssh as root: `ssh root@<host>`, where `<host>` refers to the RocketLogger's IP address or hostname. **NOTE:** for security reasons, this login will be deactivated by the setup script.
+4. Once the logger started up, login via SSH as root: `ssh root@<host>`, where `<host>` refers to the RocketLogger's IP address or hostname. **ATTENTION:** For security reasons, this login will be deactivated by the setup script.
 
-You should now have an SSH session open in your terminal that should now show `root@beaglebone:~#`. If not, login as described above. It is important that you perform the following steps inside this SSH session.
+You should now have an SSH session open in your terminal that should show `root@beaglebone:~#`. If not, login as described above. It is important that you perform the following steps inside this SSH session.
 
 5. Install `git` and `ntp` tools first using `apt-get install git ntp`
 6. Clone the RocketLogger repository using `git clone https://github.com/ETHZ-TEC/RocketLogger.git`
@@ -18,37 +18,37 @@ You should now have an SSH session open in your terminal that should now show `r
 8. Run the setup script to perform the necessary system configuration `./setup_beaglebone.sh`
 9. Once completed (it takes a while) the script asks to reboot. Confirm to reboot the system to complete this one-time system configuration.
 
-After reboot you log into the system with the RocketLogger default configuration listed below. You will need SSH access to compile and install the rocketlogger software as described in the following sections.
+After reboot, you log into the system with the RocketLogger default configuration listed below. You will need SSH access to compile and install the RocketLogger software as described in the following sections.
 
 
-#### SSH login info summary
+#### SSH Login Info Summary
 
-After initial system setup you will only be able to login as `rocketlogger` user using the default ssh key. The user password is only useful for gaining root privileges once logged in (using `sudo`). Password only and root logins are blocked.
+After initial system setup, you will only be able to login as `rocketlogger` user using the default SSH key. The user password is only useful for gaining root privileges once logged in (using `sudo`). Password only and root logins are blocked.
 The required settings are summarized in the table below.
 
 `<host>` refers to the RocketLogger's IP address or hostname.
 
 | Setting        | RocketLogger config |  SSH flag |
 | -------------- | ------------------- | --------- |
-| ssh port       | 2322                | `-p 2322` |
-| private key    | [rocketlogger.default_rsa][rocketlogger.default_rsa] | `-i rocketlogger.default_rsa` |
-| username       | rocketlogger        | `rocketlogger@<host>` |
-| user password  | beaglebone          | not used for login |
+| SSH port       | 2322                | `-p 2322` |
+| Private key    | [rocketlogger.default_rsa][rocketlogger.default_rsa] | `-i rocketlogger.default_rsa` |
+| Username       | rocketlogger        | `rocketlogger@<host>` |
+| User password  | beaglebone          | not used for login |
 
 
-The full ssh login command for the RocketLogger configuration is:
+The full SSH login command for the RocketLogger configuration is:
 ```
 ssh -p 2322 -i ~/.ssh/rocketlogger.default_rsa rocketlogger@<host>
 ```
 
-After successful login an SSH session starting with `rocketlogger@beaglebone:~$` should be opened.
+After successful login, an SSH session starting with `rocketlogger@beaglebone:~$` should be opened.
 
 
 > **Note:**
-> _We highly recommend that you replace the standard key with an ssh key generated yourself._
+> _We highly recommend that you replace the standard key with an SSH key generated yourself._
 > _To do so, replace both files in the `/home/rocketlogger/.ssh/` folder!_
 >
-> How to generate your of key is explained in the [SSH Help at GitLab](https://gitlab.com/help/ssh/README).
+> How to generate your own key is explained in the [SSH Help at GitLab](https://gitlab.com/help/ssh/README).
 
 
 ## RocketLogger Software Installation
