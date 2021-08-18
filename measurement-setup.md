@@ -47,36 +47,36 @@ The single ended voltage input is connected to the other supply connection to me
 
 ![Single channel power measurement](figures/measurement_setup_single.svg)
 
-In post-processing the (merged) current and voltage channels are multiplied component wise to calculate the circuit's power consumption.
-The above shown low low-side measurement setup results in current `I2` output that has reverse polarity. When calculating the power consumption the component wise multiplication results have to be multiplied by -1.
-In the high-side measurement setup both `I1` and `V1` outputs have reverse polarity. The component wise calculation of the power consumption however has the correct sign, because the negative signs of both measurements cancel out.
+In post-processing, the (merged) current and voltage channels are multiplied component wise to calculate the circuit's power consumption.
+The above shown low low-side measurement setup results in current `I2` output that has reverse polarity. When calculating the power consumption, the component wise multiplication results have to be multiplied by -1.
+In the high-side measurement setup, both `I1` and `V1` outputs have reverse polarity. The component wise calculation of the power consumption however has the correct sign, because the negative signs of both measurements cancel out.
 
 
 ### Parallel Measurement of Independent Subsystems
 
-For parallel measurement of two independent circuits, the single channel measurement is repeated on both current channels, as long as the power supplies of the circuits are decoupled. Keep in mind that the current LO terminals share the same potential across both measurements circuits, which is typically not a problem when measuring independent circuits with isolated power supplies. Even high and low side measurements setups can be combined as shown in the figure above.
+For parallel measurement of two independent circuits, the single channel measurement is repeated on both current channels as long as the power supplies of the circuits are decoupled. Keep in mind that the current LO terminals share the same potential across both measurements circuits, which is typically not a problem when measuring independent circuits with isolated power supplies. Even high and low side measurements setups can be combined as shown in the figure above.
 
 If the circuits share the same power supply or use non-isolated power supplies, e.g. shared `GND` terminal or connected to mains earth, the setup for connected subsystems discussed below has to be used.
 
 
 ### Split Measurement of Connected Subsystems
 
-For split current measurement of internally or externally connected subsystems the single circuit measurement is repeated on both current channels. However, because of the shared `GND` (or `VCC`) connection on the RocketLogger side, only one of the current LO terminals is connected to the power supply side. A low-side measurement setup is recommended due to its flexibility and support for independent supply voltages for each of the subsystems. In this setup (only) one of the LO terminals is connected to the *common ground* of both systems. The HI terminals are connected to the `GND` of the corresponding subsystems.
+For split current measurement of internally or externally connected subsystems, the single circuit measurement is repeated on both current channels. However, because of the shared `GND` (or `VCC`) connection on the RocketLogger side, only one of the current LO terminals is connected to the power supply side. A low-side measurement setup is recommended due to its flexibility and support for independent supply voltages for each of the subsystems. In this setup, (only) one of the LO terminals is connected to the *common ground* of both systems. The HI terminals are connected to the `GND` of the corresponding subsystems.
 
 ![Parallel power measurement low-side](figures/measurement_setup_split_low.svg)
 
-However, a low side measurement setup can be difficult for fixed hardware designs as often a shared ground plane is used. In this case a high-side measurement setup for subsystems with equal supply voltage can be used.
-In the high-side measurement setup one of the current LO terminal is connected to the *common supply voltage* `Vsup`. The HI terminals are connected to the `VCC` of the corresponding subsystems.
+However, a low side measurement setup can be difficult for fixed hardware designs as often a shared ground plane is used. In this case, a high-side measurement setup for subsystems with equal supply voltage can be used.
+In the high-side measurement setup, one of the current LO terminal is connected to the *common supply voltage* `Vsup`. The HI terminals are connected to the `VCC` of the corresponding subsystems.
 
 ![Parallel power measurement high-side](figures/measurement_setup_split_high.svg)
 
-For both measurement setups a minimal drop across the current channels is expected (see [datasheet](datasheet.md)). When measuring only small currents, one might neglect this impact and measure only the total supply voltage of the subsystems (`V1`, and `V2` for low-side setup). For highest accuracy, it is however recommended to measure in addition the voltage drops across the current channels using two additional voltage channels (`V3` and `V4` in the setups above). In the analysis one will use the difference of the total voltage and the individual voltage drop to get the exact subsystem supply voltage.
+For both measurement setups, a minimal drop across the current channels is expected (see [datasheet](datasheet.md)). When measuring only small currents, one might neglect this impact and measure only the total supply voltage of the subsystems (`V1`, and `V2` for low-side setup). For highest accuracy, it is however recommended to additionally measure the voltage drops across the current channels using two additional voltage channels (`V3` and `V4` in the setups above). In the analysis, one will use the difference of the total voltage and the individual voltage drop to get the exact subsystem supply voltage.
 
 
 ### Chain of Subsystems Measurement
 
-To measure the power flow in a typical energy harvesting system one has to deal with three connected subsystems: a harvesting source (e.g. a solar panel), a harvesting management circuit (converter), and a consumer (the supplied application).
-To measure the current flow in this subsystem with typically different voltage levels in each subsystem, a low-side measurement setup is required. To avoid any ground loops invalidating the measurement the `GND` of the intermediate converter subsystem has to be connected the one of the LO terminals. The current HI terminals are connected to the `GND` of the source and the consumer circuit's `GND`. The corresponding two voltage levels on the source and application side are also recorded to complete the power measurement.
+To measure the power flow in a typical energy harvesting system, one has to deal with three connected subsystems: a harvesting source (e.g. a solar panel), a harvesting management circuit (converter), and a consumer (the supplied application).
+To measure the current flow in this subsystem with typically different voltage levels in each subsystem, a low-side measurement setup is required. To avoid any ground loops invalidating the measurement, the `GND` of the intermediate converter subsystem has to be connected to one of the LO terminals. The current HI terminals are connected to the `GND` of the source and the consumer circuit's `GND`. The corresponding two voltage levels on the source and application side are also recorded to complete the power measurement.
 Again, it is recommended to measure the voltage drops across the current channels using two additional voltage channels for highest current measurement accuracy (`V3` and `V4` in the diagram).
 
 ![Chain of subsystem power measurement](figures/measurement_setup_chain.svg)
@@ -88,13 +88,13 @@ Due to reversed polarity, the sign of the source current channel (`I1`) has to b
 
 We document a few typical issues related to the measurement setup and how the can be fixed or reduced.
 
-1. *The circuit under measurement behaves differently when the RocketLogger is attached*
+1. *The circuit under measurement behaves differently when the RocketLogger is attached.*
 
    Even though the range switching on the RocketLogger is very fast, it's still possible that it affects the circuit under measurement. You can force the RocketLogger into the high current range to see if the range switching is the cause of the problem. The DC burden voltage may also cause some problems, especially if high resistance probes are used.
 
-2. *There is a large amount of 50 Hz / 100 Hz / 150 Hz interference on the signal*
+2. *There is a large amount of 50 Hz / 100 Hz / 150 Hz interference on the signal.*
 
-   Due to the low noise floor of the RocketLogger, even a small pickup of interference is noticeable. The pickup is commonly caused by ground loops (see [Measurement Recommendations](#important-measurement-considerations)) or 'antenna leads'. The best way to avoid the later type of interference, is shielding the entire measurement setup. For this purpose, the current probes of the RocketLogger are shielded and the voltage probes guarded. However, the circuit under measurement has to be shielded as well. If complete shielding of the circuit is not possible, you can use twisted cables and try to keep the loop areas as small as possible.
+   Due to the low noise floor of the RocketLogger, even a small pickup of interference is noticeable. The pickup is commonly caused by ground loops (see [Measurement Recommendations](#important-measurement-considerations)) or 'antenna leads'. The best way to avoid the later type of interference is shielding the entire measurement setup. For this purpose, the current probes of the RocketLogger are shielded and the voltage probes guarded. However, the circuit under measurement has to be shielded as well. If complete shielding of the circuit is not possible, you can use twisted cables and try to keep the loop areas as small as possible.
 
 For other issues regarding the measurement setup, we refer you to the freely available ["Keithley: Low Level Measurements Handbook"](http://www.tek.com/document/handbook/low-level-measurements-handbook) with additional information on precision measurements.
 
@@ -110,4 +110,4 @@ For other issues regarding the measurement setup, we refer you to the freely ava
 
 ![Voltage Channel Diagram](figures/voltage_channel_diagram_min.svg)
 
-For more detailed circuit info we refer you to the [hardware design data](hardware-design-data).
+For more detailed circuit info, we refer to the [hardware design data](hardware-design-data).
