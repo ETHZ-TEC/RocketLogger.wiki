@@ -4,7 +4,7 @@
 > This description of the parameter measurement is based on the Matlab data
 > processing support included with RocketLogger version 1.x.
 >
-> As of RocketLogger version 2.0 the MATLAB support is deprecated and the
+> As of RocketLogger version 2.0.0, the MATLAB support is deprecated and the
 > [RocketLogger Python Support Library](python) is recommended instead
 > for processing measurement data files.
 
@@ -12,10 +12,10 @@
 ## Power Consumption
 
 Power the RocketLogger and the BeagleBone from the SMU (5V, 4W measurement at
-the RocketLogger) over the 5V_VDD pins. Supply an input current of 500 mA to
+the RocketLogger) over the `5V_VDD` pins. Supply an input current of 500 mA to
 both current channels and an input voltage of 5 V to all voltage channels.
 Start a measurement at 64 kSPS and measure the current draw from the SMU at a
-high sample rate (900 SPS). Average the measurement on a PC.
+high sample rate (900 SPS). Average the measurements on a PC.
 
 
 ## Frequency Response
@@ -32,10 +32,10 @@ response.
 
 ## Noise Floor
 
-Connect the voltage channels to the RocketLogger GND and disconnect the current
+Connect the voltage channels to the RocketLogger `GND` and disconnect the current
 probes. Capture 10s of data at 1 kSPS and import it into Matlab. Calculate the
 RMS noise floor using `std(data_rld.get_data({'I1L'}))`. Note that you may get
-additional 50 Hz interference, if you connect the probes.
+additional 50 Hz interference if you connect the probes.
 Use `figure; rl_aux_plot_psd(data_rld.get_data({'I2L'}), 1e3);` to check the
 spectrum of the measurement.
 
@@ -93,13 +93,13 @@ C_in:    RocketLogger input capacitance
 
 ## DC Accuracy Measurements
 
-* Calibrate the RocketLogger, zero its offset (use rl_zero_cal)
+* Calibrate the RocketLogger, zero its offset (use `rl_zero_cal`)
 * Wait 24h
 * Run the following dual sweeps on the SMU (source range: auto, delay: 500ms)
-  * -5.5V:0.1V:5.5V
-  * -500mA:10mA:500mA
-  * -100mA:2mA:100mA
-  * -2mA:20µA:2mA (measure both channels separately)
+  * -5.5 V:0.1 V:5.5 V
+  * -500 mA:10 mA:500 mA
+  * -100 mA:2 mA:100 mA
+  * -2 mA:20 µA:2 mA (measure both channels separately)
 * Analyze the data in MATLAB:
 
     ```matlab
@@ -160,7 +160,7 @@ C_in:    RocketLogger input capacitance
 
 Enable the digital input buffer by setting the GPIO_23 (disable) to low.
 Connect the digital inputs to a signal generator and generate square waves with
-an amplitude of 1 Vpp around the threshold voltage (set using R401). Capture
+an amplitude of 1 `Vpp` around the threshold voltage (set using `R401`). Capture
 the trigger signal and the output of the digital buffer with an oscilloscope to
 measure the propagation delays.
 
