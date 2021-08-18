@@ -5,7 +5,7 @@ The RocketLogger Python Support Library code base is documented inline using
 [Sphinx](https://www.sphinx-doc.org) markup.
 
 For automatically generated documentation pages for specific releases of the
-RocketLogger Python Support Library check the table below.
+RocketLogger Python Support Library, check the table below.
 
 
 | Release       | Documentation Link                                                                        |
