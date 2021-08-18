@@ -1,36 +1,33 @@
 # RocketLogger Wiki
 
 
-Welcome to the RocketLogger wiki pages, your primary information source on
-installing, configuring, using and extending the RocketLogger platform.
+Welcome to the RocketLogger wiki pages, your primary source of information on installing, configuring, using and extending the RocketLogger platform.
 
 Where to start:
 * To get started with a RocketLogger cape fresh from the factory, start with
   the [Initial Setup](#initial-setup).
 * For setting up an already assembled RocketLogger, proceed to the second
   step, the [Software Installation](#initial-setup).
-* When having a fully calibrated RocketLogger device, head to [Performing Measurements](#performing-measurements) to start your first measurement.
+* With a fully calibrated RocketLogger device, head to [Performing Measurements](#performing-measurements) to start your first measurement.
 * The post processing of RocketLogger measurements is best done using the
-  feature-rich [data processing support](#measurement-data-processing).
+  feature-rich [Data Processing Support](#measurement-data-processing).
 
 
 ## Initial Setup
 
-Get your RocketLogger ready for the first measurements.
-
+Get your RocketLogger ready for the first measurements:
 1. [Hardware Initial Operation](hardware-initial-operation)
 2. [RocketLogger Software Installation](software-installation)
 3. [RocketLogger Calibration](calibration)
 
-From time to time you might want to update the software to install bugfixes and improvements.
+From time to time, you might want to update the software to install bugfixes and improvements.
 * [Upgrade to RocketLogger Version 2.0.0](upgrade-v2)
 * [Update the RocketLogger Software](software-installation#software-updates)
 
 
 ## Performing Measurements
 
-How to use the RocketLogger for your measurements.
-
+To read up on how to use the RocketLogger for your measurements, you might be interested in the following:
 * [Measurement Setups](measurement-setup)
 * [Measurement Control](measurement-control)
   * [Command Line Interface](measurement-control#rocketlogger-command-line-interface)
@@ -40,7 +37,7 @@ How to use the RocketLogger for your measurements.
 
 ## Measurement Data Processing
 
-For the analysis of RocketLogger measurements we provide binary file import support for Python and MATLAB.
+For the analysis of RocketLogger measurements, we provide binary file import support for Python and MATLAB:
 * [Python Support Documentation](https://rocketlogger.ethz.ch/python/) (available from the [Python Package Index](https://pypi.org/project/rocketlogger/))
 * [MATLAB Support Reference](matlab) (deprecated, to be removed, see #11)
 
@@ -60,7 +57,7 @@ For everyone interested in the specifics of the RocketLogger hardware:
 
 ## Software
 
-Documentation of the RocketLogger Software Stack and definition of the file formats used.
+Documentation of the RocketLogger software stack and definition of the file formats used:
 * [Software Doxygen Documentation](https://rocketlogger.ethz.ch/doc/)
 * [Python Support Documentation](https://rocketlogger.ethz.ch/python/)
 * [MATLAB Support Reference](matlab)
