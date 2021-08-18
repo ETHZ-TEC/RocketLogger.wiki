@@ -31,7 +31,7 @@ The required settings are summarized in the table below.
 | Setting        | RocketLogger config |  SSH flag |
 | -------------- | ------------------- | --------- |
 | SSH port       | 2322                | `-p 2322` |
-| Private key    | [rocketlogger.default_rsa][rocketlogger.default_rsa] | `-i rocketlogger.default_rsa` |
+| Private key    | [rocketlogger.default_rsa](https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/setup/user/rocketlogger.default_rsa) | `-i rocketlogger.default_rsa` |
 | Username       | rocketlogger        | `rocketlogger@<host>` |
 | User password  | beaglebone          | not used for login |
 
