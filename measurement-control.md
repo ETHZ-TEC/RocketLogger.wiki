@@ -3,7 +3,7 @@
 The RocketLogger offers three options for controlling the system and performing measurements:
 
 1. The fully featured [command line interface tool](#rocketlogger-command-line-interface)
-2. A feature rich [web interface](#rocketlogger-web-interface) for convenient
+2. A feature-rich [web interface](#rocketlogger-web-interface) for convenient
    remote control with sample live preview
 3. A [hardware button interface](#hardware-button-and-leds) to control the
    RocketLogger device and measurements without any network connectivity
@@ -40,7 +40,7 @@ The RocketLogger CLI supports two actions to control measurement sampling:
 
 and two additional actions for configuration of the measurement parameters and
 polling the measurement status:
-* `config` -- Display configuration, not starting a new or affecting a ongoing measurements,
+* `config` -- Display configuration, not starting a new or affecting any ongoing measurements,
 * `status` -- Display the current sampling status.
 
 
@@ -165,7 +165,7 @@ sampling. It consists of the following three parts.
 ### Status and Control
 
 * Start/stop a measurement
-* Display information on current measurement and the device
+* Display information on running measurement and the device
 
 
 ### Measurement Configuration
@@ -176,13 +176,13 @@ sampling. It consists of the following three parts.
 * Store/restore a default configuration
   * The default configuration is stored on the board and can be used for
     offline measurements. The RocketLogger daemon will apply this
-    configuration, when triggered with the hardware start/stop button.
+    configuration when triggered with the hardware start/stop button.
 * Configure data file split
   * If file split is enabled and the maximum file size is reached, new files
-    with `_p#.rld` suffix are created (see log file), counting from 1 upwards.
+    with a `*_p#.rld` suffix are created (see log file), counting from 1 upwards.
   * The first file is not renamed.
   * It is recommended (especially for long measurements) to set a maximum file
-    size of some 100 MB to few GB, to improve the performance in Matlab.
+    size of some 100 MB to few GB to improve the performance in Matlab.
 * Add a comment briefly summarizing your measurement (optional, but highly
   recommended). This comment is stored in the header of your measurement data
   file and will help to better identify your measurement data.
@@ -210,7 +210,7 @@ Key   | Action
 
 ## Hardware Button and LEDs
 
-As of version 2.0.0 the RocketLogger support a set of hardware button
+As of version 2.0.0, the RocketLogger supports a set of hardware button
 gestures to control the logger:
 * Short press (< 2 sec): stops an ongoing measurement or starts a continuous
   measurement using the stored default measurement configuration. The default
