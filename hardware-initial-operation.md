@@ -1,6 +1,6 @@
 # RocketLogger Hardware Initial Operation
 
-> When receiving an already assembled RocketLogger device these step were
+> When receiving an already assembled RocketLogger device, these step were
 > likely performed for you already and therefore can be skipped.
 
 A newly assembled RocketLogger hardware should be tested and configured before
@@ -11,10 +11,9 @@ The following equipment is required for the initial hardware setup:
 * The RocketLogger cape to set up
 * BeagleBone Green or Black with installed [RocketLogger software](software-installation)
 * 5 V, 2 A micro USB power supply
-* multimeter
-* tiny screwdriver or knife for adjusting trimmers
-* (For testing only) One or two power supplies with current limiting and
-  measuring capability 
+* Multimeter
+* Tiny screwdriver or knife for adjusting trimmers
+* (For testing only) One or two power supplies with current limiting and measuring capability 
 
 
 ## Hardware Setup
@@ -24,18 +23,18 @@ The following equipment is required for the initial hardware setup:
    should light up and stay on, the other LEDs should start flashing at
    irregular intervals after about 5 seconds.
 3. Ground all the voltage inputs and start a RocketLogger measurement in
-   interactive mode or using the web interface). Verify that the measurement
+   interactive mode or using the web interface. Verify that the measurement
    values reported are within:
    * < 100 mV for voltage channels,
    * < 1 µA for low current channels,
    * < 1 mA for high current channels.
-4. Measure the offset voltages on test points TP306_1 and TP306_2, and adjust
-   these voltages to 0 V by adjusting R317_1 and R317_2 using a screw driver.
-   The referred components are located on the left under the shield, see also
+4. Measure the offset voltages on test points `TP306_1` and `TP306_2`, and adjust
+   these voltages to 0 V by adjusting `R317_1` and `R317_2` using a screw driver.
+   The referred components are located on the left under the shield, seen in
    the [Physical Dimensions](datasheet#physical-dimensions) overview diagram.
-5. Measure the digital input threshold on TP400 and adjust it to 1 V using
-   R401 on the top left of the cape.
-   > The RC time-constant is quite high, expect some lag when adjusting R401
+5. Measure the digital input threshold on `TP400` and adjust it to 1 V using
+   `R401` on the top left of the cape.
+   > The RC time-constant is quite high, expect some lag when adjusting `R401`.
 6.  The hardware initialization is complete. If not available already, now
    would be a good time to perform a [RocketLogger Calibration](calibration).
 
