@@ -44,7 +44,7 @@ changes to the calibration data format. This requires manual conversion of
 existing calibration files that were generated and used for RocketLogger
 version 1.x. For this purpose, the RocketLogger Python Support Library includes
 the `convert_calibration.py` script. Download and install the [Python package](https://pypi.org/project/rocketlogger/) as
-described in the latest [Python package documentation](https://github.com/ETHZ-TEC/RocketLogger/wiki/python).
+described in the latest [Python package documentation](python).
 
 Once installed, you can convert the existing calibration data using:
 ```bash

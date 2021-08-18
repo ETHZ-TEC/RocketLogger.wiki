@@ -2,7 +2,7 @@
 
 > **Note:**
 > As of RocketLogger version 2.0.0, MATLAB support is deprecated and the
-> [RocketLogger Python Support Library](https://github.com/ETHZ-TEC/RocketLogger/wiki/python) is recommended instead
+> [RocketLogger Python Support Library](python) is recommended instead
 > for processing measurement data files.
 
 
