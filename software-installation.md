@@ -99,7 +99,7 @@ follow the installation steps below that are divided into four sections.
 ### Prepare the BeagleBone SD Card
 1. Clone the RocketLogger repository from <https://github.com/ETHZ-TEC/RocketLogger>
    and change to the `software/system` folder for the following steps.
-2. Download and verify the BeagleBone Debian image using the `get_image.sh` script.
+2. Download and verify the BeagleBone Debian image using the [`get_image.sh`][get_image.sh] script.
 3. Flash the downloaded BeagleBone image to the SD card using the
    [`flash_system.sh`][flash_image.sh] script. The command line arguments are
    detailed in the comments section at the beginning of that script.
@@ -231,7 +231,7 @@ After successful login, an SSH session starting with `rocketlogger@beaglebone:~$
    * Remove the SD card and any power supply from the RocketLogger for more
      than 10 seconds and try again.
 
-2. The installation procedure does not start as described (no moving LEDs after more than 1 minute).*
+2. *The installation procedure does not start as described (no moving LEDs after more than 1 minute).*
    
    * Check remark above on booting from SD card.
    * Use a fast SD card (UHS-I U3 or minimum speed class 10 card recommended),
@@ -241,6 +241,7 @@ After successful login, an SSH session starting with `rocketlogger@beaglebone:~$
 
 [release page]: https://github.com/ETHZ-TEC/RocketLogger/releases/
 [image v2.0.0]: https://github.com/ETHZ-TEC/RocketLogger/releases/download/v2.0.0/rocketlogger-flasher-v2.0.0.img.xz
+[get_image.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/get_image.sh
 [flash_image.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/flash_image.sh
 [prepare_sdcard.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/prepare_sdcard.sh
 [readme-image-patching]: https://github.com/ETHZ-TEC/RocketLogger/tree/release-2.0.0/software/system#readme
