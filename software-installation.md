@@ -26,7 +26,7 @@ prerequisites:
 The installation on top of an official BeagleBone system additionally requires:
 * Internet connectivity from the RocketLogger
 * Linux host computer connected to the same network as the RocketLogger to run
-  the remote system configuration and installation installation scripts
+  the remote system configuration and installation scripts
 
 
 ## Install Prebuilt System Image
@@ -62,13 +62,13 @@ that are divided into three sections.
 4. Insert the SD card into the (powered-down) RocketLogger.
 5. Power up the RocketLogger by inserting the micro USB power supply.
    > When installing to a BeagleBone Black: make sure to press the USER/BOOT
-   > button during startup to make sure the system boots from the SD card.
+   > button during startup in order to boot from the SD card.
 6. After the boot procedure of about 30 seconds the flashing procedure of the
-   internal eMMC starts. This which is indicated by moving LED lights. Wait for
+   internal eMMC starts. This is indicated by moving LED lights. Wait for
    about 5 minutes for this process to complete and the RocketLogger to power
-   down completely, i.e. until all LEDs to turn off.
+   down completely, i.e. until all LEDs are turned off.
 7. Unplug the micro USB power supply and remove the SD card.
-   > Hint: you might want use the same SD card to flash additional RocketLogger
+   > Hint: you might want to use the same SD card to flash additional RocketLogger
    > systems by starting over at step 4, before proceeding to the next step.
 
 ### Finalize RocketLogger System
@@ -120,7 +120,7 @@ follow the installation steps below that are divided into four sections.
      password `temppwd` will be asked several times.
    * The software installation step after system reconfiguration will ask for
      the default RocketLogger password for the rocketlogger user: `beaglebone`.
-7. Wait for the setup to complete and the BeagleBone to shut down
+7. Wait for the setup to complete and the BeagleBone to shut down.
 
 ### Finalize Remote System Setup
 8. Complete the system setup by following the final steps in the
@@ -163,9 +163,9 @@ To set up a RocketLogger Data SD card from your favorite operating system:
    folder on the SD card.
 
 For Linux operating systems, the [`prepare_sdcard.sh`][prepare_sdcard.sh] bash
-script is provided in the RocketLogger repository to automate the to automate
-above steps 1-3. The command line arguments are detailed in the comments
-section at the beginning of that script.
+script is provided in the RocketLogger repository to automate the above steps 
+ 1-3. The command line arguments are detailed in the comments section at the 
+beginning of that script.
 
 For Windows operating systems it is recommended to use the [`diskpart`][diskpart]
 command line utility to format the SD card. Follow the steps below to format
@@ -193,11 +193,11 @@ any SD card with [FAT32][] file system covering the entire SD card:
 > _It is highly recommend to replace the standard key with a self generated ssh key._
 > _To do so, replace both files in the `/home/rocketlogger/.ssh/` folder!_
 >
-> How to generate your of key is explained in the [SSH Help at GitLab](https://gitlab.com/help/ssh/README).
+> How to generate your key is explained in the [SSH Help at GitLab](https://gitlab.com/help/ssh/README).
 
 
 After the RocketLogger installation you will only be able to login as `rocketlogger`
-user using the default ssh key. The user password is only useful for gaining root
+user with the default ssh key. The user password is only useful for gaining root
 privileges once logged in (using `sudo`). Password only and root logins are blocked.
 The required settings are summarized in the table below.
 
