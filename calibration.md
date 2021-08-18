@@ -6,7 +6,7 @@
 * A Keithley 2450 Source Measure Unit (SMU)
 * Two SMU probe cables
 * RocketLogger test leads
-* A 1k resistor for the low current measurements
+* A 1kΩ resistor for the low current measurements
 * An USB power bank (5V) with 1A+ current rating to decouple SMU and RocketLogger
 
 
@@ -23,7 +23,7 @@ calibration procedure and to have a look a the hints below.
 2. Open your browser and open the RocketLogger's web interface
 3. Select the 'Calibration Measurement' option in the web interface
 4. Deselect all analog and digital channels and only enable the ones required
-   for the specific measurement.
+   for the specific measurement
 5. Capture the following sweeps with the RocketLogger:
    a) Voltages (V1-V4 in parallel), b) Current Low I1,
    c) Current Low I2, d) Current High (I1+I2 in series)
@@ -33,21 +33,20 @@ calibration procedure and to have a look a the hints below.
      measurement settings are also applied for the current measurements if not
      defined otherwise
 6. Connect the channel to measure to the SMU output (Force)
-   * For *Voltage Calibration* connect all voltage probes in parallel, plus the
+   * For *Voltage Calibration*, connect all voltage probes in parallel plus the
      black wire of one of the current channels (ground).
-   * For *Current Low Calibration* each channel should be calibrated
-     individually. Connect a 1k resistor in series to the channel being
-     calibrated, disconnect the other current channel's probe.
-   * For *Current High Calibration* both channels in series without shunt
-     resistor. Each of the red wires goes to one of the SMU's terminals, the
-     polarity does not matter (automatically detected by calibration script).
+   * For *Current Low Calibration*, each channel should be calibrated
+     individually. Connect a 1kΩ resistor in series to the channel being
+     calibrated and disconnect the other current channel's probe.
+   * For *Current High Calibration*, connect both channels in series without a shunt
+     resistor. Each of the red wires goes to one of the SMU's terminals (the
+     polarity does not matter as it is automatically detected by the calibration script).
 7. Run the calibration measurement by
-   * Turn on the SMU output
-   * Start the measurement on the RocketLogger
-   * Press the `TRIGGER` button on the SMU to run the configured sweep sequence
-   * The SMU output is automatically being disable when complete, you can then
-     stop the RocketLogger measurement
-   * Move on with the next calibration measurement until you recorded all four traces
+   * Turning on the SMU output
+   * Starting the measurement on the RocketLogger
+   * Pressing the `TRIGGER` button on the SMU to run the configured sweep sequence
+   * The SMU output is automatically disabled when complete and you can then stop the RocketLogger measurement
+   * Move on with the next calibration measurement until you have recorded all four traces
 
 | Setting                     | *Voltage Calibration*             | *Current Low Calibration*               | *Current High Calibration*         |
 | :-------------------------- | :-------------------------------: | :-------------------------------------: | :--------------------------------: |
@@ -112,7 +111,8 @@ The calibration data file format is specified in detail under
 > checking out/downloading one of the v1.x tags.
 
 Download the four measured sweep measurements and run the calibration script
-in Matlab (see `rl_do_cal.m` Matlab script)
+in Matlab (see `rl_do_cal.m` Matlab script).
+
 1. Set the correct `filename_prefix` in `rl_do_cal.m`
 2. `rl_do_cal(0)` (set create_plots to `1` to plot the residuals and pareto
    optimal error figures) generates the calibration file from the measurements
@@ -127,8 +127,8 @@ The legacy calibration data file format is specified in detail under
 
 * Before triggering the sweep, SMU output has to be on (to reduce measurement
   noise). There should also be a step between the initial measurement and the
-  first calibration level -> set the SMU output to 0 before triggering.
-  * Alternatively you can start a sweep and then push the ON/OFF button
+  first calibration level, hence we suggest to set the SMU output to 0 before triggering.
+  * Alternatively, you can start a sweep and then push the ON/OFF button
     twice to stop at another level.
 * The Matlab script tries to detect the peaks caused by the SMU's internal
-  range switching, they should not cause any problems.
+  range switching and they should therefore not cause any problems.
