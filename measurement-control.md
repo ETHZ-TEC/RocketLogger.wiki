@@ -15,7 +15,7 @@ The RocketLogger command line interface (CLI) offers detailed control over measu
 
 > **Note:**
 > the CLI interface changed and is not directly compatible with version 1.x CLI
-> commands. For the list of changes and how to remap version 1.x commands see
+> commands. For the list of changes and how to remap version 1.x commands, see
 > the [CLI changes summary](#command-line-interface-changes-from-version-1x-to-200).
 
 
