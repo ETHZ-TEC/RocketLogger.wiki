@@ -30,7 +30,7 @@ To circumvent problems related this this, we recommend the use of Ethernet conne
 * Use probes and cables where both the inner and the outer conductor are isolated.
 * Use low resistance cables for high current measurements.
 * Only connect one of the current LO terminals or digital `GND` to the same potential to avoid ground loops.
-* When large currents are flowing through the RocketLogger current probes, you should use one voltage probe to measure the voltage drop across the ground connection and subtract it from the voltage measurements to get more precise readings. This can also be achieved by keeping the reference `GND` (current LO terminal) directly connected to the device begin measured, but is not always possible.
+* When large currents are flowing through the RocketLogger current probes, you should use one voltage probe to measure the voltage drop across the ground connection and subtract it from the voltage measurements to get more precise readings. This can also be achieved by keeping the reference `GND` (current LO terminal) directly connected to the device under test, but this might not always be possible.
 * Use a sampling rate of at most 16 kSPS for the best ADC performance.
 * Digital interfaces and other measurement equipment can draw significant currents. Disconnect them if necessary.
 * Try to keep the area of any loops formed by the probes as small as possible. Even small, unshielded segments can result in noticeable interference, usually from the 50 Hz grid frequency.
