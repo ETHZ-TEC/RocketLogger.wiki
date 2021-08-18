@@ -5,8 +5,8 @@ The RocketLogger hardware and software proudly serves the power measurements of 
 
 To benefit from RocketLogger software improvements and fixes a dedicated `flocklab`
 branch is maintained by the FlockLab 2 developers within the RocketLogger repository.
-The page focuses on adaptations made to the RocketLogger hardware and software to
-adapt it to for the FlockLab 2 observer platform. In addition to power measurement,
+The page focuses on the changes made to the RocketLogger hardware and software to
+adapt it to the FlockLab 2 observer platform. In addition to power measurements,
 FlockLab 2 provides a wide range of features for wireless sensor network testing
 and debugging. For a complete list of features we refer you to the official
 [FlockLab 2 documentation](https://flocklab.ethz.ch).
@@ -24,9 +24,9 @@ of the RocketLogger Cape. Notable changes compared to the RocketLogger design in
 
 * Reducing analog measurement front-end from double to a single ADC 
   * single LO and HI current range with seamless auto-ranging
-  * two prevision voltage channels
-* Automated routing of measurement channels to individual sensor networks
-* Remap ADC hardware for optimized to optimized GPIO
+  * two precision voltage channels
+* Automated routing of measurement channels to individual sensor nodes
+* Remap ADC hardware for optimized GPIO assignment
 * Dedicated main power supply circuit instead of powering through the BeagleBone
 * Remove unused EEPROM
 
