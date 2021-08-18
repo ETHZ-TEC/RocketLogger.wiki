@@ -41,7 +41,7 @@ Total file size: 124 bytes
 
 ## Calibration File Format Version 1
 
-Up to and including RocketLogger versions 1.x the file format detailed below was used. This unversioned format is considered file format version 1.
+Up to and including RocketLogger versions 1.x, the file format detailed below was used. This unversioned format is considered file format version 1.
 All file data is stored in *little-endian* format.
 
 | Offset  | Size (byte) | Field           | Content                                                       |
