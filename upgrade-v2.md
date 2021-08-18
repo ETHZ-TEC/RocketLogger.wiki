@@ -1,10 +1,10 @@
 # RocketLogger Upgrade Version 1.x to 2.0.0
 
-Due to major changes to both the base Debian operating system, as well as
+Due to major changes to both the base Debian operating system as well as
 the RocketLogger Software infrastructure, there is no direct update option
-from RocketLogger version 1.x to version 2.0.0: the RocketLogger software
-version 2.0.0 has to be install from scratch. However, device specific
-configuration, such as calibration data, can be migrated with minimal effort,
+from RocketLogger version 1.x to version 2.0.0. The RocketLogger software
+version 2.0.0 has to be install from scratch. However, device-specific
+configuration such as calibration data can be migrated with minimal effort,
 therefore not requiring time consuming recalibration of the device after
 installing the new software release.
 
@@ -12,7 +12,7 @@ installing the new software release.
 ## Step 1: Backup
 
 All data on the RocketLogger device or the SD card used for the installation 
-installation will be erased irrecoverably when upgrading to the new software.
+will be erased irrecoverably when upgrading to the new software.
 Make sure to back up any measurement data and to extract the RocketLogger
 calibration data from the system folder. The relevant files and folders are
 listed below. Instead of copying from a running RocketLogger e.g. using `ssh`,
@@ -34,7 +34,7 @@ and folders relative to the file system mount point.
 With all relevant data backed up proceed to installing the new RocketLogger
 software as described in [Software Installation](software-installation).
 When having backed up existing calibration data in the previous step, continue
-with step 3 below, before preparing a new RocketLogger Data SD card.
+with step 3 below before preparing a new RocketLogger Data SD card.
 
 
 ## Step 3: Convert Calibration
@@ -50,7 +50,7 @@ Once installed you can convert the existing calibration data using:
 ```bash
 python convert_calibration.py calibration.dat
 ```
-The script updates the calibration data formate of `calibration.dat` in place
+The script updates the calibration data format of `calibration.dat` in place
 and creates a backup of the old calibration data to `calibration.dat_v1`.
 
 Finalize the software installation by creating a RocketLogger Data SD card as
