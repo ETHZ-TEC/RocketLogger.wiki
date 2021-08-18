@@ -1,9 +1,9 @@
 # RocketLogger Software Documentation
 
 
-The RocketLogger documentation code base is documented inline comment following [doxygen](https://www.doxygen.org) markup.
+The RocketLogger code base is documented using inline comments following the [doxygen](https://www.doxygen.org) markup.
 
-For automatically generated software documentation pages for specific RocketLogger software, releases are listed in the table below.
+For automatically generated software documentation pages for specific releases of the RocketLogger software, check the table below.
 
 
 | Release       | Documentation Link                                                                    |
