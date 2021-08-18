@@ -1,8 +1,8 @@
 # RocketLogger Matlab Support
 
 > **Note:**
-> As of RocketLogger version 2.0 the MATLAB support is deprecated and the
-> [RocketLogger Python Support Library](python) is recommended instead
+> As of RocketLogger version 2.0.0, MATLAB support is deprecated and the
+> [RocketLogger Python Support Library](https://github.com/ETHZ-TEC/RocketLogger/wiki/python) is recommended instead
 > for processing measurement data files.
 
 
@@ -10,8 +10,8 @@
 
 
 * Read RLD file:`[ obj ] = rld(file_name, decimation_factor)`
-  * For data files > 1 GB it is highly recommended to decimate the data during
-    reading (Matlab will use a huge amount of memory).
+  * For data files > 1 GB, it is highly recommended to decimate the data during
+    reading (otherwise, Matlab will use a huge amount of memory).
 * Plot channels: `plot(channel, absolute_time, pretty_plot)`
 * Get channel names: `[ names ] = get_channels()`
 * Get channel data: `[ values ] = get_data(channel)`
