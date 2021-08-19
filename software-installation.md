@@ -241,11 +241,11 @@ After successful login, an SSH session starting with `rocketlogger@beaglebone:~$
 
 [release page]: https://github.com/ETHZ-TEC/RocketLogger/releases/
 [image v2.0.0]: https://github.com/ETHZ-TEC/RocketLogger/releases/download/v2.0.0/rocketlogger-flasher-v2.0.0.img.xz
-[get_image.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/get_image.sh
-[flash_image.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/flash_image.sh
-[prepare_sdcard.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/prepare_sdcard.sh
-[readme-image-patching]: https://github.com/ETHZ-TEC/RocketLogger/tree/release-2.0.0/software/system#readme
-[rocketlogger.default_rsa]: https://github.com/ETHZ-TEC/RocketLogger/raw/release-2.0.0/software/system/setup/user/rocketlogger.default_rsa
+[get_image.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/master/software/system/get_image.sh
+[flash_image.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/master/software/system/flash_image.sh
+[prepare_sdcard.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/master/software/system/prepare_sdcard.sh
+[readme-image-patching]: https://github.com/ETHZ-TEC/RocketLogger/tree/master/software/system#readme
+[rocketlogger.default_rsa]: https://github.com/ETHZ-TEC/RocketLogger/raw/master/software/system/setup/user/rocketlogger.default_rsa
 
 [beaglebone]: https://beagleboard.org/getting-started#update
 [balenaEtcher]: https://www.balena.io/etcher/
