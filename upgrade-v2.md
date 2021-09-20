@@ -42,11 +42,13 @@ with step 3 below before preparing a new RocketLogger Data SD card.
 Various optimizations of the RocketLogger software required backward incompatible
 changes to the calibration data format. This requires manual conversion of
 existing calibration files that were generated and used for RocketLogger
-version 1.x. For this purpose, the RocketLogger Python Support Library includes
-the `convert_calibration.py` script. Download and install the [Python package](https://pypi.org/project/rocketlogger/) as
-described in the latest [Python package documentation](python).
+version 1.x. For this purpose, the source distribution of the RocketLogger Python
+Support Library includes the `convert_calibration.py` script. Alternatively the script
+can be directly obtained from the repository ([convert_calibration.py](https://github.com/ETHZ-TEC/RocketLogger/blob/master/script/python/convert_calibration.py)).
 
-Once installed, you can convert the existing calibration data using:
+Download and install the [Python package](https://pypi.org/project/rocketlogger/) as
+described in the latest [Python package documentation](python) to get the relevant
+package dependencies. Once installed, you can convert the existing calibration data using:
 ```bash
 python convert_calibration.py calibration.dat
 ```
