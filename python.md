@@ -10,7 +10,8 @@ RocketLogger Python Support Library, check the table below.
 
 | Release       | Documentation Link                                                                        |
 | :-------------| :---------------------------------------------------------------------------------------- |
-| **v2.0.0**    | [Python Support Documentation](https://ethz-tec.github.io/RocketLogger/python/v2.0.0/)    |
+| **v2.0.1**    | [Python Support Documentation](https://ethz-tec.github.io/RocketLogger/python/v2.0.1/)    |
+| v2.0.0        | [Python Support Documentation](https://ethz-tec.github.io/RocketLogger/python/v2.0.0/)    |
 | v1.1.6        | [Python Support Documentation](https://ethz-tec.github.io/RocketLogger/python/v1.1.6/)    |
 | v1.1.5        | [Python Support Documentation](https://ethz-tec.github.io/RocketLogger/python/v1.1.5/)    |
 | v1.1.4        | [Python Support Documentation](https://ethz-tec.github.io/RocketLogger/python/v1.1.4/)    |
