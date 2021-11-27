@@ -21,8 +21,8 @@ Get your RocketLogger ready for the first measurements:
 3. [RocketLogger Calibration](calibration)
 
 From time to time, you might want to update the software to install bugfixes and improvements.
+* [Update the RocketLogger Software](software-update)
 * [Upgrade to RocketLogger Version 2.0.0](upgrade-v2)
-* [Update the RocketLogger Software](software-installation#software-updates)
 
 
 ## Performing Measurements
@@ -32,7 +32,7 @@ To read up on how to use the RocketLogger for your measurements, you might be in
 * [Measurement Control](measurement-control)
   * [Command Line Interface](measurement-control#rocketlogger-command-line-interface)
   * [Web Interface](measurement-control#rocketlogger-web-interface)
-  * [Hardware Button](measurement-control#hardware-startstop-button)
+  * [Hardware Button](measurement-control#hardware-button-and-leds)
 
 
 ## Measurement Data Processing
