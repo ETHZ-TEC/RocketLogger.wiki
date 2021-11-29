@@ -1,9 +1,9 @@
-# RocketLogger Upgrade Version 1.x to 2.0.0
+# RocketLogger Upgrade Version 1.x to 2.0.x
 
 Due to major changes to both the base Debian operating system as well as
 the RocketLogger software infrastructure, there is no direct update option
-from RocketLogger version 1.x to version 2.0.0. The RocketLogger software
-version 2.0.0 has to be install from scratch. However, device-specific
+from RocketLogger version 1.x to version 2.0.x. The RocketLogger software
+version 2.0.x has to be installed from scratch. However, device-specific
 configuration such as calibration data can be migrated with minimal effort,
 therefore not requiring time-consuming recalibration of the device after
 installing the new software release.
