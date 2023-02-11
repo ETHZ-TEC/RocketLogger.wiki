@@ -8,7 +8,8 @@ For automatically generated software documentation pages for specific releases o
 
 | Release       | Documentation Link                                                                    |
 | :-------------| :------------------------------------------------------------------------------------ |
-| **v2.0.2**    | [Software Documentation](https://ethz-tec.github.io/RocketLogger/software/v2.0.2/)    |
+| **v2.1.0**    | [Software Documentation](https://ethz-tec.github.io/RocketLogger/software/v2.1.0/)    |
+| v2.0.2        | [Software Documentation](https://ethz-tec.github.io/RocketLogger/software/v2.0.2/)    |
 | v2.0.1        | [Software Documentation](https://ethz-tec.github.io/RocketLogger/software/v2.0.1/)    |
 | v2.0.0        | [Software Documentation](https://ethz-tec.github.io/RocketLogger/software/v2.0.0/)    |
 | v1.1.6        | [Software Documentation](https://ethz-tec.github.io/RocketLogger/software/v1.1.6/)    |

@@ -16,7 +16,7 @@ The RocketLogger command line interface (CLI) offers detailed control over measu
 > **Note:**
 > the CLI interface changed and is not directly compatible with version 1.x CLI
 > commands. For the list of changes and how to remap version 1.x commands, see
-> the [CLI changes summary](#command-line-interface-changes-from-version-1x-to-200).
+> the [CLI changes summary](#command-line-interface-changes-from-version-1x-to-2x).
 
 
 ### Basic Usage
@@ -109,18 +109,18 @@ Generic program switches:
 ```
 
 
-## Command Line Interface Changes from Version 1.x to 2.0.0
+## Command Line Interface Changes from Version 1.x to 2.x
 
-This section summarizes all changes introduced with version 2.0.0 compared to
+This section summarizes all changes introduced with version 2.x compared to
 the previous version 1.x.
 
 ### CLI Mode Changes
 
 A overview of all RocketLogger modes available in versions 1.x and how they are
-to be mapped to the simplified modes in version 2.0.0 for equivalent
+to be mapped to the simplified modes in version 2.x for equivalent
 functionality is given in the table below:
 
-| Mode (v1.x)                   | Equivalent Command (v2.0.0)           | Comment               |
+| Mode (v1.x)                   | Equivalent Command (v2.x)             | Comment               |
 | :---------------------------- | :------------------------------------ | :-------------------- |
 | `rocketlogger sample number`  | `rocketlogger start --samples=COUNT`  | start measurement for a finite number of samples  |
 | `rocketlogger cont`           | `rocketlogger start --background`     | start measurement in background   |
@@ -134,27 +134,27 @@ functionality is given in the table below:
 ### CLI Option Changes
 
 The subset of command line options that have changed from version 1.x to
-version 2.0.0 are summarized in the table below.
+version 2.x are summarized in the table below.
 
-| Option (v1.x) | Equivalent Option (v2.0.0)    | Comment                                   |
-| :------------ | :---------------------------- | :---------------------------------------- |
-| `-c`          | `--calibration`               | enable switch only, `-c` now used for channel selection   |
-| `-ch`         | `--channel`, or `-c`          | changed from integer to label based channel selection |
-| `-f`          | `--output`, or `-o`           | output file name, `-f` now used for file format   |
-| `-fhr`        | `--high-range`, or `-h`       | changed from integer to label based channel selection |
-| `-format`     | `--format`, or `-f`           | formats: `csv`, `rld` (replaces former `bin` format)  |
-| `-h`          | `--help`, or `-?`             | `-h` now used for high range configuration    |
-| `-s`          | `--default`                   | now available in all modes                |
-| `-size`       | `--size`                      | value specification unchanged             |
-| N/A           | `--background`                | return after starting measurement and continue sampling in background |
-| N/A           | `--interactive`               | display measurement values in CLI during measurements |
-| N/A           | `--samples`                   | stop measurement after reading a given number of samples  |
-| N/A           | `--reset`                     | reset configuration to factory defaults   |
-| N/A           | `--cli`                       | print CLI command for stored configuration    |
-| N/A           | `--json`                      | format status or configuration output as JSON |
+| Option (v1.x) | Equivalent Option (v2.x)  | Comment                                   |
+| :------------ | :-------------------------| :---------------------------------------- |
+| `-c`          | `--calibration`           | enable switch only, `-c` now used for channel selection   |
+| `-ch`         | `--channel`, or `-c`      | changed from integer to label based channel selection |
+| `-f`          | `--output`, or `-o`       | output file name, `-f` now used for file format   |
+| `-fhr`        | `--high-range`, or `-h`   | changed from integer to label based channel selection |
+| `-format`     | `--format`, or `-f`       | formats: `csv`, `rld` (replaces former `bin` format)  |
+| `-h`          | `--help`, or `-?`         | `-h` now used for high range configuration    |
+| `-s`          | `--default`               | now available in all modes                |
+| `-size`       | `--size`                  | value specification unchanged             |
+| N/A           | `--background`            | return after starting measurement and continue sampling in background |
+| N/A           | `--interactive`           | display measurement values in CLI during measurements |
+| N/A           | `--samples`               | stop measurement after reading a given number of samples  |
+| N/A           | `--reset`                 | reset configuration to factory defaults   |
+| N/A           | `--cli`                   | print CLI command for stored configuration    |
+| N/A           | `--json`                  | format status or configuration output as JSON |
 
 All other command line options from version 1.x are also available in version
-2.0.0 without changes.
+2.x without changes.
 
 
 ## RocketLogger Web Interface
@@ -240,7 +240,7 @@ arguments of his legacy CLI is given below.
 > When using RocketLogger version 2.0.0 or later, refer to the
 > [latest CLI documentation](#rocketlogger-command-line-interface).
 > To port existing scripts/interfaces from version 1.x to version 2.0.0, refer to
-> the [CLI changes summary](#command-line-interface-changes-from-version-1x-to-200).
+> the [CLI changes summary](#command-line-interface-changes-from-version-1x-to-2x).
 
 ### Basic Usage
 
