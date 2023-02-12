@@ -74,10 +74,9 @@ RocketLogger web interface.
 3. Change to the `software/rocketlogger` subfolder within the repository.
 4. Build the software using the following command sequence:
    * `meson builddir` - set up the build configuration in *builddir*
-   * `cd builddir` - change to the created build directory
-   * `ninja` - build all required software components and configuration
+   * `ninja -C builddir` - build all required software components and configuration
 5. Install the software with elevated privileges by issuing
-   `sudo meson install` within the build directory.
+   `sudo ninja -C builddir install`
 
 ### Deploy the RocketLogger Web Interface
 
