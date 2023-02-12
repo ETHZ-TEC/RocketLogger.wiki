@@ -68,6 +68,7 @@ Basic measurement configuration options:
                             used).
  -u, --update=RATE          Measurement data update rate in Hz. Supported
                             values: 1, 2, 5, 10.
+
 Measurement configuration options for storing measurement files:
  -C, --comment=COMMENT      Comment stored in file header. Comment is ignored
                             if file saving is disabled.
@@ -81,6 +82,7 @@ Setting and resetting the stored default:
                             and ignores any other provided configuration
                             without notice. Only allowed in combination with
                             the 'config' action.
+
 Optional arguments for extended sampling features:
  -a, --ambient[=BOOL]       Enable logging of ambient sensors, if available.
                             Disabled by default.
@@ -95,11 +97,15 @@ Optional arguments for extended sampling features:
                             names (I1H and/or I2H) or 'all' to force high
                             range measurements all channels. Inactive per
                             default.
- -w, --web[=BOOL]           Enable web server plotting. Enabled per default.
+ -w, --web[=BOOL], --stream[=BOOL]
+                            Enable data stream interface (required for web
+                            interface plotting). Enabled per default.
+
 Optional arguments for status and config actions:
      --cli                  Print configuration as full CLI command.
      --json                 Print configuration or status as JSON formatted
                             string.
+
 Generic program switches:
  -q, -s, --quiet, --silent  Do not produce any output
  -v, --verbose              Produce verbose output
