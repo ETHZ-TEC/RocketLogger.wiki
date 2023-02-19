@@ -1,13 +1,13 @@
 # RocketLogger Stream Interfaces
 
-Starting with release 2.1.0[^1], the RocketLogger software exposes two [ZeroMQ](zeromq)
+Starting with release 2.1.0, the RocketLogger software exposes two [ZeroMQ](zeromq)
 based message interfaces for observing measurement status and receiving data blocks in real-time.
 The interfaces follows the publisher-subscriber pattern, where the RocketLogger measurement binary
 publishes a new message on each interface when a new data block has been recorded. Detailed
 configuration of the interfaces and their message data format is given below.
 
-[^1]: The interfaces were introduced with version 2.0, but not documented before release 2.1.0.
-      They may be used with version 2.0 already, see the respective sections on compatibility.
+> The interfaces were introduced with version 2.0, but not documented before release 2.1.0.
+> They may be used with version 2.0 already, see the respective sections on compatibility.
 
 
 ## Measurement Status Stream Interface
@@ -32,49 +32,49 @@ received status. The status information is encoded in JSON format with the follo
 
 ```json
 {
-    'sampling': True,
-    'error': False,
-    'sample_count': 267200,
-    'buffer_count': 334,
-    'calibration_time': 1494315381, // unix timestamp, see calibration file format
-    'calibration_file': '/home/rocketlogger/.config/rocketlogger/calibration.dat',
-    'disk_free_bytes': 118452912128,
-    'disk_free_permille': 945,
-    'disk_use_rate': 288364,        // in bytes per second
-    'sensor_count': 4,
-    'sensor_names': [
-        'TSL4531_left',
-        'BME280_temp',
-        'BME280_rh',
-        'BME280_press'
+    "sampling": true,
+    "error": false,
+    "sample_count": 267200,
+    "buffer_count": 334,
+    "calibration_time": 1494315381, // unix timestamp, see calibration file format
+    "calibration_file": "/home/rocketlogger/.config/rocketlogger/calibration.dat",
+    "disk_free_bytes": 118452912128,
+    "disk_free_permille": 945,
+    "disk_use_rate": 288364,        // in bytes per second
+    "sensor_count": 4,
+    "sensor_names": [
+        "TSL4531_left",
+        "BME280_temp",
+        "BME280_rh",
+        "BME280_press"
     ],
-    'config': {
-        'ambient_enable': True,
-        'background_enable': False,
-        'interactive_enable': False,
-        'calibration_ignore': False,
-        'channel_enable': [
-            'V1',
-            'V2',
-            'V3',
-            'V4',
-            'I1L',
-            'I1H',
-            'I2L',
-            'I2H'
+    "config": {
+        "ambient_enable": true,
+        "background_enable": false,
+        "interactive_enable": false,
+        "calibration_ignore": false,
+        "channel_enable": [
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "I1L",
+            "I1H",
+            "I2L",
+            "I2H"
         ],
-        'channel_force_range': [],
-        'digital_enable': True,
-        'file': {
-            'comment': 'Sampled using the RocketLogger',
-            'filename': '/home/rocketlogger/data/data.rld',
-            'format': 'rld',
-            'size': 1000000000
+        "channel_force_range": [],
+        "digital_enable": true,
+        "file": {
+            "comment": "Sampled using the RocketLogger",
+            "filename": "/home/rocketlogger/data/data.rld",
+            "format": "rld",
+            "size": 1000000000
         },
-        'sample_limit': 0,
-        'sample_rate': 8000,    // in samples per second
-        'update_rate': 10,      // in updates per second
-        'web_enable': True
+        "sample_limit": 0,
+        "sample_rate": 8000,    // in samples per second
+        "update_rate": 10,      // in updates per second
+        "web_enable": true
     }
 }
 ```
@@ -135,28 +135,28 @@ A sample metadata JSON is given below.
 
 ```json
 {
-    'data_rate': 8000,  // in samples per second
-    'channels': [
-        {'name': 'V1', 'unit': 'V', 'scale': 1e-08},
-        {'name': 'V2', 'unit': 'V', 'scale': 1e-08},
-        {'name': 'V3', 'unit': 'V', 'scale': 1e-08},
-        {'name': 'V4', 'unit': 'V', 'scale': 1e-08},
-        {'name': 'I1L', 'unit': 'A', 'scale': 1e-11},
-        {'name': 'I1H', 'unit': 'A', 'scale': 1e-09},
-        {'name': 'I2L', 'unit': 'A', 'scale': 1e-11},
-        {'name': 'I2H', 'unit': 'A', 'scale': 1e-09},
-        {'name': 'TSL4531_left', 'unit': 'lx', 'scale': 1.0},
-        {'name': 'BME280_temp', 'unit': 'C', 'scale': 0.001},
-        {'name': 'BME280_rh', 'unit': '', 'scale': 1e-06},
-        {'name': 'BME280_press', 'unit': 'P', 'scale': 0.001},
-        {'name': 'DI1', 'unit': 'binary', 'bit': 0},
-        {'name': 'DI2', 'unit': 'binary', 'bit': 1},
-        {'name': 'DI3', 'unit': 'binary', 'bit': 2},
-        {'name': 'DI4', 'unit': 'binary', 'bit': 3},
-        {'name': 'DI5', 'unit': 'binary', 'bit': 4},
-        {'name': 'DI6', 'unit': 'binary', 'bit': 5},
-        {'name': 'I1L_valid', 'unit': 'binary', 'bit': 6, 'hidden': True},
-        {'name': 'I2L_valid', 'unit': 'binary', 'bit': 7, 'hidden': True}
+    "data_rate": 8000,  // in samples per second
+    "channels": [
+        {"name": "V1", "unit": "V", "scale": 1e-08},
+        {"name": "V2", "unit": "V", "scale": 1e-08},
+        {"name": "V3", "unit": "V", "scale": 1e-08},
+        {"name": "V4", "unit": "V", "scale": 1e-08},
+        {"name": "I1L", "unit": "A", "scale": 1e-11},
+        {"name": "I1H", "unit": "A", "scale": 1e-09},
+        {"name": "I2L", "unit": "A", "scale": 1e-11},
+        {"name": "I2H", "unit": "A", "scale": 1e-09},
+        {"name": "TSL4531_left", "unit": "lx", "scale": 1.0},
+        {"name": "BME280_temp", "unit": "C", "scale": 0.001},
+        {"name": "BME280_rh", "unit": "", "scale": 1e-06},
+        {"name": "BME280_press", "unit": "P", "scale": 0.001},
+        {"name": "DI1", "unit": "binary", "bit": 0},
+        {"name": "DI2", "unit": "binary", "bit": 1},
+        {"name": "DI3", "unit": "binary", "bit": 2},
+        {"name": "DI4", "unit": "binary", "bit": 3},
+        {"name": "DI5", "unit": "binary", "bit": 4},
+        {"name": "DI6", "unit": "binary", "bit": 5},
+        {"name": "I1L_valid", "unit": "binary", "bit": 6, "hidden": true},
+        {"name": "I2L_valid", "unit": "binary", "bit": 7, "hidden": true}
     ]
 }
 ```
