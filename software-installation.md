@@ -46,7 +46,7 @@ that are divided into three sections.
 
 ### Prepare the Flasher SD Card
 1. Download the RocketLogger system image `rocketlogger-flasher-v<version>.img.xz`
-   from the [release page][], e.g. for version 2.1.1: [`rocketlogger-flasher-v2.1.1.img.xz`][image v2.1.1].
+   from the [release page][], e.g. for version 2.1.2: [`rocketlogger-flasher-v2.1.2.img.xz`][image v2.1.2].
 2. Optionally, verify the SHA-256 hash of the downloaded system image file.
 3. Download the system flasher image onto the SD card using one of the
    following two alternatives:
@@ -240,7 +240,7 @@ After successful login, an SSH session starting with `rocketlogger@beaglebone:~$
 
 
 [release page]: https://github.com/ETHZ-TEC/RocketLogger/releases/
-[image v2.1.1]: https://github.com/ETHZ-TEC/RocketLogger/releases/download/v2.1.1/rocketlogger-flasher-v2.1.1.img.xz
+[image v2.1.2]: https://github.com/ETHZ-TEC/RocketLogger/releases/download/v2.1.2/rocketlogger-flasher-v2.1.2.img.xz
 [get_image.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/master/software/system/get_image.sh
 [flash_image.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/master/software/system/flash_image.sh
 [prepare_sdcard.sh]: https://github.com/ETHZ-TEC/RocketLogger/raw/master/software/system/prepare_sdcard.sh
